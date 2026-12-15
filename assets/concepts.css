@@ -122,3 +122,28 @@
 .pw-p:nth-child(7) { transform: rotate(-1.5deg); } .pw-p:nth-child(8) { transform: rotate(2.5deg) translateY(6px); } .pw-p:nth-child(9) { transform: rotate(-2.5deg); }
 @media (max-width: 560px) { .pw { grid-template-columns: repeat(2, 1fr); } .pw-p:nth-child(n+7) { display: none; } }
 @media (prefers-reduced-motion: reduce) { .pw-p { transform: none !important; transition: none; } }
+
+/* ---------- 9. State plate wall: each plate's own colors and layout, state name only.
+   No slogans, scenes or plate artwork; simple icons are our own. State colors sit outside the Hopper palette (concept only). ---------- */
+.sp { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px 12px; justify-self: end; width: 100%; max-width: 620px; }
+.sp a { text-decoration: none; }
+.sp-p { display: block; aspect-ratio: 2 / 1; border-radius: 10px; padding: 4px; background: #e9edf2; box-shadow: 0 14px 28px rgba(0,0,0,.4); transition: transform .15s; }
+.sp-p:hover { transform: rotate(0) scale(1.05) !important; }
+.sp-in { position: relative; height: 100%; border-radius: 7px; background: var(--bg, #fff); border: 1.5px solid var(--edge, rgba(0,0,0,.25)); display: flex; flex-direction: column; align-items: center; justify-content: center; overflow: hidden; }
+.sp-in::before, .sp-in::after { content: ""; position: absolute; top: 7px; width: 5px; height: 5px; border-radius: 50%; background: rgba(0,0,0,.25); }
+.sp-in::before { left: 10px; } .sp-in::after { right: 10px; }
+.sp-h { font-weight: 700; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--hd, #1d2733); line-height: 1; margin-top: 2px; }
+.sp-h.script { font-family: "Caveat", cursive; text-transform: none; letter-spacing: 0; font-size: 1.15rem; }
+.sp-h.serif { font-family: Georgia, serif; text-transform: none; letter-spacing: .02em; font-size: .9rem; font-weight: 700; }
+.sp-n { font-family: "Atkinson Hyperlegible", sans-serif; font-weight: 700; font-size: 1.45rem; letter-spacing: .06em; color: var(--fg, #1d2733); line-height: 1.15; white-space: nowrap; display: flex; align-items: center; gap: 4px; }
+.sp-bar { position: absolute; left: 0; right: 0; bottom: 8px; height: 4px; background: var(--bar, transparent); }
+.sp-ic { display: inline-block; flex: none; }
+.sp-orange { width: 15px; height: 15px; border-radius: 50%; background: #f39a1d; box-shadow: inset -2px -2px 0 rgba(0,0,0,.12); position: relative; }
+.sp-orange::after { content: ""; position: absolute; top: -4px; left: 7px; width: 7px; height: 5px; background: #2f8a3c; border-radius: 0 6px 0 6px; }
+.sp-peach { width: 16px; height: 15px; border-radius: 50% 50% 45% 45%; background: linear-gradient(135deg, #ffb37a, #f0745a); position: relative; }
+.sp-peach::after { content: ""; position: absolute; top: -3px; left: 8px; width: 6px; height: 5px; background: #4c9a3f; border-radius: 6px 0; }
+.sp-star { color: var(--fg); font-size: 1rem; }
+.sp-p:nth-child(3n+1) { transform: rotate(-2deg); } .sp-p:nth-child(3n+2) { transform: rotate(1.5deg) translateY(6px); } .sp-p:nth-child(3n) { transform: rotate(-1deg); }
+.sp-p:nth-child(4n) { transform: rotate(2.5deg); } .sp-p:nth-child(5n) { transform: rotate(-2.5deg) translateY(-4px); }
+@media (max-width: 560px) { .sp { grid-template-columns: repeat(2, 1fr); } .sp-p:nth-child(n+7) { display: none; } .sp-n { font-size: 1.2rem; } }
+@media (prefers-reduced-motion: reduce) { .sp-p { transform: none !important; transition: none; } }

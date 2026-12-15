@@ -83,7 +83,7 @@ def layout(path, title, desc, body, jsonld=None):
     <div class="cols">
       <div>
         <h4>StateHopper</h4>
-        <p>Hop, don't jump. Free tools that help Americans choose a new state and town, try it before moving, and always keep a way home.</p>
+        <p>Hop, don't jump. Free tools that help Americans choose a new state and town, and plan the move step by step.</p>
       </div>
       <div>
         <h4>Tools</h4>
@@ -151,13 +151,13 @@ def home():
 <section class="am-hero" style="--img:url('/{ph['file']}')">
   <div class="wrap">
     <div class="am-intro">
-      <h1>Hop, don't jump.</h1>
-      <p>Find a town that fits, in a state that fits. Rent there for a season. Then decide.</p>
+      <h1>Ready, set, hop.</h1>
+      <p>Tell us what matters. We'll do the legwork.</p>
     </div>
     <div class="envelope"><div class="envelope-in">
       <div class="eyebrow">Dreamhop</div>
       <h2>Your dream town finder is on its way</h2>
-      <p>Tell Dreamhop who's moving, your budget and what matters most. It will send back postcards of US towns that fit, each with real costs and where we found them.</p>
+      <p>Tell Dreamhop who's moving, your budget and what matters most. We'll send back postcards of US towns that fit, each with real costs and where we found them.</p>
       <p>We're building it now, along with a page for every state.</p>
     </div></div>
   </div>
@@ -166,11 +166,11 @@ def home():
 
 <section class="block am-band">
   <div class="wrap">
-    <div class="am-letter"><h2>A gentler way to move to another state</h2><p>Most moving advice treats a new state as one big leap. We help you take it one reversible hop at a time.</p></div>
+    <div class="am-letter"><h2>Three hops to your new home</h2><p>We take you through it in order, and every figure links to where we found it.</p></div>
     <div class="am-promises">
-      <div><h3>Real figures, with sources</h3><p>Every figure on the site links to where we found it, and says when we last checked.</p></div>
-      <div><h3>Try it before you commit</h3><p>Plan a season in a new town with the <a href="/hop-planner/">Hop Planner</a>, before you sell up or sign a lease.</p></div>
-      <div><h3>Always a way home</h3><p>The <a href="/grandkid-index/">Grandkid Index</a> shows how long the drive or flight back to family takes.</p></div>
+      <div><h3>1. Pick your state</h3><p>Taxes, costs, schools and safety for <a href="/states/">all 50 states and DC</a>, side by side.</p></div>
+      <div><h3>2. Find your town</h3><p><a href="/find/">Dreamhop</a> sends back postcards of towns that fit your budget and your must-haves.</p></div>
+      <div><h3>3. Plan the move</h3><p>The <a href="/hop-planner/">Hop Planner</a> lists what to do and when: driver's license, car, voter registration and taxes.</p></div>
     </div>
   </div>
 </section>
@@ -182,11 +182,11 @@ def home():
   </div>
 </section>
 """
-    return layout("/", "StateHopper: Hop, don't jump. Moving to another state",
-                  "Free tools that help Americans choose a new state and town, try it before moving, and always keep a way home.",
+    return layout("/", "StateHopper: Ready, set, hop. Moving to another state",
+                  "Free tools that help Americans choose a new state and town, and plan the move step by step.",
                   body, jsonld={"@context": "https://schema.org", "@type": "Organization", "name": "StateHopper",
                                 "url": SITE, "logo": SITE + "/logo-512.png",
-                                "description": "Free tools that help Americans move to another state gradually."})
+                                "description": "Free tools that help Americans move to another state, step by step."})
 
 
 def about():
@@ -195,7 +195,7 @@ def about():
   <div class="wrap narrow prose">
     <div class="eyebrow">About</div>
     <h1>About StateHopper</h1>
-    <p class="lede">StateHopper helps Americans move to another state the gentle way: try a town first, compare the real costs, and always keep a way home.</p>
+    <p class="lede">StateHopper helps Americans move to another state, one hop at a time: pick a state, find a town that fits, and plan the move. You tell us what matters; we do the legwork.</p>
     <p>We're for anyone weighing a move: singles, couples, families and retirees. People move for work, family, lower costs, better weather, more space or a fresh start. All of those are good reasons.</p>
     <p>We don't take sides. Where we show how a county votes or how a city scores on LGBTQ+ equality, we show the figures and where they come from, and you decide what they mean to you.</p>
 
@@ -238,15 +238,15 @@ def privacy():
 # Pages for tools that aren't built yet. Each says plainly what it will do.
 STUBS = [
     ("/find/", "Dreamhop", "Dreamhop: your dream town finder",
-     "Tell Dreamhop who's moving, your budget and what matters most, and it sends back postcards of US towns that fit."),
+     "Tell Dreamhop who's moving, your budget and what matters most. We'll send back postcards of US towns that fit."),
     ("/states/", "States", "All 50 states and DC",
      "A page for every state: taxes, cost of living, schools, safety, health care, the outdoors, and the rules for moving in."),
     ("/grandkid-index/", "Grandkid Index", "Grandkid Index: how far from family?",
      "See how long the drive or flight back to family takes from every town on our list."),
     ("/cost-compare/", "Cost Compare", "Cost Compare: what your life would cost there",
      "Compare what you spend now with what the same life would cost in a new town, as a receipt you can share."),
-    ("/hop-planner/", "Hop Planner", "Hop Planner: try a town for a season",
-     "Plan a trial season somewhere new, and see when a move makes you a resident for tax, your driver's license and your car."),
+    ("/hop-planner/", "Hop Planner", "Hop Planner: your move, step by step",
+     "What to do and when, for your new state: driver's license, car registration, voter registration and taxes."),
     ("/shortlist/", "Shortlist", "Your shortlist",
      "Save the towns and states you like, and compare up to three side by side."),
     ("/guides/", "Guides", "Guides",

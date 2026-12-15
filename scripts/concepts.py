@@ -16,7 +16,7 @@ STEPS = [("Pick your state", "Taxes, costs, schools and safety for all 50 states
 
 def page(slug, cls, name, hero_right, steps_html, note):
     body = f"""
-<div class="cx-banner">Concept {name} · for comparing looks only, not the real site · <a href="/concepts/">all three concepts</a></div>
+<div class="cx-banner">Concept {name} · for comparing looks only, not the real site · <a href="/concepts/">all concepts</a></div>
 <section class="am-hero" style="--img:url('{PHOTO}')">
   <div class="wrap">{INTRO}{hero_right}</div>
   <span class="am-credit">Charleston, South Carolina</span>
@@ -61,10 +61,41 @@ def main():
     page("road-atlas", "c-atlas", "3, Road atlas", atlas_right, atlas_steps,
          "A plain navy rule replaces the airmail stripe. Pages look like a road atlas, and the hops are pins on a dotted route.")
 
+    plate_right = """<div class="pl-wrap"><div class="pl-plate"><div class="pl-in"><div class="pl-state">Your next state</div>
+<div class="pl-num">HOP 2 IT</div><div class="pl-tag">Ready, set, hop.</div></div></div>
+<div class="pl-note">Tell Dreamhop who's moving and what matters. We'll send back towns that fit, in states that fit.</div></div>"""
+    plate_steps = '<div class="cx-steps pl-steps">' + "".join(
+        f'<div><span class="pl-mini">HOP {i}</span><h3>{h}</h3><p>{p}</p></div>' for i, (h, p) in enumerate(STEPS, 1)) + "</div>"
+    page("license-plates", "c-plate", "4, License plates", plate_right, plate_steps,
+         "Every state has a plate, so plates become the badges: a screw-dot edge replaces the airmail stripe, and each hop is a little plate. Our own plate design, not any real state's.")
+
+    ticket_right = """<div class="tk"><div class="tk-main"><div class="tk-k">One way · Dreamhop line</div>
+<div class="tk-big">To: your next hometown</div><p style="margin:0">Tell us who's moving and what matters. We'll find the towns that fit.</p>
+<div class="tk-row"><div><span class="tk-k">From</span><b>Where you live now</b></div><div><span class="tk-k">Stops</span><b>3 hops</b></div></div></div>
+<div class="tk-stub"><span class="tk-admit">Admit one</span></div></div>"""
+    ticket_steps = '<div class="cx-steps tk-steps">' + "".join(
+        f'<div><div class="tk-k">Stop {i}</div><h3>{h}</h3><p>{p}</p></div>' for i, (h, p) in enumerate(STEPS, 1)) + "</div>"
+    page("train-ticket", "c-ticket", "5, Train ticket", ticket_right, ticket_steps,
+         "A ticket perforation replaces the airmail stripe. The finder is a one-way ticket to your next hometown, and each hop is a stop on the line.")
+
+    journal_right = """<div class="jr"><h2>Our big move</h2><ul><li>pick a state</li><li>find our town</li><li>plan the move</li></ul>
+<p>Tell Dreamhop what matters. We'll fill in the rest.</p></div>"""
+    journal_steps = '<div class="cx-steps jr-steps">' + "".join(
+        f'<div><div class="jr-n">step {i}</div><h3>{h}</h3><p>{p}</p></div>' for i, (h, p) in enumerate(STEPS, 1)) + "</div>"
+    page("travel-journal", "c-journal", "6, Travel journal", journal_right, journal_steps,
+         "Washi tape replaces the airmail stripe. The finder is a page from your moving journal, with a handwritten checklist. Adds one soft blue for the tape.")
+
+    street_right = """<div class="st-post"><div class="st-sign a">Pick Your State <small>AVE</small></div>
+<div class="st-sign b">Find Your Town <small>ST</small></div><div class="st-sign c">Moving Day <small>LN</small></div></div>"""
+    street_steps = '<div class="cx-steps st-steps">' + "".join(
+        f'<div><span class="st-sign">Hop {i}</span><h3>{h}</h3><p>{p}</p></div>' for i, (h, p) in enumerate(STEPS, 1)) + "</div>"
+    page("street-signs", "c-street", "7, Street signs", street_right, street_steps,
+         "A curb line replaces the airmail stripe. The three hops are street signs on a corner post, in navy and airmail red.")
+
     links = "".join(f'<li><a href="/concepts/{s}/">{n}</a></li>' for s, n in
-                    [("road-trip", "1. Road trip"), ("moving-day", "2. Moving day"), ("road-atlas", "3. Road atlas")])
-    idx = f"""<section class="block"><div class="wrap narrow prose"><div class="eyebrow">Concepts</div><h1>Three domestic looks</h1>
-<p class="lede">The same home page in three styles, to replace the airmail stripe. Pick one, and we'll propose it to the Hopper design system.</p>
+                    [("road-trip", "1. Road trip"), ("moving-day", "2. Moving day"), ("road-atlas", "3. Road atlas"), ("license-plates", "4. License plates"), ("train-ticket", "5. Train ticket"), ("travel-journal", "6. Travel journal"), ("street-signs", "7. Street signs")])
+    idx = f"""<section class="block"><div class="wrap narrow prose"><div class="eyebrow">Concepts</div><h1>Seven domestic looks</h1>
+<p class="lede">The same home page in seven styles, to replace the airmail stripe. Pick one, and we'll propose it to the Hopper design system.</p>
 <ul>{links}</ul><p>The current version with the airmail stripe is the <a href="/">home page</a>.</p></div></section>"""
     build.write("/concepts/", build.layout("/concepts/", "Look concepts", "Three domestic look concepts for StateHopper.", idx))
     print("concepts built")

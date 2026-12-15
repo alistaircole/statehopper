@@ -152,7 +152,7 @@ def home():
   <div class="wrap">
     <div class="am-intro">
       <h1>Ready, set, hop.</h1>
-      <p>Tell us what matters. We'll do the legwork.</p>
+      <p>You know what you want. We know where it is.</p>
     </div>
     <div class="envelope"><div class="envelope-in">
       <div class="eyebrow">Dreamhop</div>
@@ -195,7 +195,7 @@ def about():
   <div class="wrap narrow prose">
     <div class="eyebrow">About</div>
     <h1>About StateHopper</h1>
-    <p class="lede">StateHopper helps Americans move to another state, one hop at a time: pick a state, find a town that fits, and plan the move. You tell us what matters; we do the legwork.</p>
+    <p class="lede">StateHopper helps Americans move to another state, one hop at a time: pick a state, find a town that fits, and plan the move. You know what you want; we help you find where it is.</p>
     <p>We're for anyone weighing a move: singles, couples, families and retirees. People move for work, family, lower costs, better weather, more space or a fresh start. All of those are good reasons.</p>
     <p>We don't take sides. Where we show how a county votes or how a city scores on LGBTQ+ equality, we show the figures and where they come from, and you decide what they mean to you.</p>
 

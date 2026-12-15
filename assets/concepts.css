@@ -100,3 +100,25 @@
 .st-sign.b { transform: rotate(1.5deg) translateX(40px); background: var(--terra); outline-color: var(--terra); }
 .st-sign.c { transform: rotate(-1deg) translateX(-10px); }
 .st-steps .st-sign { font-size: 1.05rem; display: inline-block; padding: 4px 14px; box-shadow: none; margin: 0; }
+
+/* ---------- 8. Plate wall ---------- */
+.pw { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px 14px; justify-self: end; width: 100%; max-width: 600px; }
+.pw a { text-decoration: none; }
+.pw-p { display: block; background: #fff; border-radius: 12px; padding: 6px; box-shadow: 0 14px 30px rgba(0,0,0,.35); transition: transform .15s; }
+.pw-p:hover { transform: rotate(0) scale(1.04) !important; }
+.pw-in { display: block; border: 2.5px solid var(--ink); border-radius: 8px; padding: 6px 6px 8px; text-align: center; color: var(--ink); position: relative; }
+.pw-in::before, .pw-in::after { content: ""; position: absolute; top: 6px; width: 6px; height: 6px; border-radius: 50%; background: var(--line); box-shadow: inset 0 1px 1px rgba(0,0,0,.3); }
+.pw-in::before { left: 8px; } .pw-in::after { right: 8px; }
+.pw-s { display: block; font-size: .58rem; letter-spacing: .22em; text-transform: uppercase; font-weight: 700; color: var(--terra); }
+.pw-n { display: block; font-weight: 700; font-size: 1.32rem; letter-spacing: .07em; line-height: 1.15; white-space: nowrap; }
+.pw-t { display: block; font-family: "Caveat", cursive; font-size: .95rem; color: var(--teal); line-height: 1; }
+/* color variants, all from the Hopper palette */
+.pw-p.v2 { background: var(--sun); } .pw-p.v2 .pw-in { border-color: var(--ink); } .pw-p.v2 .pw-s { color: var(--ink); } .pw-p.v2 .pw-t { color: var(--ink); }
+.pw-p.v3 { background: var(--ink); } .pw-p.v3 .pw-in { border-color: #fff; color: #fff; } .pw-p.v3 .pw-s { color: var(--sun); } .pw-p.v3 .pw-t { color: #fff; }
+.pw-p.v4 .pw-in { border-color: var(--teal); color: var(--teal); }
+.pw-p.v5 { background: var(--teal-2); } .pw-p.v5 .pw-in { border-color: var(--terra); }
+.pw-p:nth-child(1) { transform: rotate(-3deg); } .pw-p:nth-child(2) { transform: rotate(2deg) translateY(8px); } .pw-p:nth-child(3) { transform: rotate(-1deg); }
+.pw-p:nth-child(4) { transform: rotate(1.5deg); } .pw-p:nth-child(5) { transform: rotate(-2deg) translateY(-6px); } .pw-p:nth-child(6) { transform: rotate(3deg); }
+.pw-p:nth-child(7) { transform: rotate(-1.5deg); } .pw-p:nth-child(8) { transform: rotate(2.5deg) translateY(6px); } .pw-p:nth-child(9) { transform: rotate(-2.5deg); }
+@media (max-width: 560px) { .pw { grid-template-columns: repeat(2, 1fr); } .pw-p:nth-child(n+7) { display: none; } }
+@media (prefers-reduced-motion: reduce) { .pw-p { transform: none !important; transition: none; } }

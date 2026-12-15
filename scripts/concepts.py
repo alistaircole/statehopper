@@ -92,10 +92,28 @@ def main():
     page("street-signs", "c-street", "7, Street signs", street_right, street_steps,
          "A curb line replaces the airmail stripe. The three hops are street signs on a corner post, in navy and airmail red.")
 
+    # Our own plate design in Hopper colors; only the state's name is real (no real plate art or state slogans).
+    PLATES = [("Florida", "DREAMHOP", "find your town", "/find/", "v1"),
+              ("Texas", "HOP 2 IT", "ready, set, hop", "/", "v2"),
+              ("Colorado", "NEW ZIP", "pick your state", "/states/", "v3"),
+              ("North Carolina", "SHORTLST", "save the best ones", "/shortlist/", "v4"),
+              ("Arizona", "MOVE DAY", "plan the move", "/hop-planner/", "v1"),
+              ("Maine", "GRNDKID", "close to family", "/grandkid-index/", "v5"),
+              ("Tennessee", "COST CMP", "what life costs", "/cost-compare/", "v3"),
+              ("Oregon", "3 HOPS", "to your new home", "/", "v2"),
+              ("Georgia", "HOME SWT", "home sweet home", "/", "v4")]
+    wall = '<div class="pw" aria-label="StateHopper tools, as license plates">' + "".join(
+        f'<a class="pw-p {v}" href="{u}"><span class="pw-in"><span class="pw-s">{st}</span><span class="pw-n">{n}</span><span class="pw-t">{t}</span></span></a>'
+        for st, n, t, u, v in PLATES) + "</div>"
+    wall_steps = '<div class="cx-steps pl-steps">' + "".join(
+        f'<div><span class="pl-mini">HOP {i}</span><h3>{h}</h3><p>{p}</p></div>' for i, (h, p) in enumerate(STEPS, 1)) + "</div>"
+    page("plate-wall", "c-plate", "8, Plate wall", wall, wall_steps,
+         "A wall of plates from different states, each carrying a StateHopper tool or idea, and each one a link. Our own plate design in Hopper colors; only the state names are real.")
+
     links = "".join(f'<li><a href="/concepts/{s}/">{n}</a></li>' for s, n in
-                    [("road-trip", "1. Road trip"), ("moving-day", "2. Moving day"), ("road-atlas", "3. Road atlas"), ("license-plates", "4. License plates"), ("train-ticket", "5. Train ticket"), ("travel-journal", "6. Travel journal"), ("street-signs", "7. Street signs")])
-    idx = f"""<section class="block"><div class="wrap narrow prose"><div class="eyebrow">Concepts</div><h1>Seven domestic looks</h1>
-<p class="lede">The same home page in seven styles, to replace the airmail stripe. Pick one, and we'll propose it to the Hopper design system.</p>
+                    [("road-trip", "1. Road trip"), ("moving-day", "2. Moving day"), ("road-atlas", "3. Road atlas"), ("license-plates", "4. License plates"), ("train-ticket", "5. Train ticket"), ("travel-journal", "6. Travel journal"), ("street-signs", "7. Street signs"), ("plate-wall", "8. Plate wall")])
+    idx = f"""<section class="block"><div class="wrap narrow prose"><div class="eyebrow">Concepts</div><h1>Eight domestic looks</h1>
+<p class="lede">The same home page in eight styles, to replace the airmail stripe. Pick one, and we'll propose it to the Hopper design system.</p>
 <ul>{links}</ul><p>The current version with the airmail stripe is the <a href="/">home page</a>.</p></div></section>"""
     build.write("/concepts/", build.layout("/concepts/", "Look concepts", "Three domestic look concepts for StateHopper.", idx))
     print("concepts built")

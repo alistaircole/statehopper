@@ -1,5 +1,5 @@
 {
- "about": "StateHopper town list, approved by Alistair December 15, 2026 (312 towns, with Ponte Vedra Beach added at 8:24 pm). Population: Census Vintage 2024 city and town estimates (SUB-EST2024); four unincorporated places use the ACS 2020-24 5-year estimate; Martha's Vineyard uses Dukes County. Coordinates: Census 2024 Gazetteer. Ponte Vedra Beach uses its ZIP code area (ZCTA 32082).",
+ "about": "StateHopper town list, approved by Alistair December 15, 2026 (312 towns, with Ponte Vedra Beach added at 8:24 pm). Population: Census Vintage 2024 city and town estimates (SUB-EST2024); four unincorporated places use the ACS 2020-24 5-year estimate; Martha's Vineyard uses Dukes County. Coordinates: Census 2024 Gazetteer. Ponte Vedra Beach uses its ZIP code area (ZCTA 32082). Town figures (acs_2020_24): ACS 2020-24 5-year estimates. Plymouth MA and Brattleboro VT use the whole town (county subdivision), not the village.",
  "checked": "2026-12-15",
  "towns": [
   {
@@ -12,8 +12,20 @@
    "geoid": "0137000",
    "census_name": "Huntsville city",
    "sumlev": "162",
+   "county_fips": "01089",
+   "county_name": "Madison County (part)",
    "lat": 34.69772,
-   "lon": -86.67667
+   "lon": -86.67667,
+   "acs_2020_24": {
+    "median_household_income": 74714,
+    "median_home_value": 293600,
+    "median_rent": 1171,
+    "poverty_rate": 12.6,
+    "median_age": 36.9,
+    "bachelors_or_higher_25plus": 47.2,
+    "owner_occupied_pct": 58.3,
+    "avg_commute_min": 19.7
+   }
   },
   {
    "state": "Alabama",
@@ -25,8 +37,20 @@
    "geoid": "0150000",
    "census_name": "Mobile city",
    "sumlev": "162",
+   "county_fips": "01097",
+   "county_name": "Mobile County (part)",
    "lat": 30.668246,
-   "lon": -88.107853
+   "lon": -88.107853,
+   "acs_2020_24": {
+    "median_household_income": 53558,
+    "median_home_value": 193300,
+    "median_rent": 1068,
+    "poverty_rate": 18.4,
+    "median_age": 37.3,
+    "bachelors_or_higher_25plus": 32.0,
+    "owner_occupied_pct": 54.0,
+    "avg_commute_min": 22.8
+   }
   },
   {
    "state": "Alabama",
@@ -38,8 +62,20 @@
    "geoid": "0107000",
    "census_name": "Birmingham city",
    "sumlev": "162",
+   "county_fips": "01073",
+   "county_name": "Jefferson County (part)",
    "lat": 33.527174,
-   "lon": -86.797036
+   "lon": -86.797036,
+   "acs_2020_24": {
+    "median_household_income": 46051,
+    "median_home_value": 158800,
+    "median_rent": 1107,
+    "poverty_rate": 24.7,
+    "median_age": 35.6,
+    "bachelors_or_higher_25plus": 31.1,
+    "owner_occupied_pct": 45.5,
+    "avg_commute_min": 20.8
+   }
   },
   {
    "state": "Alabama",
@@ -51,8 +87,20 @@
    "geoid": "0177256",
    "census_name": "Tuscaloosa city",
    "sumlev": "162",
+   "county_fips": "01125",
+   "county_name": "Tuscaloosa County (part)",
    "lat": 33.234404,
-   "lon": -87.5283
+   "lon": -87.5283,
+   "acs_2020_24": {
+    "median_household_income": 51464,
+    "median_home_value": 255500,
+    "median_rent": 1055,
+    "poverty_rate": 25.1,
+    "median_age": 27.2,
+    "bachelors_or_higher_25plus": 39.4,
+    "owner_occupied_pct": 42.9,
+    "avg_commute_min": 19.6
+   }
   },
   {
    "state": "Alabama",
@@ -64,8 +112,20 @@
    "geoid": "0103076",
    "census_name": "Auburn city",
    "sumlev": "162",
+   "county_fips": "01081",
+   "county_name": "Lee County (part)",
    "lat": 32.607806,
-   "lon": -85.494746
+   "lon": -85.494746,
+   "acs_2020_24": {
+    "median_household_income": 63668,
+    "median_home_value": 364800,
+    "median_rent": 1098,
+    "poverty_rate": 25.4,
+    "median_age": 25.9,
+    "bachelors_or_higher_25plus": 64.1,
+    "owner_occupied_pct": 53.1,
+    "avg_commute_min": 19.9
+   }
   },
   {
    "state": "Alabama",
@@ -77,8 +137,20 @@
    "geoid": "0125240",
    "census_name": "Fairhope city",
    "sumlev": "162",
+   "county_fips": "01003",
+   "county_name": "Baldwin County (part)",
    "lat": 30.52092,
-   "lon": -87.879122
+   "lon": -87.879122,
+   "acs_2020_24": {
+    "median_household_income": 94274,
+    "median_home_value": 430900,
+    "median_rent": 1689,
+    "poverty_rate": 8.2,
+    "median_age": 48.2,
+    "bachelors_or_higher_25plus": 53.5,
+    "owner_occupied_pct": 80.4,
+    "avg_commute_min": 25.9
+   }
   },
   {
    "state": "Alaska",
@@ -90,8 +162,20 @@
    "geoid": "0203000",
    "census_name": "Anchorage municipality",
    "sumlev": "162",
+   "county_fips": "02020",
+   "county_name": "Anchorage Municipality",
    "lat": 61.17425,
-   "lon": -149.284329
+   "lon": -149.284329,
+   "acs_2020_24": {
+    "median_household_income": 103284,
+    "median_home_value": 395900,
+    "median_rent": 1489,
+    "poverty_rate": 8.9,
+    "median_age": 35.2,
+    "bachelors_or_higher_25plus": 38.7,
+    "owner_occupied_pct": 63.9,
+    "avg_commute_min": 18.8
+   }
   },
   {
    "state": "Alaska",
@@ -103,8 +187,20 @@
    "geoid": "0224230",
    "census_name": "Fairbanks city",
    "sumlev": "162",
+   "county_fips": "02090",
+   "county_name": "Fairbanks North Star Borough (part)",
    "lat": 64.836531,
-   "lon": -147.651745
+   "lon": -147.651745,
+   "acs_2020_24": {
+    "median_household_income": 73534,
+    "median_home_value": 268400,
+    "median_rent": 1496,
+    "poverty_rate": 8.7,
+    "median_age": 29.0,
+    "bachelors_or_higher_25plus": 26.2,
+    "owner_occupied_pct": 39.8,
+    "avg_commute_min": 14.5
+   }
   },
   {
    "state": "Alaska",
@@ -116,8 +212,20 @@
    "geoid": "0236400",
    "census_name": "Juneau city and borough",
    "sumlev": "162",
+   "county_fips": "02110",
+   "county_name": "Juneau City and Borough",
    "lat": 58.37291,
-   "lon": -134.178445
+   "lon": -134.178445,
+   "acs_2020_24": {
+    "median_household_income": 101661,
+    "median_home_value": 449300,
+    "median_rent": 1444,
+    "poverty_rate": 8.9,
+    "median_age": 40.0,
+    "bachelors_or_higher_25plus": 41.2,
+    "owner_occupied_pct": 63.6,
+    "avg_commute_min": 15.1
+   }
   },
   {
    "state": "Arizona",
@@ -129,8 +237,20 @@
    "geoid": "0455000",
    "census_name": "Phoenix city",
    "sumlev": "162",
+   "county_fips": "04013",
+   "county_name": "Maricopa County (part)",
    "lat": 33.572154,
-   "lon": -112.090132
+   "lon": -112.090132,
+   "acs_2020_24": {
+    "median_household_income": 81332,
+    "median_home_value": 420700,
+    "median_rent": 1582,
+    "poverty_rate": 13.7,
+    "median_age": 34.9,
+    "bachelors_or_higher_25plus": 33.6,
+    "owner_occupied_pct": 57.3,
+    "avg_commute_min": 25.6
+   }
   },
   {
    "state": "Arizona",
@@ -142,8 +262,20 @@
    "geoid": "0477000",
    "census_name": "Tucson city",
    "sumlev": "162",
+   "county_fips": "04019",
+   "county_name": "Pima County (part)",
    "lat": 32.153036,
-   "lon": -110.870773
+   "lon": -110.870773,
+   "acs_2020_24": {
+    "median_household_income": 57073,
+    "median_home_value": 266200,
+    "median_rent": 1145,
+    "poverty_rate": 18.9,
+    "median_age": 34.6,
+    "bachelors_or_higher_25plus": 31.1,
+    "owner_occupied_pct": 51.8,
+    "avg_commute_min": 21.9
+   }
   },
   {
    "state": "Arizona",
@@ -155,8 +287,20 @@
    "geoid": "0446000",
    "census_name": "Mesa city",
    "sumlev": "162",
+   "county_fips": "04013",
+   "county_name": "Maricopa County (part)",
    "lat": 33.400626,
-   "lon": -111.716487
+   "lon": -111.716487,
+   "acs_2020_24": {
+    "median_household_income": 82752,
+    "median_home_value": 408000,
+    "median_rent": 1620,
+    "poverty_rate": 10.3,
+    "median_age": 37.4,
+    "bachelors_or_higher_25plus": 32.5,
+    "owner_occupied_pct": 64.4,
+    "avg_commute_min": 24.7
+   }
   },
   {
    "state": "Arizona",
@@ -168,8 +312,20 @@
    "geoid": "0427400",
    "census_name": "Gilbert town",
    "sumlev": "162",
+   "county_fips": "04013",
+   "county_name": "Maricopa County (part)",
    "lat": 33.310345,
-   "lon": -111.743121
+   "lon": -111.743121,
+   "acs_2020_24": {
+    "median_household_income": 122551,
+    "median_home_value": 575100,
+    "median_rent": 2110,
+    "poverty_rate": 5.3,
+    "median_age": 36.1,
+    "bachelors_or_higher_25plus": 48.2,
+    "owner_occupied_pct": 73.1,
+    "avg_commute_min": 25.9
+   }
   },
   {
    "state": "Arizona",
@@ -181,8 +337,20 @@
    "geoid": "0465000",
    "census_name": "Scottsdale city",
    "sumlev": "162",
+   "county_fips": "04013",
+   "county_name": "Maricopa County (part)",
    "lat": 33.684272,
-   "lon": -111.861448
+   "lon": -111.861448,
+   "acs_2020_24": {
+    "median_household_income": 110886,
+    "median_home_value": 789800,
+    "median_rent": 2013,
+    "poverty_rate": 7.3,
+    "median_age": 49.0,
+    "bachelors_or_higher_25plus": 61.9,
+    "owner_occupied_pct": 67.0,
+    "avg_commute_min": 21.6
+   }
   },
   {
    "state": "Arizona",
@@ -194,8 +362,20 @@
    "geoid": "0423620",
    "census_name": "Flagstaff city",
    "sumlev": "162",
+   "county_fips": "04005",
+   "county_name": "Coconino County (part)",
    "lat": 35.185212,
-   "lon": -111.620698
+   "lon": -111.620698,
+   "acs_2020_24": {
+    "median_household_income": 71512,
+    "median_home_value": 552900,
+    "median_rent": 1645,
+    "poverty_rate": 18.2,
+    "median_age": 25.9,
+    "bachelors_or_higher_25plus": 52.3,
+    "owner_occupied_pct": 42.3,
+    "avg_commute_min": 16.5
+   }
   },
   {
    "state": "Arizona",
@@ -207,8 +387,20 @@
    "geoid": "0439370",
    "census_name": "Lake Havasu City city",
    "sumlev": "162",
+   "county_fips": "04015",
+   "county_name": "Mohave County (part)",
    "lat": 34.499809,
-   "lon": -114.310943
+   "lon": -114.310943,
+   "acs_2020_24": {
+    "median_household_income": 70148,
+    "median_home_value": 455400,
+    "median_rent": 1320,
+    "poverty_rate": 14.1,
+    "median_age": 56.1,
+    "bachelors_or_higher_25plus": 18.5,
+    "owner_occupied_pct": 73.2,
+    "avg_commute_min": 15.9
+   }
   },
   {
    "state": "Arizona",
@@ -220,8 +412,20 @@
    "geoid": "0457380",
    "census_name": "Prescott city",
    "sumlev": "162",
+   "county_fips": "04025",
+   "county_name": "Yavapai County (part)",
    "lat": 34.592241,
-   "lon": -112.446733
+   "lon": -112.446733,
+   "acs_2020_24": {
+    "median_household_income": 70874,
+    "median_home_value": 564100,
+    "median_rent": 1395,
+    "poverty_rate": 11.7,
+    "median_age": 59.7,
+    "bachelors_or_higher_25plus": 39.9,
+    "owner_occupied_pct": 68.0,
+    "avg_commute_min": 19.0
+   }
   },
   {
    "state": "Arizona",
@@ -233,8 +437,20 @@
    "geoid": "0465350",
    "census_name": "Sedona city",
    "sumlev": "162",
+   "county_fips": "04025",
+   "county_name": "Yavapai County (part)",
    "lat": 34.858517,
-   "lon": -111.793057
+   "lon": -111.793057,
+   "acs_2020_24": {
+    "median_household_income": 73738,
+    "median_home_value": 786800,
+    "median_rent": 1448,
+    "poverty_rate": 14.0,
+    "median_age": 58.2,
+    "bachelors_or_higher_25plus": 50.4,
+    "owner_occupied_pct": 72.6,
+    "avg_commute_min": 21.3
+   }
   },
   {
    "state": "Arkansas",
@@ -246,8 +462,20 @@
    "geoid": "0541000",
    "census_name": "Little Rock city",
    "sumlev": "162",
+   "county_fips": "05119",
+   "county_name": "Pulaski County (part)",
    "lat": 34.725393,
-   "lon": -92.358556
+   "lon": -92.358556,
+   "acs_2020_24": {
+    "median_household_income": 63003,
+    "median_home_value": 236400,
+    "median_rent": 1106,
+    "poverty_rate": 17.5,
+    "median_age": 35.9,
+    "bachelors_or_higher_25plus": 44.6,
+    "owner_occupied_pct": 53.5,
+    "avg_commute_min": 18.5
+   }
   },
   {
    "state": "Arkansas",
@@ -259,8 +487,20 @@
    "geoid": "0523290",
    "census_name": "Fayetteville city",
    "sumlev": "162",
+   "county_fips": "05143",
+   "county_name": "Washington County (part)",
    "lat": 36.071455,
-   "lon": -94.166564
+   "lon": -94.166564,
+   "acs_2020_24": {
+    "median_household_income": 62695,
+    "median_home_value": 349600,
+    "median_rent": 1065,
+    "poverty_rate": 20.6,
+    "median_age": 28.8,
+    "bachelors_or_higher_25plus": 49.0,
+    "owner_occupied_pct": 41.8,
+    "avg_commute_min": 18.5
+   }
   },
   {
    "state": "Arkansas",
@@ -272,8 +512,20 @@
    "geoid": "0515190",
    "census_name": "Conway city",
    "sumlev": "162",
+   "county_fips": "05045",
+   "county_name": "Faulkner County (part)",
    "lat": 35.074404,
-   "lon": -92.467004
+   "lon": -92.467004,
+   "acs_2020_24": {
+    "median_household_income": 63004,
+    "median_home_value": 252100,
+    "median_rent": 1011,
+    "poverty_rate": 16.9,
+    "median_age": 30.3,
+    "bachelors_or_higher_25plus": 42.7,
+    "owner_occupied_pct": 45.4,
+    "avg_commute_min": 22.8
+   }
   },
   {
    "state": "Arkansas",
@@ -285,8 +537,20 @@
    "geoid": "0505320",
    "census_name": "Bentonville city",
    "sumlev": "162",
+   "county_fips": "05007",
+   "county_name": "Benton County (part)",
    "lat": 36.352662,
-   "lon": -94.231181
+   "lon": -94.231181,
+   "acs_2020_24": {
+    "median_household_income": 112792,
+    "median_home_value": 428500,
+    "median_rent": 1344,
+    "poverty_rate": 5.2,
+    "median_age": 32.5,
+    "bachelors_or_higher_25plus": 55.3,
+    "owner_occupied_pct": 50.4,
+    "avg_commute_min": 19.0
+   }
   },
   {
    "state": "Arkansas",
@@ -298,8 +562,20 @@
    "geoid": "0533400",
    "census_name": "Hot Springs city",
    "sumlev": "162",
+   "county_fips": "05051",
+   "county_name": "Garland County (part)",
    "lat": 34.489442,
-   "lon": -93.050254
+   "lon": -93.050254,
+   "acs_2020_24": {
+    "median_household_income": 47760,
+    "median_home_value": 165500,
+    "median_rent": 914,
+    "poverty_rate": 20.5,
+    "median_age": 45.3,
+    "bachelors_or_higher_25plus": 26.1,
+    "owner_occupied_pct": 57.0,
+    "avg_commute_min": 16.9
+   }
   },
   {
    "state": "California",
@@ -311,8 +587,20 @@
    "geoid": "0644000",
    "census_name": "Los Angeles city",
    "sumlev": "162",
+   "county_fips": "06037",
+   "county_name": "Los Angeles County (part)",
    "lat": 34.019394,
-   "lon": -118.410825
+   "lon": -118.410825,
+   "acs_2020_24": {
+    "median_household_income": 81939,
+    "median_home_value": 921200,
+    "median_rent": 1933,
+    "poverty_rate": 16.5,
+    "median_age": 37.2,
+    "bachelors_or_higher_25plus": 38.5,
+    "owner_occupied_pct": 36.0,
+    "avg_commute_min": 30.7
+   }
   },
   {
    "state": "California",
@@ -324,8 +612,20 @@
    "geoid": "0666000",
    "census_name": "San Diego city",
    "sumlev": "162",
+   "county_fips": "06073",
+   "county_name": "San Diego County (part)",
    "lat": 32.814977,
-   "lon": -117.135562
+   "lon": -117.135562,
+   "acs_2020_24": {
+    "median_household_income": 108077,
+    "median_home_value": 906700,
+    "median_rent": 2313,
+    "poverty_rate": 11.0,
+    "median_age": 36.2,
+    "bachelors_or_higher_25plus": 51.0,
+    "owner_occupied_pct": 47.3,
+    "avg_commute_min": 23.5
+   }
   },
   {
    "state": "California",
@@ -337,8 +637,20 @@
    "geoid": "0668000",
    "census_name": "San Jose city",
    "sumlev": "162",
+   "county_fips": "06085",
+   "county_name": "Santa Clara County (part)",
    "lat": 37.296011,
-   "lon": -121.814552
+   "lon": -121.814552,
+   "acs_2020_24": {
+    "median_household_income": 146427,
+    "median_home_value": 1233200,
+    "median_rent": 2669,
+    "poverty_rate": 8.1,
+    "median_age": 38.2,
+    "bachelors_or_higher_25plus": 47.3,
+    "owner_occupied_pct": 55.8,
+    "avg_commute_min": 27.3
+   }
   },
   {
    "state": "California",
@@ -350,8 +662,20 @@
    "geoid": "0667000",
    "census_name": "San Francisco city",
    "sumlev": "162",
+   "county_fips": "06075",
+   "county_name": "San Francisco County",
    "lat": 37.727239,
-   "lon": -123.032229
+   "lon": -123.032229,
+   "acs_2020_24": {
+    "median_household_income": 140970,
+    "median_home_value": 1394500,
+    "median_rent": 2476,
+    "poverty_rate": 11.2,
+    "median_age": 40.0,
+    "bachelors_or_higher_25plus": 60.3,
+    "owner_occupied_pct": 38.2,
+    "avg_commute_min": 30.4
+   }
   },
   {
    "state": "California",
@@ -363,8 +687,20 @@
    "geoid": "0627000",
    "census_name": "Fresno city",
    "sumlev": "162",
+   "county_fips": "06019",
+   "county_name": "Fresno County (part)",
    "lat": 36.782684,
-   "lon": -119.793359
+   "lon": -119.793359,
+   "acs_2020_24": {
+    "median_household_income": 70991,
+    "median_home_value": 374800,
+    "median_rent": 1421,
+    "poverty_rate": 20.1,
+    "median_age": 32.8,
+    "bachelors_or_higher_25plus": 25.5,
+    "owner_occupied_pct": 50.1,
+    "avg_commute_min": 22.4
+   }
   },
   {
    "state": "California",
@@ -376,8 +712,20 @@
    "geoid": "0664000",
    "census_name": "Sacramento city",
    "sumlev": "162",
+   "county_fips": "06067",
+   "county_name": "Sacramento County (part)",
    "lat": 38.567694,
-   "lon": -121.468161
+   "lon": -121.468161,
+   "acs_2020_24": {
+    "median_household_income": 87321,
+    "median_home_value": 506300,
+    "median_rent": 1779,
+    "poverty_rate": 13.9,
+    "median_age": 36.0,
+    "bachelors_or_higher_25plus": 37.1,
+    "owner_occupied_pct": 51.7,
+    "avg_commute_min": 25.3
+   }
   },
   {
    "state": "California",
@@ -389,8 +737,20 @@
    "geoid": "0636770",
    "census_name": "Irvine city",
    "sumlev": "162",
+   "county_fips": "06059",
+   "county_name": "Orange County (part)",
    "lat": 33.678399,
-   "lon": -117.771254
+   "lon": -117.771254,
+   "acs_2020_24": {
+    "median_household_income": 136719,
+    "median_home_value": 1191500,
+    "median_rent": 2997,
+    "poverty_rate": 10.8,
+    "median_age": 34.0,
+    "bachelors_or_higher_25plus": 70.6,
+    "owner_occupied_pct": 44.5,
+    "avg_commute_min": 24.7
+   }
   },
   {
    "state": "California",
@@ -402,8 +762,20 @@
    "geoid": "0659920",
    "census_name": "Redding city",
    "sumlev": "162",
+   "county_fips": "06089",
+   "county_name": "Shasta County (part)",
    "lat": 40.570277,
-   "lon": -122.366766
+   "lon": -122.366766,
+   "acs_2020_24": {
+    "median_household_income": 70466,
+    "median_home_value": 382300,
+    "median_rent": 1379,
+    "poverty_rate": 14.1,
+    "median_age": 38.8,
+    "bachelors_or_higher_25plus": 26.9,
+    "owner_occupied_pct": 54.8,
+    "avg_commute_min": 16.7
+   }
   },
   {
    "state": "California",
@@ -415,8 +787,20 @@
    "geoid": "0669070",
    "census_name": "Santa Barbara city",
    "sumlev": "162",
+   "county_fips": "06083",
+   "county_name": "Santa Barbara County (part)",
    "lat": 34.403592,
-   "lon": -119.713714
+   "lon": -119.713714,
+   "acs_2020_24": {
+    "median_household_income": 106182,
+    "median_home_value": 1570800,
+    "median_rent": 2413,
+    "poverty_rate": 14.0,
+    "median_age": 39.7,
+    "bachelors_or_higher_25plus": 51.9,
+    "owner_occupied_pct": 39.9,
+    "avg_commute_min": 17.3
+   }
   },
   {
    "state": "California",
@@ -428,8 +812,20 @@
    "geoid": "0669112",
    "census_name": "Santa Cruz city",
    "sumlev": "162",
+   "county_fips": "06087",
+   "county_name": "Santa Cruz County (part)",
    "lat": 36.974385,
-   "lon": -122.035268
+   "lon": -122.035268,
+   "acs_2020_24": {
+    "median_household_income": 115475,
+    "median_home_value": 1209000,
+    "median_rent": 2452,
+    "poverty_rate": 17.0,
+    "median_age": 31.1,
+    "bachelors_or_higher_25plus": 57.6,
+    "owner_occupied_pct": 48.4,
+    "avg_commute_min": 22.8
+   }
   },
   {
    "state": "California",
@@ -441,8 +837,20 @@
    "geoid": "0668154",
    "census_name": "San Luis Obispo city",
    "sumlev": "162",
+   "county_fips": "06079",
+   "county_name": "San Luis Obispo County (part)",
    "lat": 35.266195,
-   "lon": -120.668438
+   "lon": -120.668438,
+   "acs_2020_24": {
+    "median_household_income": 73685,
+    "median_home_value": 935100,
+    "median_rent": 1965,
+    "poverty_rate": 30.4,
+    "median_age": 26.3,
+    "bachelors_or_higher_25plus": 54.4,
+    "owner_occupied_pct": 40.3,
+    "avg_commute_min": 16.1
+   }
   },
   {
    "state": "California",
@@ -454,8 +862,20 @@
    "geoid": "0655254",
    "census_name": "Palm Springs city",
    "sumlev": "162",
+   "county_fips": "06065",
+   "county_name": "Riverside County (part)",
    "lat": 33.803361,
-   "lon": -116.53828
+   "lon": -116.53828,
+   "acs_2020_24": {
+    "median_household_income": 73119,
+    "median_home_value": 604000,
+    "median_rent": 1562,
+    "poverty_rate": 11.8,
+    "median_age": 58.5,
+    "bachelors_or_higher_25plus": 44.5,
+    "owner_occupied_pct": 65.9,
+    "avg_commute_min": 22.2
+   }
   },
   {
    "state": "Colorado",
@@ -467,8 +887,20 @@
    "geoid": "0820000",
    "census_name": "Denver city",
    "sumlev": "162",
+   "county_fips": "08031",
+   "county_name": "Denver County",
    "lat": 39.76185,
-   "lon": -104.881105
+   "lon": -104.881105,
+   "acs_2020_24": {
+    "median_household_income": 94718,
+    "median_home_value": 616000,
+    "median_rent": 1831,
+    "poverty_rate": 11.2,
+    "median_age": 35.3,
+    "bachelors_or_higher_25plus": 56.5,
+    "owner_occupied_pct": 48.8,
+    "avg_commute_min": 24.9
+   }
   },
   {
    "state": "Colorado",
@@ -480,8 +912,20 @@
    "geoid": "0816000",
    "census_name": "Colorado Springs city",
    "sumlev": "162",
+   "county_fips": "08041",
+   "county_name": "El Paso County (part)",
    "lat": 38.867255,
-   "lon": -104.760749
+   "lon": -104.760749,
+   "acs_2020_24": {
+    "median_household_income": 84818,
+    "median_home_value": 452600,
+    "median_rent": 1648,
+    "poverty_rate": 9.0,
+    "median_age": 35.7,
+    "bachelors_or_higher_25plus": 42.7,
+    "owner_occupied_pct": 60.9,
+    "avg_commute_min": 22.7
+   }
   },
   {
    "state": "Colorado",
@@ -493,8 +937,20 @@
    "geoid": "0827425",
    "census_name": "Fort Collins city",
    "sumlev": "162",
+   "county_fips": "08069",
+   "county_name": "Larimer County (part)",
    "lat": 40.548216,
-   "lon": -105.064833
+   "lon": -105.064833,
+   "acs_2020_24": {
+    "median_household_income": 85070,
+    "median_home_value": 577900,
+    "median_rent": 1690,
+    "poverty_rate": 15.8,
+    "median_age": 30.9,
+    "bachelors_or_higher_25plus": 60.7,
+    "owner_occupied_pct": 51.6,
+    "avg_commute_min": 19.5
+   }
   },
   {
    "state": "Colorado",
@@ -506,8 +962,20 @@
    "geoid": "0807850",
    "census_name": "Boulder city",
    "sumlev": "162",
+   "county_fips": "08013",
+   "county_name": "Boulder County (part)",
    "lat": 40.024431,
-   "lon": -105.251251
+   "lon": -105.251251,
+   "acs_2020_24": {
+    "median_household_income": 87493,
+    "median_home_value": 1039500,
+    "median_rent": 2018,
+    "poverty_rate": 21.5,
+    "median_age": 28.8,
+    "bachelors_or_higher_25plus": 76.8,
+    "owner_occupied_pct": 47.2,
+    "avg_commute_min": 18.1
+   }
   },
   {
    "state": "Colorado",
@@ -519,8 +987,20 @@
    "geoid": "0822035",
    "census_name": "Durango city",
    "sumlev": "162",
+   "county_fips": "08067",
+   "county_name": "La Plata County (part)",
    "lat": 37.264534,
-   "lon": -107.874124
+   "lon": -107.874124,
+   "acs_2020_24": {
+    "median_household_income": 78602,
+    "median_home_value": 668400,
+    "median_rent": 1636,
+    "poverty_rate": 13.0,
+    "median_age": 38.3,
+    "bachelors_or_higher_25plus": 60.4,
+    "owner_occupied_pct": 53.0,
+    "avg_commute_min": 14.3
+   }
   },
   {
    "state": "Connecticut",
@@ -532,8 +1012,20 @@
    "geoid": "0973000",
    "census_name": "Stamford city",
    "sumlev": "162",
+   "county_fips": "09190",
+   "county_name": "Western Connecticut Planning Region (part)",
    "lat": 41.079611,
-   "lon": -73.54608
+   "lon": -73.54608,
+   "acs_2020_24": {
+    "median_household_income": 111586,
+    "median_home_value": 624400,
+    "median_rent": 2276,
+    "poverty_rate": 10.1,
+    "median_age": 38.4,
+    "bachelors_or_higher_25plus": 51.7,
+    "owner_occupied_pct": 48.8,
+    "avg_commute_min": 28.5
+   }
   },
   {
    "state": "Connecticut",
@@ -545,8 +1037,20 @@
    "geoid": "0952000",
    "census_name": "New Haven city",
    "sumlev": "162",
+   "county_fips": "09170",
+   "county_name": "South Central Connecticut Planning Region (part)",
    "lat": 41.310809,
-   "lon": -72.924953
+   "lon": -72.924953,
+   "acs_2020_24": {
+    "median_household_income": 56851,
+    "median_home_value": 287100,
+    "median_rent": 1488,
+    "poverty_rate": 23.9,
+    "median_age": 31.9,
+    "bachelors_or_higher_25plus": 38.9,
+    "owner_occupied_pct": 28.4,
+    "avg_commute_min": 21.5
+   }
   },
   {
    "state": "Connecticut",
@@ -558,8 +1062,20 @@
    "geoid": "0937000",
    "census_name": "Hartford city",
    "sumlev": "162",
+   "county_fips": "09110",
+   "county_name": "Capitol Planning Region (part)",
    "lat": 41.765933,
-   "lon": -72.681579
+   "lon": -72.681579,
+   "acs_2020_24": {
+    "median_household_income": 46411,
+    "median_home_value": 228600,
+    "median_rent": 1269,
+    "poverty_rate": 26.3,
+    "median_age": 33.1,
+    "bachelors_or_higher_25plus": 19.4,
+    "owner_occupied_pct": 25.7,
+    "avg_commute_min": 23.1
+   }
   },
   {
    "state": "Connecticut",
@@ -571,8 +1087,20 @@
    "geoid": "0947290",
    "census_name": "Middletown city",
    "sumlev": "162",
+   "county_fips": "09130",
+   "county_name": "Lower Connecticut River Valley Planning Region (part)",
    "lat": 41.548611,
-   "lon": -72.656784
+   "lon": -72.656784,
+   "acs_2020_24": {
+    "median_household_income": 79438,
+    "median_home_value": 295300,
+    "median_rent": 1446,
+    "poverty_rate": 12.0,
+    "median_age": 38.1,
+    "bachelors_or_higher_25plus": 40.2,
+    "owner_occupied_pct": 52.9,
+    "avg_commute_min": 23.3
+   }
   },
   {
    "state": "Delaware",
@@ -584,8 +1112,20 @@
    "geoid": "1077580",
    "census_name": "Wilmington city",
    "sumlev": "162",
+   "county_fips": "10003",
+   "county_name": "New Castle County (part)",
    "lat": 39.735651,
-   "lon": -75.532104
+   "lon": -75.532104,
+   "acs_2020_24": {
+    "median_household_income": 58671,
+    "median_home_value": 231400,
+    "median_rent": 1224,
+    "poverty_rate": 21.4,
+    "median_age": 37.0,
+    "bachelors_or_higher_25plus": 33.1,
+    "owner_occupied_pct": 48.0,
+    "avg_commute_min": 23.5
+   }
   },
   {
    "state": "Delaware",
@@ -597,8 +1137,20 @@
    "geoid": "1021200",
    "census_name": "Dover city",
    "sumlev": "162",
+   "county_fips": "10001",
+   "county_name": "Kent County (part)",
    "lat": 39.160602,
-   "lon": -75.521659
+   "lon": -75.521659,
+   "acs_2020_24": {
+    "median_household_income": 60199,
+    "median_home_value": 258900,
+    "median_rent": 1344,
+    "poverty_rate": 15.0,
+    "median_age": 34.7,
+    "bachelors_or_higher_25plus": 26.7,
+    "owner_occupied_pct": 46.9,
+    "avg_commute_min": 22.9
+   }
   },
   {
    "state": "Delaware",
@@ -610,8 +1162,20 @@
    "geoid": "1050670",
    "census_name": "Newark city",
    "sumlev": "162",
+   "county_fips": "10003",
+   "county_name": "New Castle County (part)",
    "lat": 39.677649,
-   "lon": -75.757479
+   "lon": -75.757479,
+   "acs_2020_24": {
+    "median_household_income": 76912,
+    "median_home_value": 382500,
+    "median_rent": 1654,
+    "poverty_rate": 27.7,
+    "median_age": 22.1,
+    "bachelors_or_higher_25plus": 58.2,
+    "owner_occupied_pct": 50.7,
+    "avg_commute_min": 19.0
+   }
   },
   {
    "state": "Delaware",
@@ -623,8 +1187,20 @@
    "geoid": "1041830",
    "census_name": "Lewes city",
    "sumlev": "162",
+   "county_fips": "10005",
+   "county_name": "Sussex County (part)",
    "lat": 38.778644,
-   "lon": -75.143689
+   "lon": -75.143689,
+   "acs_2020_24": {
+    "median_household_income": 96393,
+    "median_home_value": 826100,
+    "median_rent": 381,
+    "poverty_rate": 7.9,
+    "median_age": 67.2,
+    "bachelors_or_higher_25plus": 67.8,
+    "owner_occupied_pct": 87.1,
+    "avg_commute_min": null
+   }
   },
   {
    "state": "District of Columbia",
@@ -636,8 +1212,20 @@
    "geoid": "1150000",
    "census_name": "Washington city",
    "sumlev": "162",
+   "county_fips": "11001",
+   "county_name": "District of Columbia",
    "lat": 38.904247,
-   "lon": -77.016517
+   "lon": -77.016517,
+   "acs_2020_24": {
+    "median_household_income": 109870,
+    "median_home_value": 737100,
+    "median_rent": 1954,
+    "poverty_rate": 15.4,
+    "median_age": 34.9,
+    "bachelors_or_higher_25plus": 64.2,
+    "owner_occupied_pct": 41.5,
+    "avg_commute_min": 30.0
+   }
   },
   {
    "state": "Florida",
@@ -649,8 +1237,20 @@
    "geoid": "1235000",
    "census_name": "Jacksonville city",
    "sumlev": "162",
+   "county_fips": "12031",
+   "county_name": "Duval County (part)",
    "lat": 30.336864,
-   "lon": -81.661603
+   "lon": -81.661603,
+   "acs_2020_24": {
+    "median_household_income": 69872,
+    "median_home_value": 293700,
+    "median_rent": 1465,
+    "poverty_rate": 14.5,
+    "median_age": 36.5,
+    "bachelors_or_higher_25plus": 33.2,
+    "owner_occupied_pct": 57.6,
+    "avg_commute_min": 24.1
+   }
   },
   {
    "state": "Florida",
@@ -662,8 +1262,20 @@
    "geoid": "1245000",
    "census_name": "Miami city",
    "sumlev": "162",
+   "county_fips": "12086",
+   "county_name": "Miami-Dade County (part)",
    "lat": 25.775163,
-   "lon": -80.208615
+   "lon": -80.208615,
+   "acs_2020_24": {
+    "median_household_income": 62462,
+    "median_home_value": 518100,
+    "median_rent": 1758,
+    "poverty_rate": 19.4,
+    "median_age": 39.3,
+    "bachelors_or_higher_25plus": 37.4,
+    "owner_occupied_pct": 30.8,
+    "avg_commute_min": 27.3
+   }
   },
   {
    "state": "Florida",
@@ -675,8 +1287,20 @@
    "geoid": "1271000",
    "census_name": "Tampa city",
    "sumlev": "162",
+   "county_fips": "12057",
+   "county_name": "Hillsborough County (part)",
    "lat": 27.970086,
-   "lon": -82.479673
+   "lon": -82.479673,
+   "acs_2020_24": {
+    "median_household_income": 75475,
+    "median_home_value": 420400,
+    "median_rent": 1701,
+    "poverty_rate": 15.5,
+    "median_age": 35.9,
+    "bachelors_or_higher_25plus": 45.7,
+    "owner_occupied_pct": 50.3,
+    "avg_commute_min": 24.8
+   }
   },
   {
    "state": "Florida",
@@ -688,8 +1312,20 @@
    "geoid": "1253000",
    "census_name": "Orlando city",
    "sumlev": "162",
+   "county_fips": "12095",
+   "county_name": "Orange County (part)",
    "lat": 28.40865,
-   "lon": -81.254805
+   "lon": -81.254805,
+   "acs_2020_24": {
+    "median_household_income": 72336,
+    "median_home_value": 394100,
+    "median_rent": 1747,
+    "poverty_rate": 14.7,
+    "median_age": 35.1,
+    "bachelors_or_higher_25plus": 42.5,
+    "owner_occupied_pct": 39.5,
+    "avg_commute_min": 26.2
+   }
   },
   {
    "state": "Florida",
@@ -701,8 +1337,20 @@
    "geoid": "1263000",
    "census_name": "St. Petersburg city",
    "sumlev": "162",
+   "county_fips": "12103",
+   "county_name": "Pinellas County (part)",
    "lat": 27.762727,
-   "lon": -82.644131
+   "lon": -82.644131,
+   "acs_2020_24": {
+    "median_household_income": 75192,
+    "median_home_value": 371100,
+    "median_rent": 1663,
+    "poverty_rate": 12.5,
+    "median_age": 43.1,
+    "bachelors_or_higher_25plus": 42.6,
+    "owner_occupied_pct": 62.8,
+    "avg_commute_min": 25.6
+   }
   },
   {
    "state": "Florida",
@@ -714,8 +1362,20 @@
    "geoid": "1258715",
    "census_name": "Port St. Lucie city",
    "sumlev": "162",
+   "county_fips": "12111",
+   "county_name": "St. Lucie County (part)",
    "lat": 27.280554,
-   "lon": -80.388261
+   "lon": -80.388261,
+   "acs_2020_24": {
+    "median_household_income": 80648,
+    "median_home_value": 369200,
+    "median_rent": 1937,
+    "poverty_rate": 9.5,
+    "median_age": 43.9,
+    "bachelors_or_higher_25plus": 28.1,
+    "owner_occupied_pct": 84.0,
+    "avg_commute_min": 30.5
+   }
   },
   {
    "state": "Florida",
@@ -727,8 +1387,20 @@
    "geoid": "1210275",
    "census_name": "Cape Coral city",
    "sumlev": "162",
+   "county_fips": "12071",
+   "county_name": "Lee County (part)",
    "lat": 26.643192,
-   "lon": -81.997364
+   "lon": -81.997364,
+   "acs_2020_24": {
+    "median_household_income": 78104,
+    "median_home_value": 373500,
+    "median_rent": 1858,
+    "poverty_rate": 10.7,
+    "median_age": 48.6,
+    "bachelors_or_higher_25plus": 26.9,
+    "owner_occupied_pct": 77.2,
+    "avg_commute_min": 29.9
+   }
   },
   {
    "state": "Florida",
@@ -740,8 +1412,20 @@
    "geoid": "1270600",
    "census_name": "Tallahassee city",
    "sumlev": "162",
+   "county_fips": "12073",
+   "county_name": "Leon County (part)",
    "lat": 30.453529,
-   "lon": -84.252272
+   "lon": -84.252272,
+   "acs_2020_24": {
+    "median_household_income": 57409,
+    "median_home_value": 294400,
+    "median_rent": 1293,
+    "poverty_rate": 23.6,
+    "median_age": 28.2,
+    "bachelors_or_higher_25plus": 51.3,
+    "owner_occupied_pct": 40.6,
+    "avg_commute_min": 19.1
+   }
   },
   {
    "state": "Florida",
@@ -753,8 +1437,20 @@
    "geoid": "1224000",
    "census_name": "Fort Lauderdale city",
    "sumlev": "162",
+   "county_fips": "12011",
+   "county_name": "Broward County (part)",
    "lat": 26.141227,
-   "lon": -80.146731
+   "lon": -80.146731,
+   "acs_2020_24": {
+    "median_household_income": 83130,
+    "median_home_value": 486700,
+    "median_rent": 1854,
+    "poverty_rate": 15.0,
+    "median_age": 42.8,
+    "bachelors_or_higher_25plus": 40.8,
+    "owner_occupied_pct": 54.1,
+    "avg_commute_min": 26.1
+   }
   },
   {
    "state": "Florida",
@@ -766,8 +1462,20 @@
    "geoid": "1225175",
    "census_name": "Gainesville city",
    "sumlev": "162",
+   "county_fips": "12001",
+   "county_name": "Alachua County (part)",
    "lat": 29.679537,
-   "lon": -82.346793
+   "lon": -82.346793,
+   "acs_2020_24": {
+    "median_household_income": 46195,
+    "median_home_value": 247500,
+    "median_rent": 1296,
+    "poverty_rate": 30.8,
+    "median_age": 26.5,
+    "bachelors_or_higher_25plus": 53.7,
+    "owner_occupied_pct": 37.7,
+    "avg_commute_min": 18.8
+   }
   },
   {
    "state": "Florida",
@@ -779,8 +1487,20 @@
    "geoid": "1276600",
    "census_name": "West Palm Beach city",
    "sumlev": "162",
+   "county_fips": "12099",
+   "county_name": "Palm Beach County (part)",
    "lat": 26.745114,
-   "lon": -80.127038
+   "lon": -80.127038,
+   "acs_2020_24": {
+    "median_household_income": 73446,
+    "median_home_value": 414200,
+    "median_rent": 1772,
+    "poverty_rate": 14.1,
+    "median_age": 41.1,
+    "bachelors_or_higher_25plus": 39.2,
+    "owner_occupied_pct": 50.5,
+    "avg_commute_min": 23.4
+   }
   },
   {
    "state": "Florida",
@@ -792,8 +1512,20 @@
    "geoid": "1238250",
    "census_name": "Lakeland city",
    "sumlev": "162",
+   "county_fips": "12105",
+   "county_name": "Polk County (part)",
    "lat": 28.055496,
-   "lon": -81.954772
+   "lon": -81.954772,
+   "acs_2020_24": {
+    "median_household_income": 64185,
+    "median_home_value": 249400,
+    "median_rent": 1395,
+    "poverty_rate": 13.2,
+    "median_age": 38.9,
+    "bachelors_or_higher_25plus": 29.4,
+    "owner_occupied_pct": 56.4,
+    "avg_commute_min": 23.1
+   }
   },
   {
    "state": "Florida",
@@ -805,8 +1537,20 @@
    "geoid": "1207300",
    "census_name": "Boca Raton city",
    "sumlev": "162",
+   "county_fips": "12099",
+   "county_name": "Palm Beach County (part)",
    "lat": 26.37269,
-   "lon": -80.103711
+   "lon": -80.103711,
+   "acs_2020_24": {
+    "median_household_income": 106273,
+    "median_home_value": 722700,
+    "median_rent": 2508,
+    "poverty_rate": 10.0,
+    "median_age": 46.0,
+    "bachelors_or_higher_25plus": 61.8,
+    "owner_occupied_pct": 65.7,
+    "avg_commute_min": 21.2
+   }
   },
   {
    "state": "Florida",
@@ -818,8 +1562,20 @@
    "geoid": "1224125",
    "census_name": "Fort Myers city",
    "sumlev": "162",
+   "county_fips": "12071",
+   "county_name": "Lee County (part)",
    "lat": 26.61982,
-   "lon": -81.831673
+   "lon": -81.831673,
+   "acs_2020_24": {
+    "median_household_income": 63732,
+    "median_home_value": 384500,
+    "median_rent": 1580,
+    "poverty_rate": 16.3,
+    "median_age": 41.3,
+    "bachelors_or_higher_25plus": 32.0,
+    "owner_occupied_pct": 49.1,
+    "avg_commute_min": 25.2
+   }
   },
   {
    "state": "Florida",
@@ -831,8 +1587,20 @@
    "geoid": "1243975",
    "census_name": "Melbourne city",
    "sumlev": "162",
+   "county_fips": "12009",
+   "county_name": "Brevard County (part)",
    "lat": 28.110438,
-   "lon": -80.662717
+   "lon": -80.662717,
+   "acs_2020_24": {
+    "median_household_income": 66991,
+    "median_home_value": 306400,
+    "median_rent": 1525,
+    "poverty_rate": 15.8,
+    "median_age": 42.5,
+    "bachelors_or_higher_25plus": 34.7,
+    "owner_occupied_pct": 59.7,
+    "avg_commute_min": 22.8
+   }
   },
   {
    "state": "Florida",
@@ -844,8 +1612,20 @@
    "geoid": "1216525",
    "census_name": "Daytona Beach city",
    "sumlev": "162",
+   "county_fips": "12127",
+   "county_name": "Volusia County (part)",
    "lat": 29.19071,
-   "lon": -81.097083
+   "lon": -81.097083,
+   "acs_2020_24": {
+    "median_household_income": 52058,
+    "median_home_value": 287700,
+    "median_rent": 1328,
+    "poverty_rate": 20.4,
+    "median_age": 40.3,
+    "bachelors_or_higher_25plus": 27.8,
+    "owner_occupied_pct": 47.5,
+    "avg_commute_min": 21.4
+   }
   },
   {
    "state": "Florida",
@@ -857,8 +1637,20 @@
    "geoid": "1250750",
    "census_name": "Ocala city",
    "sumlev": "162",
+   "county_fips": "12083",
+   "county_name": "Marion County (part)",
    "lat": 29.17751,
-   "lon": -82.151025
+   "lon": -82.151025,
+   "acs_2020_24": {
+    "median_household_income": 56376,
+    "median_home_value": 241400,
+    "median_rent": 1359,
+    "poverty_rate": 21.1,
+    "median_age": 39.2,
+    "bachelors_or_higher_25plus": 31.2,
+    "owner_occupied_pct": 52.1,
+    "avg_commute_min": 19.2
+   }
   },
   {
    "state": "Florida",
@@ -870,8 +1662,20 @@
    "geoid": "1264175",
    "census_name": "Sarasota city",
    "sumlev": "162",
+   "county_fips": "12115",
+   "county_name": "Sarasota County (part)",
    "lat": 27.338257,
-   "lon": -82.543721
+   "lon": -82.543721,
+   "acs_2020_24": {
+    "median_household_income": 72105,
+    "median_home_value": 463000,
+    "median_rent": 1684,
+    "poverty_rate": 15.0,
+    "median_age": 48.2,
+    "bachelors_or_higher_25plus": 41.8,
+    "owner_occupied_pct": 57.5,
+    "avg_commute_min": 20.7
+   }
   },
   {
    "state": "Florida",
@@ -883,8 +1687,20 @@
    "geoid": "1255925",
    "census_name": "Pensacola city",
    "sumlev": "162",
+   "county_fips": "12033",
+   "county_name": "Escambia County (part)",
    "lat": 30.440989,
-   "lon": -87.191242
+   "lon": -87.191242,
+   "acs_2020_24": {
+    "median_household_income": 74212,
+    "median_home_value": 314400,
+    "median_rent": 1322,
+    "poverty_rate": 12.6,
+    "median_age": 41.3,
+    "bachelors_or_higher_25plus": 43.0,
+    "owner_occupied_pct": 64.2,
+    "avg_commute_min": 22.0
+   }
   },
   {
    "state": "Florida",
@@ -896,8 +1712,20 @@
    "geoid": "1278300",
    "census_name": "Winter Park city",
    "sumlev": "162",
+   "county_fips": "12095",
+   "county_name": "Orange County (part)",
    "lat": 28.59663,
-   "lon": -81.345748
+   "lon": -81.345748,
+   "acs_2020_24": {
+    "median_household_income": 105724,
+    "median_home_value": 731400,
+    "median_rent": 1738,
+    "poverty_rate": 9.3,
+    "median_age": 44.0,
+    "bachelors_or_higher_25plus": 65.2,
+    "owner_occupied_pct": 66.2,
+    "avg_commute_min": 22.0
+   }
   },
   {
    "state": "Florida",
@@ -909,8 +1737,20 @@
    "geoid": "1273900",
    "census_name": "Venice city",
    "sumlev": "162",
+   "county_fips": "12115",
+   "county_name": "Sarasota County (part)",
    "lat": 27.116973,
-   "lon": -82.41519
+   "lon": -82.41519,
+   "acs_2020_24": {
+    "median_household_income": 76755,
+    "median_home_value": 434700,
+    "median_rent": 1606,
+    "poverty_rate": 9.2,
+    "median_age": 69.2,
+    "bachelors_or_higher_25plus": 46.3,
+    "owner_occupied_pct": 80.4,
+    "avg_commute_min": 26.1
+   }
   },
   {
    "state": "Florida",
@@ -921,8 +1761,19 @@
    "geoid": "32082",
    "census_name": "ZIP area 32082 (ZCTA5 32082); not a Census place",
    "sumlev": "860",
+   "county_fips": "12109",
    "lat": 30.111553,
    "lon": -81.371747,
+   "acs_2020_24": {
+    "median_household_income": 124558,
+    "median_home_value": 792600,
+    "median_rent": 1925,
+    "poverty_rate": 4.4,
+    "median_age": 53.1,
+    "bachelors_or_higher_25plus": 70.5,
+    "owner_occupied_pct": 83.2,
+    "avg_commute_min": 23.3
+   },
    "added_by": "Alistair, Dec 15"
   },
   {
@@ -935,8 +1786,20 @@
    "geoid": "1236550",
    "census_name": "Key West city",
    "sumlev": "162",
+   "county_fips": "12087",
+   "county_name": "Monroe County (part)",
    "lat": 24.565063,
-   "lon": -81.775539
+   "lon": -81.775539,
+   "acs_2020_24": {
+    "median_household_income": 87037,
+    "median_home_value": 852400,
+    "median_rent": 2220,
+    "poverty_rate": 10.9,
+    "median_age": 46.1,
+    "bachelors_or_higher_25plus": 41.3,
+    "owner_occupied_pct": 49.2,
+    "avg_commute_min": 14.8
+   }
   },
   {
    "state": "Florida",
@@ -948,8 +1811,20 @@
    "geoid": "1247625",
    "census_name": "Naples city",
    "sumlev": "162",
+   "county_fips": "12021",
+   "county_name": "Collier County (part)",
    "lat": 26.150485,
-   "lon": -81.795299
+   "lon": -81.795299,
+   "acs_2020_24": {
+    "median_household_income": 153182,
+    "median_home_value": 1525600,
+    "median_rent": 2305,
+    "poverty_rate": 6.5,
+    "median_age": 67.3,
+    "bachelors_or_higher_25plus": 64.3,
+    "owner_occupied_pct": 82.1,
+    "avg_commute_min": 22.4
+   }
   },
   {
    "state": "Florida",
@@ -961,8 +1836,20 @@
    "geoid": "1262500",
    "census_name": "St. Augustine city",
    "sumlev": "162",
+   "county_fips": "12109",
+   "county_name": "St. Johns County (part)",
    "lat": 29.896152,
-   "lon": -81.311128
+   "lon": -81.311128,
+   "acs_2020_24": {
+    "median_household_income": 78151,
+    "median_home_value": 439800,
+    "median_rent": 1653,
+    "poverty_rate": 14.1,
+    "median_age": 49.9,
+    "bachelors_or_higher_25plus": 44.6,
+    "owner_occupied_pct": 63.0,
+    "avg_commute_min": 20.1
+   }
   },
   {
    "state": "Florida",
@@ -972,8 +1859,20 @@
    "geoid": "1271625",
    "census_name": "The Villages CDP",
    "sumlev": "CDP",
+   "county_fips": "12119",
+   "county_name": "Sumter County (part)",
    "lat": 28.898947,
-   "lon": -81.993737
+   "lon": -81.993737,
+   "acs_2020_24": {
+    "median_household_income": 77622,
+    "median_home_value": 400100,
+    "median_rent": 1397,
+    "poverty_rate": 4.7,
+    "median_age": 74.1,
+    "bachelors_or_higher_25plus": 42.8,
+    "owner_occupied_pct": 93.3,
+    "avg_commute_min": 21.2
+   }
   },
   {
    "state": "Georgia",
@@ -985,8 +1884,20 @@
    "geoid": "1304000",
    "census_name": "Atlanta city",
    "sumlev": "162",
+   "county_fips": "13121",
+   "county_name": "Fulton County (part)",
    "lat": 33.762909,
-   "lon": -84.422675
+   "lon": -84.422675,
+   "acs_2020_24": {
+    "median_household_income": 85652,
+    "median_home_value": 439600,
+    "median_rent": 1711,
+    "poverty_rate": 16.9,
+    "median_age": 34.2,
+    "bachelors_or_higher_25plus": 59.2,
+    "owner_occupied_pct": 46.4,
+    "avg_commute_min": 26.5
+   }
   },
   {
    "state": "Georgia",
@@ -998,8 +1909,20 @@
    "geoid": "1304204",
    "census_name": "Augusta-Richmond County consolidated government (balance)",
    "sumlev": "162",
+   "county_fips": "13245",
+   "county_name": "Richmond County (part)",
    "lat": 33.365531,
-   "lon": -82.073422
+   "lon": -82.073422,
+   "acs_2020_24": {
+    "median_household_income": 55485,
+    "median_home_value": 178400,
+    "median_rent": 1142,
+    "poverty_rate": 20.1,
+    "median_age": 35.2,
+    "bachelors_or_higher_25plus": 24.7,
+    "owner_occupied_pct": 50.8,
+    "avg_commute_min": 21.1
+   }
   },
   {
    "state": "Georgia",
@@ -1011,8 +1934,20 @@
    "geoid": "1349008",
    "census_name": "Macon-Bibb County",
    "sumlev": "162",
+   "county_fips": "13021",
+   "county_name": "Bibb County",
    "lat": 32.80899,
-   "lon": -83.69406
+   "lon": -83.69406,
+   "acs_2020_24": {
+    "median_household_income": 51234,
+    "median_home_value": 174500,
+    "median_rent": 1066,
+    "poverty_rate": 24.7,
+    "median_age": 36.8,
+    "bachelors_or_higher_25plus": 26.3,
+    "owner_occupied_pct": 51.4,
+    "avg_commute_min": 22.2
+   }
   },
   {
    "state": "Georgia",
@@ -1024,8 +1959,20 @@
    "geoid": "1369000",
    "census_name": "Savannah city",
    "sumlev": "162",
+   "county_fips": "13051",
+   "county_name": "Chatham County (part)",
    "lat": 32.018043,
-   "lon": -81.196492
+   "lon": -81.196492,
+   "acs_2020_24": {
+    "median_household_income": 57137,
+    "median_home_value": 248900,
+    "median_rent": 1382,
+    "poverty_rate": 19.7,
+    "median_age": 34.0,
+    "bachelors_or_higher_25plus": 33.3,
+    "owner_occupied_pct": 45.4,
+    "avg_commute_min": 20.7
+   }
   },
   {
    "state": "Georgia",
@@ -1037,8 +1984,20 @@
    "geoid": "1303440",
    "census_name": "Athens-Clarke County unified government (balance)",
    "sumlev": "162",
+   "county_fips": "13059",
+   "county_name": "Clarke County (part)",
    "lat": 33.949597,
-   "lon": -83.370088
+   "lon": -83.370088,
+   "acs_2020_24": {
+    "median_household_income": 52974,
+    "median_home_value": 299200,
+    "median_rent": 1219,
+    "poverty_rate": 26.5,
+    "median_age": 29.4,
+    "bachelors_or_higher_25plus": 47.3,
+    "owner_occupied_pct": 40.7,
+    "avg_commute_min": 20.6
+   }
   },
   {
    "state": "Georgia",
@@ -1050,8 +2009,20 @@
    "geoid": "1301696",
    "census_name": "Alpharetta city",
    "sumlev": "162",
+   "county_fips": "13121",
+   "county_name": "Fulton County (part)",
    "lat": 34.070866,
-   "lon": -84.27265
+   "lon": -84.27265,
+   "acs_2020_24": {
+    "median_household_income": 147612,
+    "median_home_value": 649000,
+    "median_rent": 1948,
+    "poverty_rate": 5.6,
+    "median_age": 41.3,
+    "bachelors_or_higher_25plus": 70.7,
+    "owner_occupied_pct": 65.1,
+    "avg_commute_min": 26.3
+   }
   },
   {
    "state": "Georgia",
@@ -1063,8 +2034,20 @@
    "geoid": "1322052",
    "census_name": "Decatur city",
    "sumlev": "162",
+   "county_fips": "13089",
+   "county_name": "DeKalb County (part)",
    "lat": 33.771067,
-   "lon": -84.295784
+   "lon": -84.295784,
+   "acs_2020_24": {
+    "median_household_income": 139397,
+    "median_home_value": 701400,
+    "median_rent": 1655,
+    "poverty_rate": 6.2,
+    "median_age": 39.8,
+    "bachelors_or_higher_25plus": 76.3,
+    "owner_occupied_pct": 63.9,
+    "avg_commute_min": 25.9
+   }
   },
   {
    "state": "Georgia",
@@ -1076,8 +2059,20 @@
    "geoid": "1311560",
    "census_name": "Brunswick city",
    "sumlev": "162",
+   "county_fips": "13127",
+   "county_name": "Glynn County (part)",
    "lat": 31.136149,
-   "lon": -81.466936
+   "lon": -81.466936,
+   "acs_2020_24": {
+    "median_household_income": 40288,
+    "median_home_value": 155900,
+    "median_rent": 951,
+    "poverty_rate": 30.9,
+    "median_age": 38.0,
+    "bachelors_or_higher_25plus": 19.4,
+    "owner_occupied_pct": 43.4,
+    "avg_commute_min": null
+   }
   },
   {
    "state": "Georgia",
@@ -1089,8 +2084,20 @@
    "geoid": "1321240",
    "census_name": "Dahlonega city",
    "sumlev": "162",
+   "county_fips": "13187",
+   "county_name": "Lumpkin County (part)",
    "lat": 34.529909,
-   "lon": -83.979579
+   "lon": -83.979579,
+   "acs_2020_24": {
+    "median_household_income": 77516,
+    "median_home_value": 531100,
+    "median_rent": 1220,
+    "poverty_rate": 35.9,
+    "median_age": 21.2,
+    "bachelors_or_higher_25plus": 50.0,
+    "owner_occupied_pct": 58.8,
+    "avg_commute_min": 21.0
+   }
   },
   {
    "state": "Georgia",
@@ -1102,8 +2109,20 @@
    "geoid": "1308928",
    "census_name": "Blue Ridge city",
    "sumlev": "162",
+   "county_fips": "13111",
+   "county_name": "Fannin County (part)",
    "lat": 34.866491,
    "lon": -84.321858,
+   "acs_2020_24": {
+    "median_household_income": 44773,
+    "median_home_value": 348200,
+    "median_rent": 851,
+    "poverty_rate": 20.5,
+    "median_age": 46.5,
+    "bachelors_or_higher_25plus": 24.0,
+    "owner_occupied_pct": 33.8,
+    "avg_commute_min": null
+   },
    "added_by": "Alistair, Dec 15 (more Appalachia)"
   },
   {
@@ -1116,8 +2135,20 @@
    "geoid": "1571550",
    "census_name": "Urban Honolulu CDP",
    "sumlev": "162",
+   "county_fips": "15003",
+   "county_name": "Honolulu County (part)",
    "lat": 21.324347,
-   "lon": -157.84764
+   "lon": -157.84764,
+   "acs_2020_24": {
+    "median_household_income": 86504,
+    "median_home_value": 843400,
+    "median_rent": 1823,
+    "poverty_rate": 11.9,
+    "median_age": 43.0,
+    "bachelors_or_higher_25plus": 41.5,
+    "owner_occupied_pct": 48.9,
+    "avg_commute_min": 21.9
+   }
   },
   {
    "state": "Hawaii",
@@ -1127,8 +2158,20 @@
    "geoid": "1514650",
    "census_name": "Hilo CDP",
    "sumlev": "CDP",
+   "county_fips": "15001",
+   "county_name": "Hawaii County (part)",
    "lat": 19.688748,
-   "lon": -155.082892
+   "lon": -155.082892,
+   "acs_2020_24": {
+    "median_household_income": 81779,
+    "median_home_value": 483000,
+    "median_rent": 1427,
+    "poverty_rate": 14.5,
+    "median_age": 42.7,
+    "bachelors_or_higher_25plus": 34.6,
+    "owner_occupied_pct": 66.1,
+    "avg_commute_min": 20.3
+   }
   },
   {
    "state": "Hawaii",
@@ -1138,8 +2181,20 @@
    "geoid": "1536500",
    "census_name": "Kihei CDP",
    "sumlev": "CDP",
+   "county_fips": "15009",
+   "county_name": "Maui County (part)",
    "lat": 20.766087,
-   "lon": -156.435214
+   "lon": -156.435214,
+   "acs_2020_24": {
+    "median_household_income": 87772,
+    "median_home_value": 919900,
+    "median_rent": 2045,
+    "poverty_rate": 7.4,
+    "median_age": 43.1,
+    "bachelors_or_higher_25plus": 31.4,
+    "owner_occupied_pct": 59.3,
+    "avg_commute_min": 22.1
+   }
   },
   {
    "state": "Idaho",
@@ -1151,8 +2206,20 @@
    "geoid": "1608830",
    "census_name": "Boise City city",
    "sumlev": "162",
+   "county_fips": "16001",
+   "county_name": "Ada County (part)",
    "lat": 43.599335,
-   "lon": -116.229817
+   "lon": -116.229817,
+   "acs_2020_24": {
+    "median_household_income": 83904,
+    "median_home_value": 484800,
+    "median_rent": 1446,
+    "poverty_rate": 10.6,
+    "median_age": 38.6,
+    "bachelors_or_higher_25plus": 47.5,
+    "owner_occupied_pct": 63.2,
+    "avg_commute_min": 18.9
+   }
   },
   {
    "state": "Idaho",
@@ -1164,8 +2231,20 @@
    "geoid": "1652120",
    "census_name": "Meridian city",
    "sumlev": "162",
+   "county_fips": "16001",
+   "county_name": "Ada County (part)",
    "lat": 43.61149,
-   "lon": -116.400662
+   "lon": -116.400662,
+   "acs_2020_24": {
+    "median_household_income": 100795,
+    "median_home_value": 531600,
+    "median_rent": 1805,
+    "poverty_rate": 6.0,
+    "median_age": 37.5,
+    "bachelors_or_higher_25plus": 44.2,
+    "owner_occupied_pct": 74.6,
+    "avg_commute_min": 22.4
+   }
   },
   {
    "state": "Idaho",
@@ -1177,8 +2256,20 @@
    "geoid": "1639700",
    "census_name": "Idaho Falls city",
    "sumlev": "162",
+   "county_fips": "16019",
+   "county_name": "Bonneville County (part)",
    "lat": 43.489616,
-   "lon": -112.03534
+   "lon": -112.03534,
+   "acs_2020_24": {
+    "median_household_income": 73110,
+    "median_home_value": 335500,
+    "median_rent": 1075,
+    "poverty_rate": 11.5,
+    "median_age": 33.7,
+    "bachelors_or_higher_25plus": 31.7,
+    "owner_occupied_pct": 64.2,
+    "avg_commute_min": 18.9
+   }
   },
   {
    "state": "Idaho",
@@ -1190,8 +2281,20 @@
    "geoid": "1616750",
    "census_name": "Coeur d'Alene city",
    "sumlev": "162",
+   "county_fips": "16055",
+   "county_name": "Kootenai County (part)",
    "lat": 47.702887,
-   "lon": -116.795799
+   "lon": -116.795799,
+   "acs_2020_24": {
+    "median_household_income": 72338,
+    "median_home_value": 483500,
+    "median_rent": 1468,
+    "poverty_rate": 9.2,
+    "median_age": 40.1,
+    "bachelors_or_higher_25plus": 31.2,
+    "owner_occupied_pct": 59.5,
+    "avg_commute_min": 18.1
+   }
   },
   {
    "state": "Idaho",
@@ -1203,8 +2306,20 @@
    "geoid": "1682810",
    "census_name": "Twin Falls city",
    "sumlev": "162",
+   "county_fips": "16083",
+   "county_name": "Twin Falls County (part)",
    "lat": 42.563807,
-   "lon": -114.460597
+   "lon": -114.460597,
+   "acs_2020_24": {
+    "median_household_income": 61205,
+    "median_home_value": 321300,
+    "median_rent": 1082,
+    "poverty_rate": 11.4,
+    "median_age": 35.1,
+    "bachelors_or_higher_25plus": 24.5,
+    "owner_occupied_pct": 64.1,
+    "avg_commute_min": 15.7
+   }
   },
   {
    "state": "Idaho",
@@ -1216,8 +2331,20 @@
    "geoid": "1672100",
    "census_name": "Sandpoint city",
    "sumlev": "162",
+   "county_fips": "16017",
+   "county_name": "Bonner County (part)",
    "lat": 48.281694,
-   "lon": -116.560013
+   "lon": -116.560013,
+   "acs_2020_24": {
+    "median_household_income": 72289,
+    "median_home_value": 465600,
+    "median_rent": 1125,
+    "poverty_rate": 14.6,
+    "median_age": 41.5,
+    "bachelors_or_higher_25plus": 36.6,
+    "owner_occupied_pct": 57.5,
+    "avg_commute_min": null
+   }
   },
   {
    "state": "Illinois",
@@ -1229,8 +2356,20 @@
    "geoid": "1714000",
    "census_name": "Chicago city",
    "sumlev": "162",
+   "county_fips": "17031",
+   "county_name": "Cook County (part)",
    "lat": 41.837045,
-   "lon": -87.684939
+   "lon": -87.684939,
+   "acs_2020_24": {
+    "median_household_income": 77902,
+    "median_home_value": 334100,
+    "median_rent": 1440,
+    "poverty_rate": 16.8,
+    "median_age": 35.8,
+    "bachelors_or_higher_25plus": 44.3,
+    "owner_occupied_pct": 46.0,
+    "avg_commute_min": 33.1
+   }
   },
   {
    "state": "Illinois",
@@ -1242,8 +2381,20 @@
    "geoid": "1751622",
    "census_name": "Naperville city",
    "sumlev": "162",
+   "county_fips": "17043",
+   "county_name": "DuPage County (part)",
    "lat": 41.749173,
-   "lon": -88.162019
+   "lon": -88.162019,
+   "acs_2020_24": {
+    "median_household_income": 155105,
+    "median_home_value": 540200,
+    "median_rent": 1885,
+    "poverty_rate": 4.4,
+    "median_age": 40.4,
+    "bachelors_or_higher_25plus": 72.5,
+    "owner_occupied_pct": 74.8,
+    "avg_commute_min": 30.5
+   }
   },
   {
    "state": "Illinois",
@@ -1255,8 +2406,20 @@
    "geoid": "1772000",
    "census_name": "Springfield city",
    "sumlev": "162",
+   "county_fips": "17167",
+   "county_name": "Sangamon County (part)",
    "lat": 39.791063,
-   "lon": -89.644572
+   "lon": -89.644572,
+   "acs_2020_24": {
+    "median_household_income": 66064,
+    "median_home_value": 162100,
+    "median_rent": 975,
+    "poverty_rate": 16.8,
+    "median_age": 41.0,
+    "bachelors_or_higher_25plus": 36.3,
+    "owner_occupied_pct": 64.3,
+    "avg_commute_min": 17.4
+   }
   },
   {
    "state": "Illinois",
@@ -1268,8 +2431,20 @@
    "geoid": "1712385",
    "census_name": "Champaign city",
    "sumlev": "162",
+   "county_fips": "17019",
+   "county_name": "Champaign County (part)",
    "lat": 40.114099,
-   "lon": -88.274619
+   "lon": -88.274619,
+   "acs_2020_24": {
+    "median_household_income": 56118,
+    "median_home_value": 210900,
+    "median_rent": 1123,
+    "poverty_rate": 25.9,
+    "median_age": 26.6,
+    "bachelors_or_higher_25plus": 52.7,
+    "owner_occupied_pct": 43.8,
+    "avg_commute_min": 14.9
+   }
   },
   {
    "state": "Illinois",
@@ -1281,8 +2456,20 @@
    "geoid": "1724582",
    "census_name": "Evanston city",
    "sumlev": "162",
+   "county_fips": "17031",
+   "county_name": "Cook County (part)",
    "lat": 42.046391,
-   "lon": -87.694352
+   "lon": -87.694352,
+   "acs_2020_24": {
+    "median_household_income": 96434,
+    "median_home_value": 481200,
+    "median_rent": 1762,
+    "poverty_rate": 11.8,
+    "median_age": 38.4,
+    "bachelors_or_higher_25plus": 69.5,
+    "owner_occupied_pct": 56.2,
+    "avg_commute_min": 27.5
+   }
   },
   {
    "state": "Illinois",
@@ -1294,8 +2481,20 @@
    "geoid": "1728300",
    "census_name": "Galena city",
    "sumlev": "162",
+   "county_fips": "17085",
+   "county_name": "Jo Daviess County (part)",
    "lat": 42.42206,
-   "lon": -90.427804
+   "lon": -90.427804,
+   "acs_2020_24": {
+    "median_household_income": 58689,
+    "median_home_value": 233200,
+    "median_rent": 836,
+    "poverty_rate": 6.4,
+    "median_age": 57.0,
+    "bachelors_or_higher_25plus": 36.3,
+    "owner_occupied_pct": 56.0,
+    "avg_commute_min": null
+   }
   },
   {
    "state": "Indiana",
@@ -1307,8 +2506,20 @@
    "geoid": "1836003",
    "census_name": "Indianapolis city",
    "sumlev": "170",
+   "county_fips": "18097",
+   "county_name": "Marion County (part)",
    "lat": 39.776664,
-   "lon": -86.145935
+   "lon": -86.145935,
+   "acs_2020_24": {
+    "median_household_income": 66219,
+    "median_home_value": 224800,
+    "median_rent": 1156,
+    "poverty_rate": 15.8,
+    "median_age": 34.3,
+    "bachelors_or_higher_25plus": 34.9,
+    "owner_occupied_pct": 56.0,
+    "avg_commute_min": 24.6
+   }
   },
   {
    "state": "Indiana",
@@ -1320,8 +2531,20 @@
    "geoid": "1825000",
    "census_name": "Fort Wayne city",
    "sumlev": "162",
+   "county_fips": "18003",
+   "county_name": "Allen County (part)",
    "lat": 41.088193,
-   "lon": -85.142791
+   "lon": -85.142791,
+   "acs_2020_24": {
+    "median_household_income": 61422,
+    "median_home_value": 188900,
+    "median_rent": 999,
+    "poverty_rate": 16.0,
+    "median_age": 35.0,
+    "bachelors_or_higher_25plus": 29.0,
+    "owner_occupied_pct": 61.9,
+    "avg_commute_min": 21.5
+   }
   },
   {
    "state": "Indiana",
@@ -1333,8 +2556,20 @@
    "geoid": "1823278",
    "census_name": "Fishers city",
    "sumlev": "162",
+   "county_fips": "18057",
+   "county_name": "Hamilton County (part)",
    "lat": 39.96183,
-   "lon": -85.968364
+   "lon": -85.968364,
+   "acs_2020_24": {
+    "median_household_income": 130203,
+    "median_home_value": 391000,
+    "median_rent": 1611,
+    "poverty_rate": 4.0,
+    "median_age": 37.6,
+    "bachelors_or_higher_25plus": 66.4,
+    "owner_occupied_pct": 76.2,
+    "avg_commute_min": 26.7
+   }
   },
   {
    "state": "Indiana",
@@ -1346,8 +2581,20 @@
    "geoid": "1810342",
    "census_name": "Carmel city",
    "sumlev": "162",
+   "county_fips": "18057",
+   "county_name": "Hamilton County (part)",
    "lat": 39.965479,
-   "lon": -86.148369
+   "lon": -86.148369,
+   "acs_2020_24": {
+    "median_household_income": 141505,
+    "median_home_value": 486800,
+    "median_rent": 1712,
+    "poverty_rate": 3.9,
+    "median_age": 40.6,
+    "bachelors_or_higher_25plus": 74.4,
+    "owner_occupied_pct": 74.3,
+    "avg_commute_min": 24.6
+   }
   },
   {
    "state": "Indiana",
@@ -1359,8 +2606,20 @@
    "geoid": "1805860",
    "census_name": "Bloomington city",
    "sumlev": "162",
+   "county_fips": "18105",
+   "county_name": "Monroe County (part)",
    "lat": 39.1637,
-   "lon": -86.524264
+   "lon": -86.524264,
+   "acs_2020_24": {
+    "median_household_income": 50465,
+    "median_home_value": 321400,
+    "median_rent": 1200,
+    "poverty_rate": 29.8,
+    "median_age": 25.1,
+    "bachelors_or_higher_25plus": 58.8,
+    "owner_occupied_pct": 34.7,
+    "avg_commute_min": 17.5
+   }
   },
   {
    "state": "Iowa",
@@ -1372,8 +2631,20 @@
    "geoid": "1921000",
    "census_name": "Des Moines city",
    "sumlev": "162",
+   "county_fips": "19153",
+   "county_name": "Polk County (part)",
    "lat": 41.57259,
-   "lon": -93.610243
+   "lon": -93.610243,
+   "acs_2020_24": {
+    "median_household_income": 65932,
+    "median_home_value": 194700,
+    "median_rent": 1090,
+    "poverty_rate": 15.0,
+    "median_age": 34.6,
+    "bachelors_or_higher_25plus": 29.7,
+    "owner_occupied_pct": 60.5,
+    "avg_commute_min": 19.5
+   }
   },
   {
    "state": "Iowa",
@@ -1385,8 +2656,20 @@
    "geoid": "1912000",
    "census_name": "Cedar Rapids city",
    "sumlev": "162",
+   "county_fips": "19113",
+   "county_name": "Linn County (part)",
    "lat": 41.96419,
-   "lon": -91.67917
+   "lon": -91.67917,
+   "acs_2020_24": {
+    "median_household_income": 70424,
+    "median_home_value": 187100,
+    "median_rent": 967,
+    "poverty_rate": 10.8,
+    "median_age": 37.3,
+    "bachelors_or_higher_25plus": 33.1,
+    "owner_occupied_pct": 68.5,
+    "avg_commute_min": 18.6
+   }
   },
   {
    "state": "Iowa",
@@ -1398,8 +2681,20 @@
    "geoid": "1938595",
    "census_name": "Iowa City city",
    "sumlev": "162",
+   "county_fips": "19103",
+   "county_name": "Johnson County (part)",
    "lat": 41.655661,
-   "lon": -91.530859
+   "lon": -91.530859,
+   "acs_2020_24": {
+    "median_household_income": 58546,
+    "median_home_value": 285900,
+    "median_rent": 1094,
+    "poverty_rate": 26.3,
+    "median_age": 26.2,
+    "bachelors_or_higher_25plus": 60.5,
+    "owner_occupied_pct": 47.2,
+    "avg_commute_min": 17.3
+   }
   },
   {
    "state": "Iowa",
@@ -1411,8 +2706,20 @@
    "geoid": "1901855",
    "census_name": "Ames city",
    "sumlev": "162",
+   "county_fips": "19169",
+   "county_name": "Story County (part)",
    "lat": 42.026327,
-   "lon": -93.621264
+   "lon": -93.621264,
+   "acs_2020_24": {
+    "median_household_income": 60991,
+    "median_home_value": 277400,
+    "median_rent": 1023,
+    "poverty_rate": 25.5,
+    "median_age": 23.3,
+    "bachelors_or_higher_25plus": 65.8,
+    "owner_occupied_pct": 42.1,
+    "avg_commute_min": 15.6
+   }
   },
   {
    "state": "Kansas",
@@ -1424,8 +2731,20 @@
    "geoid": "2079000",
    "census_name": "Wichita city",
    "sumlev": "162",
+   "county_fips": "20173",
+   "county_name": "Sedgwick County (part)",
    "lat": 37.690638,
-   "lon": -97.345836
+   "lon": -97.345836,
+   "acs_2020_24": {
+    "median_household_income": 64620,
+    "median_home_value": 190800,
+    "median_rent": 975,
+    "poverty_rate": 15.9,
+    "median_age": 35.7,
+    "bachelors_or_higher_25plus": 31.1,
+    "owner_occupied_pct": 58.9,
+    "avg_commute_min": 18.4
+   }
   },
   {
    "state": "Kansas",
@@ -1437,8 +2756,20 @@
    "geoid": "2053775",
    "census_name": "Overland Park city",
    "sumlev": "162",
+   "county_fips": "20091",
+   "county_name": "Johnson County (part)",
    "lat": 38.889042,
-   "lon": -94.690584
+   "lon": -94.690584,
+   "acs_2020_24": {
+    "median_household_income": 104834,
+    "median_home_value": 413600,
+    "median_rent": 1515,
+    "poverty_rate": 5.6,
+    "median_age": 38.6,
+    "bachelors_or_higher_25plus": 63.7,
+    "owner_occupied_pct": 60.5,
+    "avg_commute_min": 19.7
+   }
   },
   {
    "state": "Kansas",
@@ -1450,8 +2781,20 @@
    "geoid": "2038900",
    "census_name": "Lawrence city",
    "sumlev": "162",
+   "county_fips": "20045",
+   "county_name": "Douglas County (part)",
    "lat": 38.959551,
-   "lon": -95.265468
+   "lon": -95.265468,
+   "acs_2020_24": {
+    "median_household_income": 65009,
+    "median_home_value": 292700,
+    "median_rent": 1091,
+    "poverty_rate": 17.4,
+    "median_age": 29.3,
+    "bachelors_or_higher_25plus": 55.8,
+    "owner_occupied_pct": 43.6,
+    "avg_commute_min": 19.8
+   }
   },
   {
    "state": "Kansas",
@@ -1463,8 +2806,20 @@
    "geoid": "2044250",
    "census_name": "Manhattan city",
    "sumlev": "162",
+   "county_fips": "20161",
+   "county_name": "Riley County (part)",
    "lat": 39.188307,
-   "lon": -96.605864
+   "lon": -96.605864,
+   "acs_2020_24": {
+    "median_household_income": 60172,
+    "median_home_value": 246700,
+    "median_rent": 1003,
+    "poverty_rate": 23.3,
+    "median_age": 25.7,
+    "bachelors_or_higher_25plus": 53.3,
+    "owner_occupied_pct": 43.5,
+    "avg_commute_min": 17.3
+   }
   },
   {
    "state": "Kentucky",
@@ -1476,8 +2831,20 @@
    "geoid": "2148006",
    "census_name": "Louisville/Jefferson County metro government",
    "sumlev": "170",
+   "county_fips": "21111",
+   "county_name": "Jefferson County (part)",
    "lat": 38.165376,
-   "lon": -85.647377
+   "lon": -85.647377,
+   "acs_2020_24": {
+    "median_household_income": 66849,
+    "median_home_value": 233900,
+    "median_rent": 1120,
+    "poverty_rate": 15.8,
+    "median_age": 37.7,
+    "bachelors_or_higher_25plus": 33.8,
+    "owner_occupied_pct": 60.7,
+    "avg_commute_min": 22.5
+   }
   },
   {
    "state": "Kentucky",
@@ -1489,8 +2856,20 @@
    "geoid": "2146027",
    "census_name": "Lexington-Fayette urban county",
    "sumlev": "162",
+   "county_fips": "21067",
+   "county_name": "Fayette County",
    "lat": 38.040678,
-   "lon": -84.458272
+   "lon": -84.458272,
+   "acs_2020_24": {
+    "median_household_income": 69479,
+    "median_home_value": 293500,
+    "median_rent": 1164,
+    "poverty_rate": 14.9,
+    "median_age": 35.3,
+    "bachelors_or_higher_25plus": 48.3,
+    "owner_occupied_pct": 53.8,
+    "avg_commute_min": 20.9
+   }
   },
   {
    "state": "Kentucky",
@@ -1502,8 +2881,20 @@
    "geoid": "2108902",
    "census_name": "Bowling Green city",
    "sumlev": "162",
+   "county_fips": "21227",
+   "county_name": "Warren County (part)",
    "lat": 36.976832,
-   "lon": -86.433661
+   "lon": -86.433661,
+   "acs_2020_24": {
+    "median_household_income": 48873,
+    "median_home_value": 241900,
+    "median_rent": 998,
+    "poverty_rate": 25.6,
+    "median_age": 28.7,
+    "bachelors_or_higher_25plus": 31.2,
+    "owner_occupied_pct": 36.6,
+    "avg_commute_min": 17.8
+   }
   },
   {
    "state": "Kentucky",
@@ -1515,8 +2906,20 @@
    "geoid": "2117848",
    "census_name": "Covington city",
    "sumlev": "162",
+   "county_fips": "21117",
+   "county_name": "Kenton County (part)",
    "lat": 39.035109,
-   "lon": -84.519648
+   "lon": -84.519648,
+   "acs_2020_24": {
+    "median_household_income": 61166,
+    "median_home_value": 187300,
+    "median_rent": 1006,
+    "poverty_rate": 20.8,
+    "median_age": 37.6,
+    "bachelors_or_higher_25plus": 32.2,
+    "owner_occupied_pct": 51.8,
+    "avg_commute_min": 21.8
+   }
   },
   {
    "state": "Kentucky",
@@ -1528,8 +2931,20 @@
    "geoid": "2158836",
    "census_name": "Paducah city",
    "sumlev": "162",
+   "county_fips": "21145",
+   "county_name": "McCracken County (part)",
    "lat": 37.070892,
-   "lon": -88.644477
+   "lon": -88.644477,
+   "acs_2020_24": {
+    "median_household_income": 49915,
+    "median_home_value": 165300,
+    "median_rent": 834,
+    "poverty_rate": 22.3,
+    "median_age": 41.5,
+    "bachelors_or_higher_25plus": 28.8,
+    "owner_occupied_pct": 55.0,
+    "avg_commute_min": 15.7
+   }
   },
   {
    "state": "Louisiana",
@@ -1541,8 +2956,20 @@
    "geoid": "2255000",
    "census_name": "New Orleans city",
    "sumlev": "162",
+   "county_fips": "22071",
+   "county_name": "Orleans Parish",
    "lat": 30.05342,
-   "lon": -89.934502
+   "lon": -89.934502,
+   "acs_2020_24": {
+    "median_household_income": 56631,
+    "median_home_value": 315700,
+    "median_rent": 1251,
+    "poverty_rate": 22.6,
+    "median_age": 38.8,
+    "bachelors_or_higher_25plus": 42.4,
+    "owner_occupied_pct": 51.2,
+    "avg_commute_min": 22.6
+   }
   },
   {
    "state": "Louisiana",
@@ -1554,8 +2981,20 @@
    "geoid": "2205000",
    "census_name": "Baton Rouge city",
    "sumlev": "162",
+   "county_fips": "22033",
+   "county_name": "East Baton Rouge Parish (part)",
    "lat": 30.440443,
-   "lon": -91.133166
+   "lon": -91.133166,
+   "acs_2020_24": {
+    "median_household_income": 49994,
+    "median_home_value": 234700,
+    "median_rent": 1067,
+    "poverty_rate": 25.7,
+    "median_age": 31.5,
+    "bachelors_or_higher_25plus": 36.6,
+    "owner_occupied_pct": 47.8,
+    "avg_commute_min": 21.0
+   }
   },
   {
    "state": "Louisiana",
@@ -1567,8 +3006,20 @@
    "geoid": "2270000",
    "census_name": "Shreveport city",
    "sumlev": "162",
+   "county_fips": "22017",
+   "county_name": "Caddo Parish (part)",
    "lat": 32.466879,
-   "lon": -93.792193
+   "lon": -93.792193,
+   "acs_2020_24": {
+    "median_household_income": 48699,
+    "median_home_value": 178900,
+    "median_rent": 987,
+    "poverty_rate": 23.5,
+    "median_age": 37.9,
+    "bachelors_or_higher_25plus": 28.5,
+    "owner_occupied_pct": 53.3,
+    "avg_commute_min": 18.8
+   }
   },
   {
    "state": "Louisiana",
@@ -1580,8 +3031,20 @@
    "geoid": "2240735",
    "census_name": "Lafayette city",
    "sumlev": "162",
+   "county_fips": "22055",
+   "county_name": "Lafayette Parish (part)",
    "lat": 30.2056,
-   "lon": -92.028058
+   "lon": -92.028058,
+   "acs_2020_24": {
+    "median_household_income": 61915,
+    "median_home_value": 257000,
+    "median_rent": 1100,
+    "poverty_rate": 18.3,
+    "median_age": 36.9,
+    "bachelors_or_higher_25plus": 41.1,
+    "owner_occupied_pct": 53.1,
+    "avg_commute_min": 20.0
+   }
   },
   {
    "state": "Maine",
@@ -1593,8 +3056,20 @@
    "geoid": "2360545",
    "census_name": "Portland city",
    "sumlev": "162",
+   "county_fips": "23005",
+   "county_name": "Cumberland County (part)",
    "lat": 43.633157,
-   "lon": -70.185305
+   "lon": -70.185305,
+   "acs_2020_24": {
+    "median_household_income": 79540,
+    "median_home_value": 489600,
+    "median_rent": 1577,
+    "poverty_rate": 11.2,
+    "median_age": 37.8,
+    "bachelors_or_higher_25plus": 59.7,
+    "owner_occupied_pct": 46.9,
+    "avg_commute_min": 19.4
+   }
   },
   {
    "state": "Maine",
@@ -1606,8 +3081,20 @@
    "geoid": "2302795",
    "census_name": "Bangor city",
    "sumlev": "162",
+   "county_fips": "23019",
+   "county_name": "Penobscot County (part)",
    "lat": 44.829625,
-   "lon": -68.788767
+   "lon": -68.788767,
+   "acs_2020_24": {
+    "median_household_income": 59942,
+    "median_home_value": 219600,
+    "median_rent": 1055,
+    "poverty_rate": 17.9,
+    "median_age": 41.0,
+    "bachelors_or_higher_25plus": 35.1,
+    "owner_occupied_pct": 47.2,
+    "avg_commute_min": 16.6
+   }
   },
   {
    "state": "Maine",
@@ -1619,8 +3106,20 @@
    "geoid": "2303355",
    "census_name": "Bath city",
    "sumlev": "162",
+   "county_fips": "23023",
+   "county_name": "Sagadahoc County (part)",
    "lat": 43.93253,
-   "lon": -69.847186
+   "lon": -69.847186,
+   "acs_2020_24": {
+    "median_household_income": 69390,
+    "median_home_value": 310900,
+    "median_rent": 1044,
+    "poverty_rate": 12.4,
+    "median_age": 45.4,
+    "bachelors_or_higher_25plus": 42.5,
+    "owner_occupied_pct": 64.3,
+    "avg_commute_min": 24.0
+   }
   },
   {
    "state": "Maine",
@@ -1632,8 +3131,20 @@
    "geoid": "2363590",
    "census_name": "Rockland city",
    "sumlev": "162",
+   "county_fips": "23013",
+   "county_name": "Knox County (part)",
    "lat": 44.123883,
-   "lon": -69.130452
+   "lon": -69.130452,
+   "acs_2020_24": {
+    "median_household_income": 56533,
+    "median_home_value": 245800,
+    "median_rent": 1092,
+    "poverty_rate": 10.4,
+    "median_age": 49.3,
+    "bachelors_or_higher_25plus": 35.6,
+    "owner_occupied_pct": 62.0,
+    "avg_commute_min": null
+   }
   },
   {
    "state": "Maine",
@@ -1645,8 +3156,19 @@
    "geoid": "2301704825",
    "census_name": "Bethel town",
    "sumlev": "061",
+   "county_fips": "23017",
    "lat": 44.444449,
    "lon": -70.74979,
+   "acs_2020_24": {
+    "median_household_income": 58929,
+    "median_home_value": 344900,
+    "median_rent": 864,
+    "poverty_rate": 13.9,
+    "median_age": 50.2,
+    "bachelors_or_higher_25plus": 41.3,
+    "owner_occupied_pct": 82.9,
+    "avg_commute_min": null
+   },
    "added_by": "Alistair, Dec 15"
   },
   {
@@ -1659,8 +3181,20 @@
    "geoid": "2404000",
    "census_name": "Baltimore city",
    "sumlev": "162",
+   "county_fips": "24510",
+   "county_name": "Baltimore city",
    "lat": 39.300032,
-   "lon": -76.610476
+   "lon": -76.610476,
+   "acs_2020_24": {
+    "median_household_income": 62177,
+    "median_home_value": 229600,
+    "median_rent": 1331,
+    "poverty_rate": 19.7,
+    "median_age": 36.2,
+    "bachelors_or_higher_25plus": 36.1,
+    "owner_occupied_pct": 47.5,
+    "avg_commute_min": 29.1
+   }
   },
   {
    "state": "Maryland",
@@ -1672,8 +3206,20 @@
    "geoid": "2430325",
    "census_name": "Frederick city",
    "sumlev": "162",
+   "county_fips": "24021",
+   "county_name": "Frederick County (part)",
    "lat": 39.434089,
-   "lon": -77.414539
+   "lon": -77.414539,
+   "acs_2020_24": {
+    "median_household_income": 97069,
+    "median_home_value": 401500,
+    "median_rent": 1764,
+    "poverty_rate": 9.2,
+    "median_age": 37.1,
+    "bachelors_or_higher_25plus": 43.2,
+    "owner_occupied_pct": 58.8,
+    "avg_commute_min": 30.0
+   }
   },
   {
    "state": "Maryland",
@@ -1685,8 +3231,20 @@
    "geoid": "2401600",
    "census_name": "Annapolis city",
    "sumlev": "162",
+   "county_fips": "24003",
+   "county_name": "Anne Arundel County (part)",
    "lat": 38.972152,
-   "lon": -76.505332
+   "lon": -76.505332,
+   "acs_2020_24": {
+    "median_household_income": 113860,
+    "median_home_value": 548900,
+    "median_rent": 1860,
+    "poverty_rate": 7.8,
+    "median_age": 43.0,
+    "bachelors_or_higher_25plus": 53.8,
+    "owner_occupied_pct": 62.0,
+    "avg_commute_min": 29.5
+   }
   },
   {
    "state": "Maryland",
@@ -1698,8 +3256,20 @@
    "geoid": "2458225",
    "census_name": "Ocean City town",
    "sumlev": "162",
+   "county_fips": "24047",
+   "county_name": "Worcester County (part)",
    "lat": 38.393125,
-   "lon": -75.071208
+   "lon": -75.071208,
+   "acs_2020_24": {
+    "median_household_income": 77750,
+    "median_home_value": 429000,
+    "median_rent": 1353,
+    "poverty_rate": 10.9,
+    "median_age": 55.6,
+    "bachelors_or_higher_25plus": 41.7,
+    "owner_occupied_pct": 74.2,
+    "avg_commute_min": 19.6
+   }
   },
   {
    "state": "Massachusetts",
@@ -1711,8 +3281,20 @@
    "geoid": "2507000",
    "census_name": "Boston city",
    "sumlev": "162",
+   "county_fips": "25025",
+   "county_name": "Suffolk County (part)",
    "lat": 42.338551,
-   "lon": -71.018253
+   "lon": -71.018253,
+   "acs_2020_24": {
+    "median_household_income": 97344,
+    "median_home_value": 731700,
+    "median_rent": 2147,
+    "poverty_rate": 16.6,
+    "median_age": 33.3,
+    "bachelors_or_higher_25plus": 54.9,
+    "owner_occupied_pct": 35.7,
+    "avg_commute_min": 30.3
+   }
   },
   {
    "state": "Massachusetts",
@@ -1724,8 +3306,20 @@
    "geoid": "2582000",
    "census_name": "Worcester city",
    "sumlev": "162",
+   "county_fips": "25027",
+   "county_name": "Worcester County (part)",
    "lat": 42.269478,
-   "lon": -71.807783
+   "lon": -71.807783,
+   "acs_2020_24": {
+    "median_household_income": 70102,
+    "median_home_value": 374400,
+    "median_rent": 1487,
+    "poverty_rate": 19.6,
+    "median_age": 33.9,
+    "bachelors_or_higher_25plus": 35.2,
+    "owner_occupied_pct": 42.8,
+    "avg_commute_min": 24.1
+   }
   },
   {
    "state": "Massachusetts",
@@ -1737,8 +3331,20 @@
    "geoid": "2511000",
    "census_name": "Cambridge city",
    "sumlev": "162",
+   "county_fips": "25017",
+   "county_name": "Middlesex County (part)",
    "lat": 42.376043,
-   "lon": -71.11868
+   "lon": -71.11868,
+   "acs_2020_24": {
+    "median_household_income": 130748,
+    "median_home_value": 1092100,
+    "median_rent": 2787,
+    "poverty_rate": 12.8,
+    "median_age": 30.4,
+    "bachelors_or_higher_25plus": 80.8,
+    "owner_occupied_pct": 33.5,
+    "avg_commute_min": 25.8
+   }
   },
   {
    "state": "Massachusetts",
@@ -1747,11 +3353,22 @@
    "setting": "historic coast",
    "pop2024": 66663,
    "change_2020_24": 9.2,
-   "geoid": "2554275",
+   "geoid": "2502354310",
    "census_name": "Plymouth town",
    "sumlev": "061",
-   "lat": 41.958343,
-   "lon": -70.6638
+   "county_fips": "25023",
+   "lat": 41.894085,
+   "lon": -70.61861,
+   "acs_2020_24": {
+    "median_household_income": 116941,
+    "median_home_value": 527400,
+    "median_rent": 1933,
+    "poverty_rate": 6.8,
+    "median_age": 47.4,
+    "bachelors_or_higher_25plus": 46.5,
+    "owner_occupied_pct": 79.0,
+    "avg_commute_min": 31.3
+   }
   },
   {
    "state": "Massachusetts",
@@ -1763,8 +3380,19 @@
    "geoid": "2500103690",
    "census_name": "Barnstable Town city",
    "sumlev": "061",
+   "county_fips": "25001",
    "lat": 41.661478,
    "lon": -70.356951,
+   "acs_2020_24": {
+    "median_household_income": 91982,
+    "median_home_value": 602500,
+    "median_rent": 1917,
+    "poverty_rate": 7.4,
+    "median_age": 49.1,
+    "bachelors_or_higher_25plus": 42.1,
+    "owner_occupied_pct": 75.7,
+    "avg_commute_min": 24.8
+   },
    "added_by": "Alistair, Dec 15 (Cape Cod)"
   },
   {
@@ -1777,8 +3405,19 @@
    "geoid": "2500123105",
    "census_name": "Falmouth town",
    "sumlev": "061",
+   "county_fips": "25001",
    "lat": 41.594889,
    "lon": -70.599245,
+   "acs_2020_24": {
+    "median_household_income": 93043,
+    "median_home_value": 629900,
+    "median_rent": 1451,
+    "poverty_rate": 9.6,
+    "median_age": 56.6,
+    "bachelors_or_higher_25plus": 51.8,
+    "owner_occupied_pct": 81.6,
+    "avg_commute_min": 24.3
+   },
    "added_by": "Alistair, Dec 15 (Cape Cod)"
   },
   {
@@ -1791,8 +3430,20 @@
    "geoid": "2546330",
    "census_name": "Northampton city",
    "sumlev": "162",
+   "county_fips": "25015",
+   "county_name": "Hampshire County (part)",
    "lat": 42.327044,
-   "lon": -72.67463
+   "lon": -72.67463,
+   "acs_2020_24": {
+    "median_household_income": 80288,
+    "median_home_value": 429700,
+    "median_rent": 1439,
+    "poverty_rate": 13.4,
+    "median_age": 41.3,
+    "bachelors_or_higher_25plus": 62.7,
+    "owner_occupied_pct": 57.3,
+    "avg_commute_min": 21.4
+   }
   },
   {
    "state": "Massachusetts",
@@ -1804,8 +3455,19 @@
    "geoid": "25007",
    "census_name": "Dukes County (the island, plus Gosnold, pop. 62)",
    "sumlev": "050",
+   "county_fips": "25007",
    "lat": 41.4,
    "lon": -70.62,
+   "acs_2020_24": {
+    "median_household_income": 125786,
+    "median_home_value": 1165800,
+    "median_rent": 1277,
+    "poverty_rate": 4.4,
+    "median_age": 50.7,
+    "bachelors_or_higher_25plus": 51.9,
+    "owner_occupied_pct": 82.1,
+    "avg_commute_min": null
+   },
    "added_by": "Alistair, Dec 15",
    "coords_approx": true,
    "towns": [
@@ -1827,8 +3489,20 @@
    "geoid": "2622000",
    "census_name": "Detroit city",
    "sumlev": "162",
+   "county_fips": "26163",
+   "county_name": "Wayne County (part)",
    "lat": 42.383037,
-   "lon": -83.102237
+   "lon": -83.102237,
+   "acs_2020_24": {
+    "median_household_income": 39938,
+    "median_home_value": 83900,
+    "median_rent": 1074,
+    "poverty_rate": 32.7,
+    "median_age": 35.2,
+    "bachelors_or_higher_25plus": 18.1,
+    "owner_occupied_pct": 50.3,
+    "avg_commute_min": 24.8
+   }
   },
   {
    "state": "Michigan",
@@ -1840,8 +3514,20 @@
    "geoid": "2634000",
    "census_name": "Grand Rapids city",
    "sumlev": "162",
+   "county_fips": "26081",
+   "county_name": "Kent County (part)",
    "lat": 42.961156,
-   "lon": -85.65557
+   "lon": -85.65557,
+   "acs_2020_24": {
+    "median_household_income": 69108,
+    "median_home_value": 244500,
+    "median_rent": 1266,
+    "poverty_rate": 16.9,
+    "median_age": 32.3,
+    "bachelors_or_higher_25plus": 41.6,
+    "owner_occupied_pct": 54.0,
+    "avg_commute_min": 19.0
+   }
   },
   {
    "state": "Michigan",
@@ -1853,8 +3539,20 @@
    "geoid": "2603000",
    "census_name": "Ann Arbor city",
    "sumlev": "162",
+   "county_fips": "26161",
+   "county_name": "Washtenaw County (part)",
    "lat": 42.276147,
-   "lon": -83.73086
+   "lon": -83.73086,
+   "acs_2020_24": {
+    "median_household_income": 82212,
+    "median_home_value": 453400,
+    "median_rent": 1649,
+    "poverty_rate": 23.8,
+    "median_age": 27.7,
+    "bachelors_or_higher_25plus": 77.9,
+    "owner_occupied_pct": 45.5,
+    "avg_commute_min": 20.0
+   }
   },
   {
    "state": "Michigan",
@@ -1866,8 +3564,20 @@
    "geoid": "2642160",
    "census_name": "Kalamazoo city",
    "sumlev": "162",
+   "county_fips": "26077",
+   "county_name": "Kalamazoo County (part)",
    "lat": 42.275163,
-   "lon": -85.588501
+   "lon": -85.588501,
+   "acs_2020_24": {
+    "median_household_income": 52272,
+    "median_home_value": 179000,
+    "median_rent": 1078,
+    "poverty_rate": 24.9,
+    "median_age": 26.9,
+    "bachelors_or_higher_25plus": 38.5,
+    "owner_occupied_pct": 42.3,
+    "avg_commute_min": 18.5
+   }
   },
   {
    "state": "Michigan",
@@ -1879,8 +3589,20 @@
    "geoid": "2680340",
    "census_name": "Traverse City city",
    "sumlev": "162",
+   "county_fips": "26055",
+   "county_name": "Grand Traverse County (part)",
    "lat": 44.754309,
-   "lon": -85.603011
+   "lon": -85.603011,
+   "acs_2020_24": {
+    "median_household_income": 74087,
+    "median_home_value": 415400,
+    "median_rent": 995,
+    "poverty_rate": 12.3,
+    "median_age": 42.7,
+    "bachelors_or_higher_25plus": 47.4,
+    "owner_occupied_pct": 63.7,
+    "avg_commute_min": 17.2
+   }
   },
   {
    "state": "Minnesota",
@@ -1892,8 +3614,20 @@
    "geoid": "2743000",
    "census_name": "Minneapolis city",
    "sumlev": "162",
+   "county_fips": "27053",
+   "county_name": "Hennepin County (part)",
    "lat": 44.963324,
-   "lon": -93.26832
+   "lon": -93.26832,
+   "acs_2020_24": {
+    "median_household_income": 80846,
+    "median_home_value": 362200,
+    "median_rent": 1371,
+    "poverty_rate": 16.0,
+    "median_age": 33.4,
+    "bachelors_or_higher_25plus": 55.5,
+    "owner_occupied_pct": 47.7,
+    "avg_commute_min": 22.0
+   }
   },
   {
    "state": "Minnesota",
@@ -1905,8 +3639,20 @@
    "geoid": "2758000",
    "census_name": "St. Paul city",
    "sumlev": "162",
+   "county_fips": "27123",
+   "county_name": "Ramsey County (part)",
    "lat": 44.948901,
-   "lon": -93.104063
+   "lon": -93.104063,
+   "acs_2020_24": {
+    "median_household_income": 73394,
+    "median_home_value": 294500,
+    "median_rent": 1281,
+    "poverty_rate": 15.6,
+    "median_age": 33.7,
+    "bachelors_or_higher_25plus": 43.8,
+    "owner_occupied_pct": 52.9,
+    "avg_commute_min": 21.1
+   }
   },
   {
    "state": "Minnesota",
@@ -1918,8 +3664,20 @@
    "geoid": "2754880",
    "census_name": "Rochester city",
    "sumlev": "162",
+   "county_fips": "27109",
+   "county_name": "Olmsted County (part)",
    "lat": 44.014299,
-   "lon": -92.478592
+   "lon": -92.478592,
+   "acs_2020_24": {
+    "median_household_income": 89389,
+    "median_home_value": 310500,
+    "median_rent": 1399,
+    "poverty_rate": 8.5,
+    "median_age": 36.3,
+    "bachelors_or_higher_25plus": 50.9,
+    "owner_occupied_pct": 65.1,
+    "avg_commute_min": 17.4
+   }
   },
   {
    "state": "Minnesota",
@@ -1931,8 +3689,20 @@
    "geoid": "2717000",
    "census_name": "Duluth city",
    "sumlev": "162",
+   "county_fips": "27137",
+   "county_name": "St. Louis County (part)",
    "lat": 46.774458,
-   "lon": -92.134135
+   "lon": -92.134135,
+   "acs_2020_24": {
+    "median_household_income": 68807,
+    "median_home_value": 242700,
+    "median_rent": 1087,
+    "poverty_rate": 16.8,
+    "median_age": 35.2,
+    "bachelors_or_higher_25plus": 44.0,
+    "owner_occupied_pct": 59.4,
+    "avg_commute_min": 17.3
+   }
   },
   {
    "state": "Mississippi",
@@ -1944,8 +3714,20 @@
    "geoid": "2836000",
    "census_name": "Jackson city",
    "sumlev": "162",
+   "county_fips": "28049",
+   "county_name": "Hinds County (part)",
    "lat": 32.315834,
-   "lon": -90.21285
+   "lon": -90.21285,
+   "acs_2020_24": {
+    "median_household_income": 42071,
+    "median_home_value": 111700,
+    "median_rent": 1055,
+    "poverty_rate": 27.9,
+    "median_age": 34.5,
+    "bachelors_or_higher_25plus": 28.8,
+    "owner_occupied_pct": 48.6,
+    "avg_commute_min": 19.9
+   }
   },
   {
    "state": "Mississippi",
@@ -1957,8 +3739,20 @@
    "geoid": "2831020",
    "census_name": "Hattiesburg city",
    "sumlev": "162",
+   "county_fips": "28035",
+   "county_name": "Forrest County (part)",
    "lat": 31.307305,
-   "lon": -89.317434
+   "lon": -89.317434,
+   "acs_2020_24": {
+    "median_household_income": 46342,
+    "median_home_value": 165900,
+    "median_rent": 1005,
+    "poverty_rate": 28.3,
+    "median_age": 29.4,
+    "bachelors_or_higher_25plus": 37.3,
+    "owner_occupied_pct": 37.2,
+    "avg_commute_min": 17.4
+   }
   },
   {
    "state": "Mississippi",
@@ -1970,8 +3764,20 @@
    "geoid": "2854840",
    "census_name": "Oxford city",
    "sumlev": "162",
+   "county_fips": "28071",
+   "county_name": "Lafayette County (part)",
    "lat": 34.351262,
-   "lon": -89.536981
+   "lon": -89.536981,
+   "acs_2020_24": {
+    "median_household_income": 64451,
+    "median_home_value": 385700,
+    "median_rent": 1071,
+    "poverty_rate": 25.4,
+    "median_age": 30.3,
+    "bachelors_or_higher_25plus": 57.5,
+    "owner_occupied_pct": 43.2,
+    "avg_commute_min": 23.5
+   }
   },
   {
    "state": "Mississippi",
@@ -1983,8 +3789,20 @@
    "geoid": "2853520",
    "census_name": "Ocean Springs city",
    "sumlev": "162",
+   "county_fips": "28059",
+   "county_name": "Jackson County (part)",
    "lat": 30.402704,
-   "lon": -88.788647
+   "lon": -88.788647,
+   "acs_2020_24": {
+    "median_household_income": 79712,
+    "median_home_value": 259400,
+    "median_rent": 1358,
+    "poverty_rate": 5.5,
+    "median_age": 43.3,
+    "bachelors_or_higher_25plus": 46.3,
+    "owner_occupied_pct": 68.7,
+    "avg_commute_min": 26.3
+   }
   },
   {
    "state": "Missouri",
@@ -1996,8 +3814,20 @@
    "geoid": "2938000",
    "census_name": "Kansas City city",
    "sumlev": "162",
+   "county_fips": "29095",
+   "county_name": "Jackson County (part)",
    "lat": 39.125155,
-   "lon": -94.550313
+   "lon": -94.550313,
+   "acs_2020_24": {
+    "median_household_income": 69166,
+    "median_home_value": 242900,
+    "median_rent": 1238,
+    "poverty_rate": 14.6,
+    "median_age": 35.8,
+    "bachelors_or_higher_25plus": 38.4,
+    "owner_occupied_pct": 55.4,
+    "avg_commute_min": 21.7
+   }
   },
   {
    "state": "Missouri",
@@ -2009,8 +3839,20 @@
    "geoid": "2965000",
    "census_name": "St. Louis city",
    "sumlev": "162",
+   "county_fips": "29510",
+   "county_name": "St. Louis city",
    "lat": 38.635699,
-   "lon": -90.244582
+   "lon": -90.244582,
+   "acs_2020_24": {
+    "median_household_income": 56160,
+    "median_home_value": 197500,
+    "median_rent": 997,
+    "poverty_rate": 20.6,
+    "median_age": 36.8,
+    "bachelors_or_higher_25plus": 41.1,
+    "owner_occupied_pct": 45.3,
+    "avg_commute_min": 22.1
+   }
   },
   {
    "state": "Missouri",
@@ -2022,8 +3864,20 @@
    "geoid": "2970000",
    "census_name": "Springfield city",
    "sumlev": "162",
+   "county_fips": "29077",
+   "county_name": "Greene County (part)",
    "lat": 37.194157,
-   "lon": -93.292642
+   "lon": -93.292642,
+   "acs_2020_24": {
+    "median_household_income": 49311,
+    "median_home_value": 177700,
+    "median_rent": 964,
+    "poverty_rate": 18.4,
+    "median_age": 33.7,
+    "bachelors_or_higher_25plus": 31.4,
+    "owner_occupied_pct": 43.9,
+    "avg_commute_min": 17.6
+   }
   },
   {
    "state": "Missouri",
@@ -2035,8 +3889,20 @@
    "geoid": "2915670",
    "census_name": "Columbia city",
    "sumlev": "162",
+   "county_fips": "29019",
+   "county_name": "Boone County (part)",
    "lat": 38.94729,
-   "lon": -92.326387
+   "lon": -92.326387,
+   "acs_2020_24": {
+    "median_household_income": 66498,
+    "median_home_value": 284600,
+    "median_rent": 1097,
+    "poverty_rate": 19.3,
+    "median_age": 29.5,
+    "bachelors_or_higher_25plus": 56.7,
+    "owner_occupied_pct": 48.7,
+    "avg_commute_min": 16.4
+   }
   },
   {
    "state": "Missouri",
@@ -2048,8 +3914,20 @@
    "geoid": "2907966",
    "census_name": "Branson city",
    "sumlev": "162",
+   "county_fips": "29213",
+   "county_name": "Taney County (part)",
    "lat": 36.612287,
-   "lon": -93.291812
+   "lon": -93.291812,
+   "acs_2020_24": {
+    "median_household_income": 51978,
+    "median_home_value": 251000,
+    "median_rent": 961,
+    "poverty_rate": 20.2,
+    "median_age": 39.3,
+    "bachelors_or_higher_25plus": 27.6,
+    "owner_occupied_pct": 48.3,
+    "avg_commute_min": 17.5
+   }
   },
   {
    "state": "Montana",
@@ -2061,8 +3939,20 @@
    "geoid": "3006550",
    "census_name": "Billings city",
    "sumlev": "162",
+   "county_fips": "30111",
+   "county_name": "Yellowstone County (part)",
    "lat": 45.788538,
-   "lon": -108.552475
+   "lon": -108.552475,
+   "acs_2020_24": {
+    "median_household_income": 73712,
+    "median_home_value": 343400,
+    "median_rent": 1138,
+    "poverty_rate": 9.8,
+    "median_age": 38.8,
+    "bachelors_or_higher_25plus": 36.9,
+    "owner_occupied_pct": 64.8,
+    "avg_commute_min": 16.5
+   }
   },
   {
    "state": "Montana",
@@ -2074,8 +3964,20 @@
    "geoid": "3050200",
    "census_name": "Missoula city",
    "sumlev": "162",
+   "county_fips": "30063",
+   "county_name": "Missoula County (part)",
    "lat": 46.874359,
-   "lon": -114.026136
+   "lon": -114.026136,
+   "acs_2020_24": {
+    "median_household_income": 70392,
+    "median_home_value": 473100,
+    "median_rent": 1189,
+    "poverty_rate": 11.8,
+    "median_age": 34.7,
+    "bachelors_or_higher_25plus": 53.0,
+    "owner_occupied_pct": 47.0,
+    "avg_commute_min": 15.8
+   }
   },
   {
    "state": "Montana",
@@ -2087,8 +3989,20 @@
    "geoid": "3008950",
    "census_name": "Bozeman city",
    "sumlev": "162",
+   "county_fips": "30031",
+   "county_name": "Gallatin County (part)",
    "lat": 45.683155,
-   "lon": -111.053782
+   "lon": -111.053782,
+   "acs_2020_24": {
+    "median_household_income": 85747,
+    "median_home_value": 687900,
+    "median_rent": 1717,
+    "poverty_rate": 13.7,
+    "median_age": 28.9,
+    "bachelors_or_higher_25plus": 65.1,
+    "owner_occupied_pct": 44.7,
+    "avg_commute_min": 15.5
+   }
   },
   {
    "state": "Montana",
@@ -2100,8 +4014,20 @@
    "geoid": "3079825",
    "census_name": "Whitefish city",
    "sumlev": "162",
+   "county_fips": "30029",
+   "county_name": "Flathead County (part)",
    "lat": 48.437991,
-   "lon": -114.348035
+   "lon": -114.348035,
+   "acs_2020_24": {
+    "median_household_income": 73811,
+    "median_home_value": 684300,
+    "median_rent": 1354,
+    "poverty_rate": 9.4,
+    "median_age": 44.4,
+    "bachelors_or_higher_25plus": 56.8,
+    "owner_occupied_pct": 61.7,
+    "avg_commute_min": null
+   }
   },
   {
    "state": "Nebraska",
@@ -2113,8 +4039,20 @@
    "geoid": "3137000",
    "census_name": "Omaha city",
    "sumlev": "162",
+   "county_fips": "31055",
+   "county_name": "Douglas County (part)",
    "lat": 41.262705,
-   "lon": -96.053475
+   "lon": -96.053475,
+   "acs_2020_24": {
+    "median_household_income": 73201,
+    "median_home_value": 245500,
+    "median_rent": 1187,
+    "poverty_rate": 13.5,
+    "median_age": 35.3,
+    "bachelors_or_higher_25plus": 40.1,
+    "owner_occupied_pct": 57.4,
+    "avg_commute_min": 19.6
+   }
   },
   {
    "state": "Nebraska",
@@ -2126,8 +4064,20 @@
    "geoid": "3128000",
    "census_name": "Lincoln city",
    "sumlev": "162",
+   "county_fips": "31109",
+   "county_name": "Lancaster County (part)",
    "lat": 40.810284,
-   "lon": -96.674856
+   "lon": -96.674856,
+   "acs_2020_24": {
+    "median_household_income": 71867,
+    "median_home_value": 264000,
+    "median_rent": 1086,
+    "poverty_rate": 12.7,
+    "median_age": 33.4,
+    "bachelors_or_higher_25plus": 41.8,
+    "owner_occupied_pct": 56.1,
+    "avg_commute_min": 18.4
+   }
   },
   {
    "state": "Nebraska",
@@ -2139,8 +4089,20 @@
    "geoid": "3125055",
    "census_name": "Kearney city",
    "sumlev": "162",
+   "county_fips": "31019",
+   "county_name": "Buffalo County (part)",
    "lat": 40.701745,
-   "lon": -99.082312
+   "lon": -99.082312,
+   "acs_2020_24": {
+    "median_household_income": 69724,
+    "median_home_value": 244600,
+    "median_rent": 949,
+    "poverty_rate": 12.4,
+    "median_age": 32.8,
+    "bachelors_or_higher_25plus": 36.5,
+    "owner_occupied_pct": 60.6,
+    "avg_commute_min": 13.9
+   }
   },
   {
    "state": "Nevada",
@@ -2152,8 +4114,20 @@
    "geoid": "3240000",
    "census_name": "Las Vegas city",
    "sumlev": "162",
+   "county_fips": "32003",
+   "county_name": "Clark County (part)",
    "lat": 36.233499,
-   "lon": -115.264037
+   "lon": -115.264037,
+   "acs_2020_24": {
+    "median_household_income": 73877,
+    "median_home_value": 427900,
+    "median_rent": 1563,
+    "poverty_rate": 14.0,
+    "median_age": 38.6,
+    "bachelors_or_higher_25plus": 27.7,
+    "owner_occupied_pct": 56.6,
+    "avg_commute_min": 25.7
+   }
   },
   {
    "state": "Nevada",
@@ -2165,8 +4139,20 @@
    "geoid": "3231900",
    "census_name": "Henderson city",
    "sumlev": "162",
+   "county_fips": "32003",
+   "county_name": "Clark County (part)",
    "lat": 36.008958,
-   "lon": -115.0268
+   "lon": -115.0268,
+   "acs_2020_24": {
+    "median_household_income": 90138,
+    "median_home_value": 484900,
+    "median_rent": 1824,
+    "poverty_rate": 9.0,
+    "median_age": 42.8,
+    "bachelors_or_higher_25plus": 37.4,
+    "owner_occupied_pct": 66.1,
+    "avg_commute_min": 24.3
+   }
   },
   {
    "state": "Nevada",
@@ -2178,8 +4164,20 @@
    "geoid": "3260600",
    "census_name": "Reno city",
    "sumlev": "162",
+   "county_fips": "32031",
+   "county_name": "Washoe County (part)",
    "lat": 39.549097,
-   "lon": -119.849907
+   "lon": -119.849907,
+   "acs_2020_24": {
+    "median_household_income": 80760,
+    "median_home_value": 548300,
+    "median_rent": 1556,
+    "poverty_rate": 12.6,
+    "median_age": 37.1,
+    "bachelors_or_higher_25plus": 36.8,
+    "owner_occupied_pct": 49.8,
+    "avg_commute_min": 20.3
+   }
   },
   {
    "state": "Nevada",
@@ -2191,8 +4189,20 @@
    "geoid": "3209700",
    "census_name": "Carson City",
    "sumlev": "162",
+   "county_fips": "32510",
+   "county_name": "Carson City",
    "lat": 39.15306,
-   "lon": -119.747368
+   "lon": -119.747368,
+   "acs_2020_24": {
+    "median_household_income": 72355,
+    "median_home_value": 453000,
+    "median_rent": 1248,
+    "poverty_rate": 10.3,
+    "median_age": 42.4,
+    "bachelors_or_higher_25plus": 23.7,
+    "owner_occupied_pct": 62.3,
+    "avg_commute_min": 20.5
+   }
   },
   {
    "state": "Nevada",
@@ -2204,8 +4214,20 @@
    "geoid": "3206500",
    "census_name": "Boulder City city",
    "sumlev": "162",
+   "county_fips": "32003",
+   "county_name": "Clark County (part)",
    "lat": 35.84376,
-   "lon": -114.911553
+   "lon": -114.911553,
+   "acs_2020_24": {
+    "median_household_income": 74757,
+    "median_home_value": 435600,
+    "median_rent": 1427,
+    "poverty_rate": 11.4,
+    "median_age": 53.5,
+    "bachelors_or_higher_25plus": 31.1,
+    "owner_occupied_pct": 77.9,
+    "avg_commute_min": 23.2
+   }
   },
   {
    "state": "New Hampshire",
@@ -2217,8 +4239,20 @@
    "geoid": "3345140",
    "census_name": "Manchester city",
    "sumlev": "162",
+   "county_fips": "33011",
+   "county_name": "Hillsborough County (part)",
    "lat": 42.984941,
-   "lon": -71.444131
+   "lon": -71.444131,
+   "acs_2020_24": {
+    "median_household_income": 81007,
+    "median_home_value": 365600,
+    "median_rent": 1564,
+    "poverty_rate": 11.2,
+    "median_age": 38.0,
+    "bachelors_or_higher_25plus": 34.0,
+    "owner_occupied_pct": 48.7,
+    "avg_commute_min": 23.9
+   }
   },
   {
    "state": "New Hampshire",
@@ -2230,8 +4264,20 @@
    "geoid": "3350260",
    "census_name": "Nashua city",
    "sumlev": "162",
+   "county_fips": "33011",
+   "county_name": "Hillsborough County (part)",
    "lat": 42.749074,
-   "lon": -71.490544
+   "lon": -71.490544,
+   "acs_2020_24": {
+    "median_household_income": 96326,
+    "median_home_value": 403900,
+    "median_rent": 1737,
+    "poverty_rate": 7.8,
+    "median_age": 40.0,
+    "bachelors_or_higher_25plus": 41.2,
+    "owner_occupied_pct": 55.8,
+    "avg_commute_min": 26.0
+   }
   },
   {
    "state": "New Hampshire",
@@ -2243,8 +4289,20 @@
    "geoid": "3314200",
    "census_name": "Concord city",
    "sumlev": "162",
+   "county_fips": "33013",
+   "county_name": "Merrimack County (part)",
    "lat": 43.232493,
-   "lon": -71.561252
+   "lon": -71.561252,
+   "acs_2020_24": {
+    "median_household_income": 84902,
+    "median_home_value": 350900,
+    "median_rent": 1441,
+    "poverty_rate": 8.9,
+    "median_age": 40.7,
+    "bachelors_or_higher_25plus": 42.3,
+    "owner_occupied_pct": 56.8,
+    "avg_commute_min": 23.0
+   }
   },
   {
    "state": "New Hampshire",
@@ -2256,8 +4314,20 @@
    "geoid": "3362900",
    "census_name": "Portsmouth city",
    "sumlev": "162",
+   "county_fips": "33015",
+   "county_name": "Rockingham County (part)",
    "lat": 43.060594,
-   "lon": -70.780349
+   "lon": -70.780349,
+   "acs_2020_24": {
+    "median_household_income": 106219,
+    "median_home_value": 688500,
+    "median_rent": 1869,
+    "poverty_rate": 6.8,
+    "median_age": 42.9,
+    "bachelors_or_higher_25plus": 64.0,
+    "owner_occupied_pct": 51.9,
+    "avg_commute_min": 22.2
+   }
   },
   {
    "state": "New Hampshire",
@@ -2269,8 +4339,19 @@
    "geoid": "3301566180",
    "census_name": "Rye town",
    "sumlev": "061",
+   "county_fips": "33015",
    "lat": 43.033467,
    "lon": -70.719223,
+   "acs_2020_24": {
+    "median_household_income": 140655,
+    "median_home_value": 1028100,
+    "median_rent": 1781,
+    "poverty_rate": 6.9,
+    "median_age": 55.1,
+    "bachelors_or_higher_25plus": 61.5,
+    "owner_occupied_pct": 85.5,
+    "avg_commute_min": 28.9
+   },
    "added_by": "Alistair, Dec 15"
   },
   {
@@ -2283,8 +4364,20 @@
    "geoid": "3436000",
    "census_name": "Jersey City city",
    "sumlev": "162",
+   "county_fips": "34017",
+   "county_name": "Hudson County (part)",
    "lat": 40.711417,
-   "lon": -74.06476
+   "lon": -74.06476,
+   "acs_2020_24": {
+    "median_household_income": 97710,
+    "median_home_value": 566900,
+    "median_rent": 2007,
+    "poverty_rate": 15.6,
+    "median_age": 34.7,
+    "bachelors_or_higher_25plus": 54.8,
+    "owner_occupied_pct": 27.9,
+    "avg_commute_min": 36.8
+   }
   },
   {
    "state": "New Jersey",
@@ -2296,8 +4389,20 @@
    "geoid": "3432250",
    "census_name": "Hoboken city",
    "sumlev": "162",
+   "county_fips": "34017",
+   "county_name": "Hudson County (part)",
    "lat": 40.745251,
-   "lon": -74.027926
+   "lon": -74.027926,
+   "acs_2020_24": {
+    "median_household_income": 180579,
+    "median_home_value": 895100,
+    "median_rent": 2938,
+    "poverty_rate": 7.8,
+    "median_age": 31.9,
+    "bachelors_or_higher_25plus": 82.6,
+    "owner_occupied_pct": 33.8,
+    "avg_commute_min": 36.8
+   }
   },
   {
    "state": "New Jersey",
@@ -2309,8 +4414,20 @@
    "geoid": "3460900",
    "census_name": "Princeton",
    "sumlev": "162",
+   "county_fips": "34021",
+   "county_name": "Mercer County (part)",
    "lat": 40.358244,
-   "lon": -74.666728
+   "lon": -74.666728,
+   "acs_2020_24": {
+    "median_household_income": 192079,
+    "median_home_value": 1050600,
+    "median_rent": 2636,
+    "poverty_rate": 6.1,
+    "median_age": 28.5,
+    "bachelors_or_higher_25plus": 84.7,
+    "owner_occupied_pct": 55.4,
+    "avg_commute_min": 24.2
+   }
   },
   {
    "state": "New Jersey",
@@ -2322,8 +4439,20 @@
    "geoid": "3448300",
    "census_name": "Morristown town",
    "sumlev": "162",
+   "county_fips": "34027",
+   "county_name": "Morris County (part)",
    "lat": 40.796562,
-   "lon": -74.477318
+   "lon": -74.477318,
+   "acs_2020_24": {
+    "median_household_income": 121340,
+    "median_home_value": 567600,
+    "median_rent": 2274,
+    "poverty_rate": 7.8,
+    "median_age": 34.2,
+    "bachelors_or_higher_25plus": 58.1,
+    "owner_occupied_pct": 36.7,
+    "avg_commute_min": 23.9
+   }
   },
   {
    "state": "New Jersey",
@@ -2335,8 +4464,20 @@
    "geoid": "3410270",
    "census_name": "Cape May city",
    "sumlev": "162",
+   "county_fips": "34009",
+   "county_name": "Cape May County (part)",
    "lat": 38.941147,
-   "lon": -74.898372
+   "lon": -74.898372,
+   "acs_2020_24": {
+    "median_household_income": 62576,
+    "median_home_value": 863900,
+    "median_rent": 1013,
+    "poverty_rate": 10.3,
+    "median_age": 56.7,
+    "bachelors_or_higher_25plus": 55.9,
+    "owner_occupied_pct": 64.5,
+    "avg_commute_min": null
+   }
   },
   {
    "state": "New Mexico",
@@ -2348,8 +4489,20 @@
    "geoid": "3502000",
    "census_name": "Albuquerque city",
    "sumlev": "162",
+   "county_fips": "35001",
+   "county_name": "Bernalillo County (part)",
    "lat": 35.10478,
-   "lon": -106.646809
+   "lon": -106.646809,
+   "acs_2020_24": {
+    "median_household_income": 68317,
+    "median_home_value": 291500,
+    "median_rent": 1145,
+    "poverty_rate": 15.5,
+    "median_age": 38.8,
+    "bachelors_or_higher_25plus": 39.2,
+    "owner_occupied_pct": 61.8,
+    "avg_commute_min": 22.4
+   }
   },
   {
    "state": "New Mexico",
@@ -2361,8 +4514,20 @@
    "geoid": "3539380",
    "census_name": "Las Cruces city",
    "sumlev": "162",
+   "county_fips": "35013",
+   "county_name": "Doña Ana County (part)",
    "lat": 32.326444,
-   "lon": -106.789695
+   "lon": -106.789695,
+   "acs_2020_24": {
+    "median_household_income": 55422,
+    "median_home_value": 231700,
+    "median_rent": 974,
+    "poverty_rate": 22.6,
+    "median_age": 33.0,
+    "bachelors_or_higher_25plus": 36.7,
+    "owner_occupied_pct": 55.9,
+    "avg_commute_min": 18.9
+   }
   },
   {
    "state": "New Mexico",
@@ -2374,8 +4539,20 @@
    "geoid": "3570500",
    "census_name": "Santa Fe city",
    "sumlev": "162",
+   "county_fips": "35049",
+   "county_name": "Santa Fe County (part)",
    "lat": 35.661981,
-   "lon": -105.981815
+   "lon": -105.981815,
+   "acs_2020_24": {
+    "median_household_income": 73482,
+    "median_home_value": 444900,
+    "median_rent": 1463,
+    "poverty_rate": 12.9,
+    "median_age": 46.3,
+    "bachelors_or_higher_25plus": 47.8,
+    "owner_occupied_pct": 63.6,
+    "avg_commute_min": 21.0
+   }
   },
   {
    "state": "New Mexico",
@@ -2387,8 +4564,20 @@
    "geoid": "3576200",
    "census_name": "Taos town",
    "sumlev": "162",
+   "county_fips": "35055",
+   "county_name": "Taos County (part)",
    "lat": 36.38715,
-   "lon": -105.580386
+   "lon": -105.580386,
+   "acs_2020_24": {
+    "median_household_income": 47304,
+    "median_home_value": 445900,
+    "median_rent": 883,
+    "poverty_rate": 13.7,
+    "median_age": 53.7,
+    "bachelors_or_higher_25plus": 39.0,
+    "owner_occupied_pct": 59.3,
+    "avg_commute_min": null
+   }
   },
   {
    "state": "New York",
@@ -2400,8 +4589,20 @@
    "geoid": "3651000",
    "census_name": "New York city",
    "sumlev": "162",
+   "county_fips": "36047",
+   "county_name": "Kings County",
    "lat": 40.662712,
-   "lon": -73.938677
+   "lon": -73.938677,
+   "acs_2020_24": {
+    "median_household_income": 80483,
+    "median_home_value": 777600,
+    "median_rent": 1821,
+    "poverty_rate": 17.9,
+    "median_age": 38.2,
+    "bachelors_or_higher_25plus": 41.6,
+    "owner_occupied_pct": 32.8,
+    "avg_commute_min": 40.3
+   }
   },
   {
    "state": "New York",
@@ -2413,8 +4614,20 @@
    "geoid": "3611000",
    "census_name": "Buffalo city",
    "sumlev": "162",
+   "county_fips": "36029",
+   "county_name": "Erie County (part)",
    "lat": 42.892492,
-   "lon": -78.859686
+   "lon": -78.859686,
+   "acs_2020_24": {
+    "median_household_income": 50041,
+    "median_home_value": 164200,
+    "median_rent": 1046,
+    "poverty_rate": 26.0,
+    "median_age": 34.3,
+    "bachelors_or_higher_25plus": 31.2,
+    "owner_occupied_pct": 43.0,
+    "avg_commute_min": 19.9
+   }
   },
   {
    "state": "New York",
@@ -2426,8 +4639,20 @@
    "geoid": "3663000",
    "census_name": "Rochester city",
    "sumlev": "162",
+   "county_fips": "36055",
+   "county_name": "Monroe County (part)",
    "lat": 43.169927,
-   "lon": -77.616891
+   "lon": -77.616891,
+   "acs_2020_24": {
+    "median_household_income": 47213,
+    "median_home_value": 139600,
+    "median_rent": 1081,
+    "poverty_rate": 27.8,
+    "median_age": 33.7,
+    "bachelors_or_higher_25plus": 30.0,
+    "owner_occupied_pct": 38.1,
+    "avg_commute_min": 19.3
+   }
   },
   {
    "state": "New York",
@@ -2439,8 +4664,20 @@
    "geoid": "3601000",
    "census_name": "Albany city",
    "sumlev": "162",
+   "county_fips": "36001",
+   "county_name": "Albany County (part)",
    "lat": 42.665745,
-   "lon": -73.798353
+   "lon": -73.798353,
+   "acs_2020_24": {
+    "median_household_income": 61986,
+    "median_home_value": 234700,
+    "median_rent": 1216,
+    "poverty_rate": 22.9,
+    "median_age": 32.0,
+    "bachelors_or_higher_25plus": 45.3,
+    "owner_occupied_pct": 38.2,
+    "avg_commute_min": 20.0
+   }
   },
   {
    "state": "New York",
@@ -2452,8 +4689,20 @@
    "geoid": "3638077",
    "census_name": "Ithaca city",
    "sumlev": "162",
+   "county_fips": "36109",
+   "county_name": "Tompkins County (part)",
    "lat": 42.443937,
-   "lon": -76.503055
+   "lon": -76.503055,
+   "acs_2020_24": {
+    "median_household_income": 48784,
+    "median_home_value": 342700,
+    "median_rent": 1447,
+    "poverty_rate": 30.4,
+    "median_age": 23.3,
+    "bachelors_or_higher_25plus": 67.7,
+    "owner_occupied_pct": 29.6,
+    "avg_commute_min": 18.7
+   }
   },
   {
    "state": "New York",
@@ -2465,8 +4714,20 @@
    "geoid": "3665255",
    "census_name": "Saratoga Springs city",
    "sumlev": "162",
+   "county_fips": "36091",
+   "county_name": "Saratoga County (part)",
    "lat": 43.067704,
-   "lon": -73.778142
+   "lon": -73.778142,
+   "acs_2020_24": {
+    "median_household_income": 105944,
+    "median_home_value": 478100,
+    "median_rent": 1470,
+    "poverty_rate": 9.7,
+    "median_age": 42.4,
+    "bachelors_or_higher_25plus": 59.9,
+    "owner_occupied_pct": 57.8,
+    "avg_commute_min": 27.2
+   }
   },
   {
    "state": "New York",
@@ -2478,8 +4739,20 @@
    "geoid": "3605100",
    "census_name": "Beacon city",
    "sumlev": "162",
+   "county_fips": "36027",
+   "county_name": "Dutchess County (part)",
    "lat": 41.50324,
-   "lon": -73.964735
+   "lon": -73.964735,
+   "acs_2020_24": {
+    "median_household_income": 107859,
+    "median_home_value": 471600,
+    "median_rent": 1658,
+    "poverty_rate": 9.0,
+    "median_age": 42.0,
+    "bachelors_or_higher_25plus": 48.9,
+    "owner_occupied_pct": 61.1,
+    "avg_commute_min": 41.4
+   }
   },
   {
    "state": "North Carolina",
@@ -2491,8 +4764,20 @@
    "geoid": "3712000",
    "census_name": "Charlotte city",
    "sumlev": "162",
+   "county_fips": "37119",
+   "county_name": "Mecklenburg County (part)",
    "lat": 35.209045,
-   "lon": -80.83099
+   "lon": -80.83099,
+   "acs_2020_24": {
+    "median_household_income": 82068,
+    "median_home_value": 385700,
+    "median_rent": 1612,
+    "poverty_rate": 11.7,
+    "median_age": 34.5,
+    "bachelors_or_higher_25plus": 48.0,
+    "owner_occupied_pct": 51.0,
+    "avg_commute_min": 24.7
+   }
   },
   {
    "state": "North Carolina",
@@ -2504,8 +4789,20 @@
    "geoid": "3755000",
    "census_name": "Raleigh city",
    "sumlev": "162",
+   "county_fips": "37183",
+   "county_name": "Wake County (part)",
    "lat": 35.831868,
-   "lon": -78.641042
+   "lon": -78.641042,
+   "acs_2020_24": {
+    "median_household_income": 85395,
+    "median_home_value": 415800,
+    "median_rent": 1572,
+    "poverty_rate": 11.9,
+    "median_age": 34.7,
+    "bachelors_or_higher_25plus": 54.0,
+    "owner_occupied_pct": 50.7,
+    "avg_commute_min": 23.0
+   }
   },
   {
    "state": "North Carolina",
@@ -2517,8 +4814,20 @@
    "geoid": "3728000",
    "census_name": "Greensboro city",
    "sumlev": "162",
+   "county_fips": "37081",
+   "county_name": "Guilford County (part)",
    "lat": 36.09485,
-   "lon": -79.823624
+   "lon": -79.823624,
+   "acs_2020_24": {
+    "median_household_income": 61515,
+    "median_home_value": 244800,
+    "median_rent": 1172,
+    "poverty_rate": 17.0,
+    "median_age": 34.3,
+    "bachelors_or_higher_25plus": 41.0,
+    "owner_occupied_pct": 50.5,
+    "avg_commute_min": 21.7
+   }
   },
   {
    "state": "North Carolina",
@@ -2530,8 +4839,20 @@
    "geoid": "3719000",
    "census_name": "Durham city",
    "sumlev": "162",
+   "county_fips": "37063",
+   "county_name": "Durham County (part)",
    "lat": 35.977928,
-   "lon": -78.898109
+   "lon": -78.898109,
+   "acs_2020_24": {
+    "median_household_income": 81619,
+    "median_home_value": 392800,
+    "median_rent": 1508,
+    "poverty_rate": 11.7,
+    "median_age": 35.1,
+    "bachelors_or_higher_25plus": 57.3,
+    "owner_occupied_pct": 52.3,
+    "avg_commute_min": 22.3
+   }
   },
   {
    "state": "North Carolina",
@@ -2543,8 +4864,20 @@
    "geoid": "3775000",
    "census_name": "Winston-Salem city",
    "sumlev": "162",
+   "county_fips": "37067",
+   "county_name": "Forsyth County (part)",
    "lat": 36.102863,
-   "lon": -80.260829
+   "lon": -80.260829,
+   "acs_2020_24": {
+    "median_household_income": 59268,
+    "median_home_value": 233800,
+    "median_rent": 1087,
+    "poverty_rate": 17.7,
+    "median_age": 35.9,
+    "bachelors_or_higher_25plus": 39.5,
+    "owner_occupied_pct": 55.6,
+    "avg_commute_min": 21.5
+   }
   },
   {
    "state": "North Carolina",
@@ -2556,8 +4889,20 @@
    "geoid": "3710740",
    "census_name": "Cary town",
    "sumlev": "162",
+   "county_fips": "37183",
+   "county_name": "Wake County (part)",
    "lat": 35.781302,
-   "lon": -78.823444
+   "lon": -78.823444,
+   "acs_2020_24": {
+    "median_household_income": 134905,
+    "median_home_value": 580200,
+    "median_rent": 1738,
+    "poverty_rate": 5.7,
+    "median_age": 40.2,
+    "bachelors_or_higher_25plus": 70.5,
+    "owner_occupied_pct": 66.6,
+    "avg_commute_min": 22.5
+   }
   },
   {
    "state": "North Carolina",
@@ -2569,8 +4914,20 @@
    "geoid": "3774440",
    "census_name": "Wilmington city",
    "sumlev": "162",
+   "county_fips": "37129",
+   "county_name": "New Hanover County (part)",
    "lat": 34.209225,
-   "lon": -77.885767
+   "lon": -77.885767,
+   "acs_2020_24": {
+    "median_household_income": 66738,
+    "median_home_value": 383800,
+    "median_rent": 1395,
+    "poverty_rate": 16.0,
+    "median_age": 37.1,
+    "bachelors_or_higher_25plus": 46.8,
+    "owner_occupied_pct": 47.6,
+    "avg_commute_min": 18.5
+   }
   },
   {
    "state": "North Carolina",
@@ -2582,8 +4939,20 @@
    "geoid": "3702140",
    "census_name": "Asheville city",
    "sumlev": "162",
+   "county_fips": "37021",
+   "county_name": "Buncombe County (part)",
    "lat": 35.570972,
-   "lon": -82.552725
+   "lon": -82.552725,
+   "acs_2020_24": {
+    "median_household_income": 71102,
+    "median_home_value": 440000,
+    "median_rent": 1402,
+    "poverty_rate": 14.3,
+    "median_age": 40.7,
+    "bachelors_or_higher_25plus": 53.4,
+    "owner_occupied_pct": 51.9,
+    "avg_commute_min": 18.2
+   }
   },
   {
    "state": "North Carolina",
@@ -2595,8 +4964,20 @@
    "geoid": "3701520",
    "census_name": "Apex town",
    "sumlev": "162",
+   "county_fips": "37183",
+   "county_name": "Wake County (part)",
    "lat": 35.725577,
-   "lon": -78.879919
+   "lon": -78.879919,
+   "acs_2020_24": {
+    "median_household_income": 144135,
+    "median_home_value": 576100,
+    "median_rent": 1902,
+    "poverty_rate": 2.2,
+    "median_age": 36.4,
+    "bachelors_or_higher_25plus": 69.5,
+    "owner_occupied_pct": 76.5,
+    "avg_commute_min": 25.2
+   }
   },
   {
    "state": "North Carolina",
@@ -2608,8 +4989,20 @@
    "geoid": "3711800",
    "census_name": "Chapel Hill town",
    "sumlev": "162",
+   "county_fips": "37135",
+   "county_name": "Orange County (part)",
    "lat": 35.928328,
-   "lon": -79.041375
+   "lon": -79.041375,
+   "acs_2020_24": {
+    "median_household_income": 85989,
+    "median_home_value": 613700,
+    "median_rent": 1613,
+    "poverty_rate": 18.6,
+    "median_age": 25.8,
+    "bachelors_or_higher_25plus": 76.6,
+    "owner_occupied_pct": 47.4,
+    "avg_commute_min": 19.5
+   }
   },
   {
    "state": "North Carolina",
@@ -2621,8 +5014,20 @@
    "geoid": "3707080",
    "census_name": "Boone town",
    "sumlev": "162",
+   "county_fips": "37189",
+   "county_name": "Watauga County (part)",
    "lat": 36.213842,
-   "lon": -81.665197
+   "lon": -81.665197,
+   "acs_2020_24": {
+    "median_household_income": 30065,
+    "median_home_value": 411100,
+    "median_rent": 1111,
+    "poverty_rate": 51.2,
+    "median_age": 21.3,
+    "bachelors_or_higher_25plus": 56.8,
+    "owner_occupied_pct": 26.2,
+    "avg_commute_min": 15.8
+   }
   },
   {
    "state": "North Carolina",
@@ -2634,8 +5039,20 @@
    "geoid": "3763120",
    "census_name": "Southern Pines town",
    "sumlev": "162",
+   "county_fips": "37125",
+   "county_name": "Moore County (part)",
    "lat": 35.195039,
-   "lon": -79.402053
+   "lon": -79.402053,
+   "acs_2020_24": {
+    "median_household_income": 88535,
+    "median_home_value": 451100,
+    "median_rent": 1354,
+    "poverty_rate": 9.6,
+    "median_age": 38.7,
+    "bachelors_or_higher_25plus": 52.9,
+    "owner_occupied_pct": 56.6,
+    "avg_commute_min": 22.8
+   }
   },
   {
    "state": "North Carolina",
@@ -2647,8 +5064,20 @@
    "geoid": "3730720",
    "census_name": "Hendersonville city",
    "sumlev": "162",
+   "county_fips": "37089",
+   "county_name": "Henderson County (part)",
    "lat": 35.323353,
-   "lon": -82.45584
+   "lon": -82.45584,
+   "acs_2020_24": {
+    "median_household_income": 53449,
+    "median_home_value": 317000,
+    "median_rent": 1332,
+    "poverty_rate": 14.6,
+    "median_age": 53.2,
+    "bachelors_or_higher_25plus": 38.1,
+    "owner_occupied_pct": 46.1,
+    "avg_commute_min": 19.2
+   }
   },
   {
    "state": "North Carolina",
@@ -2660,8 +5089,20 @@
    "geoid": "3771500",
    "census_name": "Waynesville town",
    "sumlev": "162",
+   "county_fips": "37087",
+   "county_name": "Haywood County (part)",
    "lat": 35.485663,
    "lon": -82.999206,
+   "acs_2020_24": {
+    "median_household_income": 54923,
+    "median_home_value": 281700,
+    "median_rent": 1070,
+    "poverty_rate": 15.9,
+    "median_age": 46.0,
+    "bachelors_or_higher_25plus": 32.9,
+    "owner_occupied_pct": 57.3,
+    "avg_commute_min": 19.7
+   },
    "added_by": "Alistair, Dec 15 (more Appalachia)"
   },
   {
@@ -2674,8 +5115,20 @@
    "geoid": "3706140",
    "census_name": "Black Mountain town",
    "sumlev": "162",
+   "county_fips": "37021",
+   "county_name": "Buncombe County (part)",
    "lat": 35.614705,
    "lon": -82.325516,
+   "acs_2020_24": {
+    "median_household_income": 77042,
+    "median_home_value": 358900,
+    "median_rent": 1652,
+    "poverty_rate": 5.9,
+    "median_age": 58.4,
+    "bachelors_or_higher_25plus": 56.3,
+    "owner_occupied_pct": 66.9,
+    "avg_commute_min": 21.4
+   },
    "added_by": "Alistair, Dec 15 (more Appalachia)"
   },
   {
@@ -2688,8 +5141,20 @@
    "geoid": "3707720",
    "census_name": "Brevard city",
    "sumlev": "162",
+   "county_fips": "37175",
+   "county_name": "Transylvania County (part)",
    "lat": 35.247786,
    "lon": -82.728546,
+   "acs_2020_24": {
+    "median_household_income": 54103,
+    "median_home_value": 450000,
+    "median_rent": 979,
+    "poverty_rate": 15.1,
+    "median_age": 50.3,
+    "bachelors_or_higher_25plus": 43.5,
+    "owner_occupied_pct": 50.9,
+    "avg_commute_min": 15.5
+   },
    "added_by": "Alistair, Dec 15 (more Appalachia)"
   },
   {
@@ -2702,8 +5167,20 @@
    "geoid": "3766500",
    "census_name": "Sylva town",
    "sumlev": "162",
+   "county_fips": "37099",
+   "county_name": "Jackson County (part)",
    "lat": 35.375434,
    "lon": -83.218481,
+   "acs_2020_24": {
+    "median_household_income": 44086,
+    "median_home_value": 201200,
+    "median_rent": 797,
+    "poverty_rate": 19.4,
+    "median_age": 31.4,
+    "bachelors_or_higher_25plus": 30.7,
+    "owner_occupied_pct": 45.3,
+    "avg_commute_min": 23.6
+   },
    "added_by": "Alistair, Dec 15 (more Appalachia)"
   },
   {
@@ -2716,8 +5193,20 @@
    "geoid": "3706500",
    "census_name": "Blowing Rock town",
    "sumlev": "162",
+   "county_fips": "37189",
+   "county_name": "Watauga County (part)",
    "lat": 36.129182,
    "lon": -81.666326,
+   "acs_2020_24": {
+    "median_household_income": 120938,
+    "median_home_value": 705000,
+    "median_rent": 1278,
+    "poverty_rate": 2.4,
+    "median_age": 59.7,
+    "bachelors_or_higher_25plus": 64.2,
+    "owner_occupied_pct": 83.3,
+    "avg_commute_min": null
+   },
    "added_by": "Alistair, Dec 15 (more Appalachia)"
   },
   {
@@ -2730,8 +5219,20 @@
    "geoid": "3825700",
    "census_name": "Fargo city",
    "sumlev": "162",
+   "county_fips": "38017",
+   "county_name": "Cass County (part)",
    "lat": 46.8647,
-   "lon": -96.82908
+   "lon": -96.82908,
+   "acs_2020_24": {
+    "median_household_income": 66998,
+    "median_home_value": 281900,
+    "median_rent": 946,
+    "poverty_rate": 12.9,
+    "median_age": 31.8,
+    "bachelors_or_higher_25plus": 42.9,
+    "owner_occupied_pct": 43.7,
+    "avg_commute_min": 15.5
+   }
   },
   {
    "state": "North Dakota",
@@ -2743,8 +5244,20 @@
    "geoid": "3807200",
    "census_name": "Bismarck city",
    "sumlev": "162",
+   "county_fips": "38015",
+   "county_name": "Burleigh County (part)",
    "lat": 46.814583,
-   "lon": -100.770089
+   "lon": -100.770089,
+   "acs_2020_24": {
+    "median_household_income": 78387,
+    "median_home_value": 300300,
+    "median_rent": 999,
+    "poverty_rate": 9.3,
+    "median_age": 38.9,
+    "bachelors_or_higher_25plus": 39.2,
+    "owner_occupied_pct": 65.5,
+    "avg_commute_min": 15.6
+   }
   },
   {
    "state": "North Dakota",
@@ -2756,8 +5269,20 @@
    "geoid": "3832060",
    "census_name": "Grand Forks city",
    "sumlev": "162",
+   "county_fips": "38035",
+   "county_name": "Grand Forks County (part)",
    "lat": 47.919595,
-   "lon": -97.087328
+   "lon": -97.087328,
+   "acs_2020_24": {
+    "median_household_income": 63627,
+    "median_home_value": 249900,
+    "median_rent": 980,
+    "poverty_rate": 15.5,
+    "median_age": 29.6,
+    "bachelors_or_higher_25plus": 40.0,
+    "owner_occupied_pct": 46.4,
+    "avg_commute_min": 14.8
+   }
   },
   {
    "state": "Ohio",
@@ -2769,8 +5294,20 @@
    "geoid": "3918000",
    "census_name": "Columbus city",
    "sumlev": "162",
+   "county_fips": "39049",
+   "county_name": "Franklin County (part)",
    "lat": 39.983938,
-   "lon": -82.984882
+   "lon": -82.984882,
+   "acs_2020_24": {
+    "median_household_income": 66082,
+    "median_home_value": 252900,
+    "median_rent": 1295,
+    "poverty_rate": 18.1,
+    "median_age": 33.2,
+    "bachelors_or_higher_25plus": 38.2,
+    "owner_occupied_pct": 44.1,
+    "avg_commute_min": 21.5
+   }
   },
   {
    "state": "Ohio",
@@ -2782,8 +5319,20 @@
    "geoid": "3916000",
    "census_name": "Cleveland city",
    "sumlev": "162",
+   "county_fips": "39035",
+   "county_name": "Cuyahoga County (part)",
    "lat": 41.478462,
-   "lon": -81.679435
+   "lon": -81.679435,
+   "acs_2020_24": {
+    "median_household_income": 40801,
+    "median_home_value": 102000,
+    "median_rent": 945,
+    "poverty_rate": 30.6,
+    "median_age": 36.3,
+    "bachelors_or_higher_25plus": 22.4,
+    "owner_occupied_pct": 41.7,
+    "avg_commute_min": 22.5
+   }
   },
   {
    "state": "Ohio",
@@ -2795,8 +5344,20 @@
    "geoid": "3915000",
    "census_name": "Cincinnati city",
    "sumlev": "162",
+   "county_fips": "39061",
+   "county_name": "Hamilton County (part)",
    "lat": 39.140183,
-   "lon": -84.505829
+   "lon": -84.505829,
+   "acs_2020_24": {
+    "median_household_income": 52909,
+    "median_home_value": 230900,
+    "median_rent": 1001,
+    "poverty_rate": 25.5,
+    "median_age": 33.2,
+    "bachelors_or_higher_25plus": 41.8,
+    "owner_occupied_pct": 39.8,
+    "avg_commute_min": 22.4
+   }
   },
   {
    "state": "Ohio",
@@ -2808,8 +5369,20 @@
    "geoid": "3921000",
    "census_name": "Dayton city",
    "sumlev": "162",
+   "county_fips": "39113",
+   "county_name": "Montgomery County (part)",
    "lat": 39.784743,
-   "lon": -84.199632
+   "lon": -84.199632,
+   "acs_2020_24": {
+    "median_household_income": 45247,
+    "median_home_value": 100600,
+    "median_rent": 918,
+    "poverty_rate": 26.9,
+    "median_age": 34.1,
+    "bachelors_or_higher_25plus": 21.6,
+    "owner_occupied_pct": 48.4,
+    "avg_commute_min": 20.3
+   }
   },
   {
    "state": "Ohio",
@@ -2821,8 +5394,20 @@
    "geoid": "3922694",
    "census_name": "Dublin city",
    "sumlev": "162",
+   "county_fips": "39049",
+   "county_name": "Franklin County (part)",
    "lat": 40.113304,
-   "lon": -83.145774
+   "lon": -83.145774,
+   "acs_2020_24": {
+    "median_household_income": 160296,
+    "median_home_value": 563500,
+    "median_rent": 1686,
+    "poverty_rate": 3.2,
+    "median_age": 43.3,
+    "bachelors_or_higher_25plus": 73.4,
+    "owner_occupied_pct": 77.1,
+    "avg_commute_min": 23.2
+   }
   },
   {
    "state": "Ohio",
@@ -2834,8 +5419,20 @@
    "geoid": "3902736",
    "census_name": "Athens city",
    "sumlev": "162",
+   "county_fips": "39009",
+   "county_name": "Athens County (part)",
    "lat": 39.326286,
-   "lon": -82.100187
+   "lon": -82.100187,
+   "acs_2020_24": {
+    "median_household_income": 38204,
+    "median_home_value": 247000,
+    "median_rent": 1011,
+    "poverty_rate": 40.0,
+    "median_age": 21.6,
+    "bachelors_or_higher_25plus": 64.1,
+    "owner_occupied_pct": 32.6,
+    "avg_commute_min": 16.2
+   }
   },
   {
    "state": "Oklahoma",
@@ -2847,8 +5444,20 @@
    "geoid": "4055000",
    "census_name": "Oklahoma City city",
    "sumlev": "162",
+   "county_fips": "40109",
+   "county_name": "Oklahoma County (part)",
    "lat": 35.467079,
-   "lon": -97.513657
+   "lon": -97.513657,
+   "acs_2020_24": {
+    "median_household_income": 68656,
+    "median_home_value": 231300,
+    "median_rent": 1130,
+    "poverty_rate": 15.1,
+    "median_age": 35.1,
+    "bachelors_or_higher_25plus": 34.7,
+    "owner_occupied_pct": 58.6,
+    "avg_commute_min": 22.2
+   }
   },
   {
    "state": "Oklahoma",
@@ -2860,8 +5469,20 @@
    "geoid": "4075000",
    "census_name": "Tulsa city",
    "sumlev": "162",
+   "county_fips": "40143",
+   "county_name": "Tulsa County (part)",
    "lat": 36.127949,
-   "lon": -95.902316
+   "lon": -95.902316,
+   "acs_2020_24": {
+    "median_household_income": 59838,
+    "median_home_value": 205300,
+    "median_rent": 1052,
+    "poverty_rate": 18.7,
+    "median_age": 35.6,
+    "bachelors_or_higher_25plus": 33.6,
+    "owner_occupied_pct": 51.9,
+    "avg_commute_min": 18.9
+   }
   },
   {
    "state": "Oklahoma",
@@ -2873,8 +5494,20 @@
    "geoid": "4052500",
    "census_name": "Norman city",
    "sumlev": "162",
+   "county_fips": "40027",
+   "county_name": "Cleveland County (part)",
    "lat": 35.240569,
-   "lon": -97.345299
+   "lon": -97.345299,
+   "acs_2020_24": {
+    "median_household_income": 67704,
+    "median_home_value": 250100,
+    "median_rent": 1090,
+    "poverty_rate": 16.8,
+    "median_age": 32.5,
+    "bachelors_or_higher_25plus": 45.9,
+    "owner_occupied_pct": 53.3,
+    "avg_commute_min": 22.6
+   }
   },
   {
    "state": "Oklahoma",
@@ -2886,8 +5519,20 @@
    "geoid": "4009050",
    "census_name": "Broken Arrow city",
    "sumlev": "162",
+   "county_fips": "40143",
+   "county_name": "Tulsa County (part)",
    "lat": 36.036529,
-   "lon": -95.780996
+   "lon": -95.780996,
+   "acs_2020_24": {
+    "median_household_income": 86765,
+    "median_home_value": 250400,
+    "median_rent": 1320,
+    "poverty_rate": 8.8,
+    "median_age": 37.1,
+    "bachelors_or_higher_25plus": 35.7,
+    "owner_occupied_pct": 72.0,
+    "avg_commute_min": 21.9
+   }
   },
   {
    "state": "Oklahoma",
@@ -2899,8 +5544,20 @@
    "geoid": "4023200",
    "census_name": "Edmond city",
    "sumlev": "162",
+   "county_fips": "40109",
+   "county_name": "Oklahoma County (part)",
    "lat": 35.673807,
-   "lon": -97.413076
+   "lon": -97.413076,
+   "acs_2020_24": {
+    "median_household_income": 103183,
+    "median_home_value": 351400,
+    "median_rent": 1344,
+    "poverty_rate": 8.1,
+    "median_age": 37.9,
+    "bachelors_or_higher_25plus": 57.6,
+    "owner_occupied_pct": 70.3,
+    "avg_commute_min": 23.3
+   }
   },
   {
    "state": "Oklahoma",
@@ -2912,8 +5569,20 @@
    "geoid": "4070300",
    "census_name": "Stillwater city",
    "sumlev": "162",
+   "county_fips": "40119",
+   "county_name": "Payne County (part)",
    "lat": 36.131496,
-   "lon": -97.074464
+   "lon": -97.074464,
+   "acs_2020_24": {
+    "median_household_income": 43700,
+    "median_home_value": 237200,
+    "median_rent": 947,
+    "poverty_rate": 27.4,
+    "median_age": 23.9,
+    "bachelors_or_higher_25plus": 49.9,
+    "owner_occupied_pct": 37.1,
+    "avg_commute_min": 15.4
+   }
   },
   {
    "state": "Oregon",
@@ -2925,8 +5594,20 @@
    "geoid": "4159000",
    "census_name": "Portland city",
    "sumlev": "162",
+   "county_fips": "41051",
+   "county_name": "Multnomah County (part)",
    "lat": 45.536951,
-   "lon": -122.649971
+   "lon": -122.649971,
+   "acs_2020_24": {
+    "median_household_income": 90919,
+    "median_home_value": 581500,
+    "median_rent": 1655,
+    "poverty_rate": 12.7,
+    "median_age": 38.8,
+    "bachelors_or_higher_25plus": 53.8,
+    "owner_occupied_pct": 52.0,
+    "avg_commute_min": 24.1
+   }
   },
   {
    "state": "Oregon",
@@ -2938,8 +5619,20 @@
    "geoid": "4123850",
    "census_name": "Eugene city",
    "sumlev": "162",
+   "county_fips": "41039",
+   "county_name": "Lane County (part)",
    "lat": 44.056848,
-   "lon": -123.119019
+   "lon": -123.119019,
+   "acs_2020_24": {
+    "median_household_income": 66562,
+    "median_home_value": 460400,
+    "median_rent": 1402,
+    "poverty_rate": 19.0,
+    "median_age": 35.2,
+    "bachelors_or_higher_25plus": 45.1,
+    "owner_occupied_pct": 47.9,
+    "avg_commute_min": 18.4
+   }
   },
   {
    "state": "Oregon",
@@ -2951,8 +5644,20 @@
    "geoid": "4105800",
    "census_name": "Bend city",
    "sumlev": "162",
+   "county_fips": "41017",
+   "county_name": "Deschutes County (part)",
    "lat": 44.056683,
-   "lon": -121.307991
+   "lon": -121.307991,
+   "acs_2020_24": {
+    "median_household_income": 96394,
+    "median_home_value": 718400,
+    "median_rent": 1883,
+    "poverty_rate": 8.8,
+    "median_age": 40.9,
+    "bachelors_or_higher_25plus": 52.9,
+    "owner_occupied_pct": 61.7,
+    "avg_commute_min": 16.3
+   }
   },
   {
    "state": "Oregon",
@@ -2964,8 +5669,20 @@
    "geoid": "4103050",
    "census_name": "Ashland city",
    "sumlev": "162",
+   "county_fips": "41029",
+   "county_name": "Jackson County (part)",
    "lat": 42.192216,
-   "lon": -122.69825
+   "lon": -122.69825,
+   "acs_2020_24": {
+    "median_household_income": 68028,
+    "median_home_value": 583800,
+    "median_rent": 1387,
+    "poverty_rate": 15.2,
+    "median_age": 47.7,
+    "bachelors_or_higher_25plus": 66.2,
+    "owner_occupied_pct": 51.6,
+    "avg_commute_min": 16.8
+   }
   },
   {
    "state": "Pennsylvania",
@@ -2977,8 +5694,20 @@
    "geoid": "4260000",
    "census_name": "Philadelphia city",
    "sumlev": "162",
+   "county_fips": "42101",
+   "county_name": "Philadelphia County",
    "lat": 40.009376,
-   "lon": -75.133346
+   "lon": -75.133346,
+   "acs_2020_24": {
+    "median_household_income": 61953,
+    "median_home_value": 243100,
+    "median_rent": 1397,
+    "poverty_rate": 21.4,
+    "median_age": 35.3,
+    "bachelors_or_higher_25plus": 35.4,
+    "owner_occupied_pct": 51.8,
+    "avg_commute_min": 31.7
+   }
   },
   {
    "state": "Pennsylvania",
@@ -2990,8 +5719,20 @@
    "geoid": "4261000",
    "census_name": "Pittsburgh city",
    "sumlev": "162",
+   "county_fips": "42003",
+   "county_name": "Allegheny County (part)",
    "lat": 40.439936,
-   "lon": -79.975676
+   "lon": -79.975676,
+   "acs_2020_24": {
+    "median_household_income": 65742,
+    "median_home_value": 205800,
+    "median_rent": 1261,
+    "poverty_rate": 20.1,
+    "median_age": 33.6,
+    "bachelors_or_higher_25plus": 49.1,
+    "owner_occupied_pct": 47.7,
+    "avg_commute_min": 22.7
+   }
   },
   {
    "state": "Pennsylvania",
@@ -3003,8 +5744,20 @@
    "geoid": "4224000",
    "census_name": "Erie city",
    "sumlev": "162",
+   "county_fips": "42049",
+   "county_name": "Erie County (part)",
    "lat": 42.116594,
-   "lon": -80.073503
+   "lon": -80.073503,
+   "acs_2020_24": {
+    "median_household_income": 46113,
+    "median_home_value": 115200,
+    "median_rent": 870,
+    "poverty_rate": 23.3,
+    "median_age": 34.8,
+    "bachelors_or_higher_25plus": 23.1,
+    "owner_occupied_pct": 54.1,
+    "avg_commute_min": 18.3
+   }
   },
   {
    "state": "Pennsylvania",
@@ -3016,8 +5769,20 @@
    "geoid": "4206088",
    "census_name": "Bethlehem city",
    "sumlev": "162",
+   "county_fips": "42095",
+   "county_name": "Northampton County (part)",
    "lat": 40.626424,
-   "lon": -75.367898
+   "lon": -75.367898,
+   "acs_2020_24": {
+    "median_household_income": 68879,
+    "median_home_value": 260400,
+    "median_rent": 1382,
+    "poverty_rate": 15.7,
+    "median_age": 36.1,
+    "bachelors_or_higher_25plus": 36.0,
+    "owner_occupied_pct": 49.9,
+    "avg_commute_min": 22.1
+   }
   },
   {
    "state": "Pennsylvania",
@@ -3029,8 +5794,20 @@
    "geoid": "4241216",
    "census_name": "Lancaster city",
    "sumlev": "162",
+   "county_fips": "42071",
+   "county_name": "Lancaster County (part)",
    "lat": 40.042061,
-   "lon": -76.30099
+   "lon": -76.30099,
+   "acs_2020_24": {
+    "median_household_income": 63690,
+    "median_home_value": 219500,
+    "median_rent": 1240,
+    "poverty_rate": 20.3,
+    "median_age": 32.2,
+    "bachelors_or_higher_25plus": 29.4,
+    "owner_occupied_pct": 48.6,
+    "avg_commute_min": 23.6
+   }
   },
   {
    "state": "Pennsylvania",
@@ -3042,8 +5819,20 @@
    "geoid": "4273808",
    "census_name": "State College borough",
    "sumlev": "162",
+   "county_fips": "42027",
+   "county_name": "Centre County (part)",
    "lat": 40.791039,
-   "lon": -77.856813
+   "lon": -77.856813,
+   "acs_2020_24": {
+    "median_household_income": 45424,
+    "median_home_value": 437800,
+    "median_rent": 1273,
+    "poverty_rate": 38.1,
+    "median_age": 21.2,
+    "bachelors_or_higher_25plus": 68.4,
+    "owner_occupied_pct": 26.1,
+    "avg_commute_min": 15.5
+   }
   },
   {
    "state": "Rhode Island",
@@ -3055,8 +5844,20 @@
    "geoid": "4459000",
    "census_name": "Providence city",
    "sumlev": "162",
+   "county_fips": "44007",
+   "county_name": "Providence County (part)",
    "lat": 41.823056,
-   "lon": -71.418784
+   "lon": -71.418784,
+   "acs_2020_24": {
+    "median_household_income": 68119,
+    "median_home_value": 362200,
+    "median_rent": 1408,
+    "poverty_rate": 20.7,
+    "median_age": 32.8,
+    "bachelors_or_higher_25plus": 34.6,
+    "owner_occupied_pct": 41.4,
+    "avg_commute_min": 25.0
+   }
   },
   {
    "state": "Rhode Island",
@@ -3068,8 +5869,20 @@
    "geoid": "4474300",
    "census_name": "Warwick city",
    "sumlev": "162",
+   "county_fips": "44003",
+   "county_name": "Kent County (part)",
    "lat": 41.703085,
-   "lon": -71.42031
+   "lon": -71.42031,
+   "acs_2020_24": {
+    "median_household_income": 88708,
+    "median_home_value": 354600,
+    "median_rent": 1363,
+    "poverty_rate": 7.6,
+    "median_age": 44.3,
+    "bachelors_or_higher_25plus": 33.7,
+    "owner_occupied_pct": 73.3,
+    "avg_commute_min": 24.6
+   }
   },
   {
    "state": "Rhode Island",
@@ -3081,8 +5894,20 @@
    "geoid": "4449960",
    "census_name": "Newport city",
    "sumlev": "162",
+   "county_fips": "44005",
+   "county_name": "Newport County (part)",
    "lat": 41.476681,
-   "lon": -71.319627
+   "lon": -71.319627,
+   "acs_2020_24": {
+    "median_household_income": 86313,
+    "median_home_value": 746900,
+    "median_rent": 1698,
+    "poverty_rate": 16.5,
+    "median_age": 37.2,
+    "bachelors_or_higher_25plus": 57.9,
+    "owner_occupied_pct": 49.8,
+    "avg_commute_min": 18.9
+   }
   },
   {
    "state": "South Carolina",
@@ -3094,8 +5919,20 @@
    "geoid": "4513330",
    "census_name": "Charleston city",
    "sumlev": "162",
+   "county_fips": "45019",
+   "county_name": "Charleston County (part)",
    "lat": 32.828017,
-   "lon": -79.972896
+   "lon": -79.972896,
+   "acs_2020_24": {
+    "median_household_income": 92414,
+    "median_home_value": 509700,
+    "median_rent": 1722,
+    "poverty_rate": 12.3,
+    "median_age": 36.6,
+    "bachelors_or_higher_25plus": 58.3,
+    "owner_occupied_pct": 55.6,
+    "avg_commute_min": 24.2
+   }
   },
   {
    "state": "South Carolina",
@@ -3107,8 +5944,20 @@
    "geoid": "4516000",
    "census_name": "Columbia city",
    "sumlev": "162",
+   "county_fips": "45079",
+   "county_name": "Richland County (part)",
    "lat": 34.040519,
-   "lon": -80.906099
+   "lon": -80.906099,
+   "acs_2020_24": {
+    "median_household_income": 55529,
+    "median_home_value": 264300,
+    "median_rent": 1204,
+    "poverty_rate": 24.0,
+    "median_age": 28.6,
+    "bachelors_or_higher_25plus": 45.9,
+    "owner_occupied_pct": 45.5,
+    "avg_commute_min": 17.7
+   }
   },
   {
    "state": "South Carolina",
@@ -3120,8 +5969,20 @@
    "geoid": "4548535",
    "census_name": "Mount Pleasant town",
    "sumlev": "162",
+   "county_fips": "45019",
+   "county_name": "Charleston County (part)",
    "lat": 32.808382,
-   "lon": -79.865038
+   "lon": -79.865038,
+   "acs_2020_24": {
+    "median_household_income": 124755,
+    "median_home_value": 748500,
+    "median_rent": 2159,
+    "poverty_rate": 6.1,
+    "median_age": 42.6,
+    "bachelors_or_higher_25plus": 68.4,
+    "owner_occupied_pct": 73.6,
+    "avg_commute_min": 24.9
+   }
   },
   {
    "state": "South Carolina",
@@ -3133,8 +5994,20 @@
    "geoid": "4561405",
    "census_name": "Rock Hill city",
    "sumlev": "162",
+   "county_fips": "45091",
+   "county_name": "York County (part)",
    "lat": 34.938216,
-   "lon": -81.019177
+   "lon": -81.019177,
+   "acs_2020_24": {
+    "median_household_income": 68771,
+    "median_home_value": 295100,
+    "median_rent": 1341,
+    "poverty_rate": 12.6,
+    "median_age": 35.7,
+    "bachelors_or_higher_25plus": 35.1,
+    "owner_occupied_pct": 54.2,
+    "avg_commute_min": 25.0
+   }
   },
   {
    "state": "South Carolina",
@@ -3146,8 +6019,20 @@
    "geoid": "4530850",
    "census_name": "Greenville city",
    "sumlev": "162",
+   "county_fips": "45045",
+   "county_name": "Greenville County (part)",
    "lat": 34.836902,
-   "lon": -82.362997
+   "lon": -82.362997,
+   "acs_2020_24": {
+    "median_household_income": 71472,
+    "median_home_value": 487500,
+    "median_rent": 1312,
+    "poverty_rate": 14.0,
+    "median_age": 34.7,
+    "bachelors_or_higher_25plus": 55.5,
+    "owner_occupied_pct": 41.1,
+    "avg_commute_min": 19.0
+   }
   },
   {
    "state": "South Carolina",
@@ -3159,8 +6044,20 @@
    "geoid": "4570270",
    "census_name": "Summerville town",
    "sumlev": "162",
+   "county_fips": "45035",
+   "county_name": "Dorchester County (part)",
    "lat": 33.005836,
-   "lon": -80.179306
+   "lon": -80.179306,
+   "acs_2020_24": {
+    "median_household_income": 81046,
+    "median_home_value": 328100,
+    "median_rent": 1526,
+    "poverty_rate": 10.1,
+    "median_age": 38.9,
+    "bachelors_or_higher_25plus": 33.5,
+    "owner_occupied_pct": 69.1,
+    "avg_commute_min": 31.2
+   }
   },
   {
    "state": "South Carolina",
@@ -3172,8 +6069,20 @@
    "geoid": "4549075",
    "census_name": "Myrtle Beach city",
    "sumlev": "162",
+   "county_fips": "45051",
+   "county_name": "Horry County (part)",
    "lat": 33.71039,
-   "lon": -78.886024
+   "lon": -78.886024,
+   "acs_2020_24": {
+    "median_household_income": 60394,
+    "median_home_value": 388800,
+    "median_rent": 1261,
+    "poverty_rate": 19.0,
+    "median_age": 47.3,
+    "bachelors_or_higher_25plus": 33.5,
+    "owner_occupied_pct": 60.5,
+    "avg_commute_min": 17.7
+   }
   },
   {
    "state": "South Carolina",
@@ -3185,8 +6094,20 @@
    "geoid": "4568290",
    "census_name": "Spartanburg city",
    "sumlev": "162",
+   "county_fips": "45083",
+   "county_name": "Spartanburg County (part)",
    "lat": 34.945627,
-   "lon": -81.925944
+   "lon": -81.925944,
+   "acs_2020_24": {
+    "median_household_income": 51964,
+    "median_home_value": 203700,
+    "median_rent": 1099,
+    "poverty_rate": 23.8,
+    "median_age": 36.0,
+    "bachelors_or_higher_25plus": 32.6,
+    "owner_occupied_pct": 53.9,
+    "avg_commute_min": 20.2
+   }
   },
   {
    "state": "South Carolina",
@@ -3198,8 +6119,20 @@
    "geoid": "4534045",
    "census_name": "Hilton Head Island town",
    "sumlev": "162",
+   "county_fips": "45013",
+   "county_name": "Beaufort County (part)",
    "lat": 32.190307,
-   "lon": -80.738434
+   "lon": -80.738434,
+   "acs_2020_24": {
+    "median_household_income": 94657,
+    "median_home_value": 687400,
+    "median_rent": 1479,
+    "poverty_rate": 8.6,
+    "median_age": 59.8,
+    "bachelors_or_higher_25plus": 56.1,
+    "owner_occupied_pct": 78.7,
+    "avg_commute_min": 18.5
+   }
   },
   {
    "state": "South Carolina",
@@ -3211,8 +6144,20 @@
    "geoid": "4504690",
    "census_name": "Beaufort city",
    "sumlev": "162",
+   "county_fips": "45013",
+   "county_name": "Beaufort County (part)",
    "lat": 32.458085,
-   "lon": -80.722543
+   "lon": -80.722543,
+   "acs_2020_24": {
+    "median_household_income": 61220,
+    "median_home_value": 345400,
+    "median_rent": 1212,
+    "poverty_rate": 12.5,
+    "median_age": 32.2,
+    "bachelors_or_higher_25plus": 39.6,
+    "owner_occupied_pct": 61.5,
+    "avg_commute_min": 18.3
+   }
   },
   {
    "state": "South Dakota",
@@ -3224,8 +6169,20 @@
    "geoid": "4659020",
    "census_name": "Sioux Falls city",
    "sumlev": "162",
+   "county_fips": "46099",
+   "county_name": "Minnehaha County (part)",
    "lat": 43.540696,
-   "lon": -96.731962
+   "lon": -96.731962,
+   "acs_2020_24": {
+    "median_household_income": 75970,
+    "median_home_value": 292400,
+    "median_rent": 1035,
+    "poverty_rate": 9.6,
+    "median_age": 35.5,
+    "bachelors_or_higher_25plus": 38.1,
+    "owner_occupied_pct": 59.5,
+    "avg_commute_min": 17.0
+   }
   },
   {
    "state": "South Dakota",
@@ -3237,8 +6194,20 @@
    "geoid": "4652980",
    "census_name": "Rapid City city",
    "sumlev": "162",
+   "county_fips": "46103",
+   "county_name": "Pennington County (part)",
    "lat": 44.071071,
-   "lon": -103.217924
+   "lon": -103.217924,
+   "acs_2020_24": {
+    "median_household_income": 70870,
+    "median_home_value": 299400,
+    "median_rent": 1109,
+    "poverty_rate": 12.5,
+    "median_age": 39.1,
+    "bachelors_or_higher_25plus": 37.0,
+    "owner_occupied_pct": 62.9,
+    "avg_commute_min": 17.5
+   }
   },
   {
    "state": "South Dakota",
@@ -3250,8 +6219,20 @@
    "geoid": "4607580",
    "census_name": "Brookings city",
    "sumlev": "162",
+   "county_fips": "46011",
+   "county_name": "Brookings County (part)",
    "lat": 44.303364,
-   "lon": -96.787339
+   "lon": -96.787339,
+   "acs_2020_24": {
+    "median_household_income": 63493,
+    "median_home_value": 265500,
+    "median_rent": 889,
+    "poverty_rate": 16.9,
+    "median_age": 24.7,
+    "bachelors_or_higher_25plus": 47.5,
+    "owner_occupied_pct": 47.7,
+    "avg_commute_min": 12.5
+   }
   },
   {
    "state": "South Dakota",
@@ -3263,8 +6244,20 @@
    "geoid": "4660020",
    "census_name": "Spearfish city",
    "sumlev": "162",
+   "county_fips": "46081",
+   "county_name": "Lawrence County (part)",
    "lat": 44.491431,
-   "lon": -103.816297
+   "lon": -103.816297,
+   "acs_2020_24": {
+    "median_household_income": 65688,
+    "median_home_value": 346200,
+    "median_rent": 963,
+    "poverty_rate": 15.2,
+    "median_age": 40.0,
+    "bachelors_or_higher_25plus": 41.8,
+    "owner_occupied_pct": 49.6,
+    "avg_commute_min": 16.3
+   }
   },
   {
    "state": "Tennessee",
@@ -3276,8 +6269,20 @@
    "geoid": "4752006",
    "census_name": "Nashville-Davidson metropolitan government",
    "sumlev": "170",
+   "county_fips": "47037",
+   "county_name": "Davidson County (part)",
    "lat": 36.1718,
-   "lon": -86.785002
+   "lon": -86.785002,
+   "acs_2020_24": {
+    "median_household_income": 77371,
+    "median_home_value": 413600,
+    "median_rent": 1586,
+    "poverty_rate": 14.1,
+    "median_age": 34.5,
+    "bachelors_or_higher_25plus": 48.0,
+    "owner_occupied_pct": 52.4,
+    "avg_commute_min": 24.7
+   }
   },
   {
    "state": "Tennessee",
@@ -3289,8 +6294,20 @@
    "geoid": "4748000",
    "census_name": "Memphis city",
    "sumlev": "162",
+   "county_fips": "47157",
+   "county_name": "Shelby County (part)",
    "lat": 35.109164,
-   "lon": -89.968511
+   "lon": -89.968511,
+   "acs_2020_24": {
+    "median_household_income": 51736,
+    "median_home_value": 169000,
+    "median_rent": 1181,
+    "poverty_rate": 23.1,
+    "median_age": 34.2,
+    "bachelors_or_higher_25plus": 28.0,
+    "owner_occupied_pct": 44.9,
+    "avg_commute_min": 21.1
+   }
   },
   {
    "state": "Tennessee",
@@ -3302,8 +6319,20 @@
    "geoid": "4740000",
    "census_name": "Knoxville city",
    "sumlev": "162",
+   "county_fips": "47093",
+   "county_name": "Knox County (part)",
    "lat": 35.97068,
-   "lon": -83.94927
+   "lon": -83.94927,
+   "acs_2020_24": {
+    "median_household_income": 54039,
+    "median_home_value": 239700,
+    "median_rent": 1191,
+    "poverty_rate": 20.2,
+    "median_age": 33.5,
+    "bachelors_or_higher_25plus": 34.6,
+    "owner_occupied_pct": 46.6,
+    "avg_commute_min": 20.2
+   }
   },
   {
    "state": "Tennessee",
@@ -3315,8 +6344,20 @@
    "geoid": "4714000",
    "census_name": "Chattanooga city",
    "sumlev": "162",
+   "county_fips": "47065",
+   "county_name": "Hamilton County (part)",
    "lat": 35.065958,
-   "lon": -85.248386
+   "lon": -85.248386,
+   "acs_2020_24": {
+    "median_household_income": 64523,
+    "median_home_value": 283200,
+    "median_rent": 1256,
+    "poverty_rate": 19.1,
+    "median_age": 36.3,
+    "bachelors_or_higher_25plus": 36.0,
+    "owner_occupied_pct": 52.4,
+    "avg_commute_min": 18.5
+   }
   },
   {
    "state": "Tennessee",
@@ -3328,8 +6369,20 @@
    "geoid": "4715160",
    "census_name": "Clarksville city",
    "sumlev": "162",
+   "county_fips": "47125",
+   "county_name": "Montgomery County (part)",
    "lat": 36.56643,
-   "lon": -87.345216
+   "lon": -87.345216,
+   "acs_2020_24": {
+    "median_household_income": 69303,
+    "median_home_value": 263600,
+    "median_rent": 1307,
+    "poverty_rate": 12.3,
+    "median_age": 31.0,
+    "bachelors_or_higher_25plus": 29.9,
+    "owner_occupied_pct": 55.6,
+    "avg_commute_min": 27.0
+   }
   },
   {
    "state": "Tennessee",
@@ -3341,8 +6394,20 @@
    "geoid": "4751560",
    "census_name": "Murfreesboro city",
    "sumlev": "162",
+   "county_fips": "47149",
+   "county_name": "Rutherford County (part)",
    "lat": 35.853915,
-   "lon": -86.421224
+   "lon": -86.421224,
+   "acs_2020_24": {
+    "median_household_income": 80108,
+    "median_home_value": 402100,
+    "median_rent": 1481,
+    "poverty_rate": 8.8,
+    "median_age": 31.6,
+    "bachelors_or_higher_25plus": 43.0,
+    "owner_occupied_pct": 52.4,
+    "avg_commute_min": 26.7
+   }
   },
   {
    "state": "Tennessee",
@@ -3354,8 +6419,20 @@
    "geoid": "4727740",
    "census_name": "Franklin city",
    "sumlev": "162",
+   "county_fips": "47187",
+   "county_name": "Williamson County (part)",
    "lat": 35.914025,
-   "lon": -86.852161
+   "lon": -86.852161,
+   "acs_2020_24": {
+    "median_household_income": 119528,
+    "median_home_value": 705400,
+    "median_rent": 1923,
+    "poverty_rate": 4.6,
+    "median_age": 38.6,
+    "bachelors_or_higher_25plus": 64.5,
+    "owner_occupied_pct": 63.8,
+    "avg_commute_min": 23.9
+   }
   },
   {
    "state": "Tennessee",
@@ -3367,8 +6444,20 @@
    "geoid": "4738320",
    "census_name": "Johnson City city",
    "sumlev": "162",
+   "county_fips": "47179",
+   "county_name": "Washington County (part)",
    "lat": 36.342325,
-   "lon": -82.380915
+   "lon": -82.380915,
+   "acs_2020_24": {
+    "median_household_income": 57254,
+    "median_home_value": 268200,
+    "median_rent": 1023,
+    "poverty_rate": 20.3,
+    "median_age": 35.4,
+    "bachelors_or_higher_25plus": 42.5,
+    "owner_occupied_pct": 51.3,
+    "avg_commute_min": 18.7
+   }
   },
   {
    "state": "Tennessee",
@@ -3380,8 +6469,20 @@
    "geoid": "4716920",
    "census_name": "Cookeville city",
    "sumlev": "162",
+   "county_fips": "47141",
+   "county_name": "Putnam County (part)",
    "lat": 36.146926,
-   "lon": -85.512653
+   "lon": -85.512653,
+   "acs_2020_24": {
+    "median_household_income": 51375,
+    "median_home_value": 305400,
+    "median_rent": 917,
+    "poverty_rate": 23.5,
+    "median_age": 29.8,
+    "bachelors_or_higher_25plus": 34.8,
+    "owner_occupied_pct": 41.1,
+    "avg_commute_min": 18.9
+   }
   },
   {
    "state": "Texas",
@@ -3393,8 +6494,20 @@
    "geoid": "4835000",
    "census_name": "Houston city",
    "sumlev": "162",
+   "county_fips": "48201",
+   "county_name": "Harris County (part)",
    "lat": 29.785743,
-   "lon": -95.388806
+   "lon": -95.388806,
+   "acs_2020_24": {
+    "median_household_income": 64813,
+    "median_home_value": 277800,
+    "median_rent": 1361,
+    "poverty_rate": 19.9,
+    "median_age": 34.4,
+    "bachelors_or_higher_25plus": 36.6,
+    "owner_occupied_pct": 42.1,
+    "avg_commute_min": 27.2
+   }
   },
   {
    "state": "Texas",
@@ -3406,8 +6519,20 @@
    "geoid": "4865000",
    "census_name": "San Antonio city",
    "sumlev": "162",
+   "county_fips": "48029",
+   "county_name": "Bexar County (part)",
    "lat": 29.462809,
-   "lon": -98.524635
+   "lon": -98.524635,
+   "acs_2020_24": {
+    "median_household_income": 65056,
+    "median_home_value": 235700,
+    "median_rent": 1324,
+    "poverty_rate": 17.1,
+    "median_age": 34.9,
+    "bachelors_or_higher_25plus": 29.0,
+    "owner_occupied_pct": 52.2,
+    "avg_commute_min": 24.5
+   }
   },
   {
    "state": "Texas",
@@ -3419,8 +6544,20 @@
    "geoid": "4819000",
    "census_name": "Dallas city",
    "sumlev": "162",
+   "county_fips": "48113",
+   "county_name": "Dallas County (part)",
    "lat": 32.793333,
-   "lon": -96.766513
+   "lon": -96.766513,
+   "acs_2020_24": {
+    "median_household_income": 70518,
+    "median_home_value": 320700,
+    "median_rent": 1472,
+    "poverty_rate": 16.7,
+    "median_age": 33.4,
+    "bachelors_or_higher_25plus": 38.2,
+    "owner_occupied_pct": 42.4,
+    "avg_commute_min": 25.7
+   }
   },
   {
    "state": "Texas",
@@ -3432,8 +6569,20 @@
    "geoid": "4827000",
    "census_name": "Fort Worth city",
    "sumlev": "162",
+   "county_fips": "48439",
+   "county_name": "Tarrant County (part)",
    "lat": 32.781954,
-   "lon": -97.348573
+   "lon": -97.348573,
+   "acs_2020_24": {
+    "median_household_income": 79507,
+    "median_home_value": 303000,
+    "median_rent": 1509,
+    "poverty_rate": 13.1,
+    "median_age": 33.6,
+    "bachelors_or_higher_25plus": 32.0,
+    "owner_occupied_pct": 57.0,
+    "avg_commute_min": 27.1
+   }
   },
   {
    "state": "Texas",
@@ -3445,8 +6594,20 @@
    "geoid": "4805000",
    "census_name": "Austin city",
    "sumlev": "162",
+   "county_fips": "48453",
+   "county_name": "Travis County (part)",
    "lat": 30.298622,
-   "lon": -97.754134
+   "lon": -97.754134,
+   "acs_2020_24": {
+    "median_household_income": 93658,
+    "median_home_value": 555300,
+    "median_rent": 1729,
+    "poverty_rate": 12.0,
+    "median_age": 34.7,
+    "bachelors_or_higher_25plus": 59.6,
+    "owner_occupied_pct": 43.4,
+    "avg_commute_min": 23.7
+   }
   },
   {
    "state": "Texas",
@@ -3458,8 +6619,20 @@
    "geoid": "4824000",
    "census_name": "El Paso city",
    "sumlev": "162",
+   "county_fips": "48141",
+   "county_name": "El Paso County (part)",
    "lat": 31.84778,
-   "lon": -106.431106
+   "lon": -106.431106,
+   "acs_2020_24": {
+    "median_household_income": 59745,
+    "median_home_value": 184500,
+    "median_rent": 1073,
+    "poverty_rate": 18.4,
+    "median_age": 34.5,
+    "bachelors_or_higher_25plus": 28.1,
+    "owner_occupied_pct": 60.8,
+    "avg_commute_min": 23.4
+   }
   },
   {
    "state": "Texas",
@@ -3471,8 +6644,20 @@
    "geoid": "4817000",
    "census_name": "Corpus Christi city",
    "sumlev": "162",
+   "county_fips": "48355",
+   "county_name": "Nueces County (part)",
    "lat": 27.754252,
-   "lon": -97.173385
+   "lon": -97.173385,
+   "acs_2020_24": {
+    "median_household_income": 67394,
+    "median_home_value": 210400,
+    "median_rent": 1292,
+    "poverty_rate": 17.1,
+    "median_age": 36.9,
+    "bachelors_or_higher_25plus": 24.4,
+    "owner_occupied_pct": 57.9,
+    "avg_commute_min": 21.3
+   }
   },
   {
    "state": "Texas",
@@ -3484,8 +6669,20 @@
    "geoid": "4858016",
    "census_name": "Plano city",
    "sumlev": "162",
+   "county_fips": "48085",
+   "county_name": "Collin County (part)",
    "lat": 33.050769,
-   "lon": -96.747944
+   "lon": -96.747944,
+   "acs_2020_24": {
+    "median_household_income": 112253,
+    "median_home_value": 465900,
+    "median_rent": 1841,
+    "poverty_rate": 6.8,
+    "median_age": 39.6,
+    "bachelors_or_higher_25plus": 60.5,
+    "owner_occupied_pct": 56.9,
+    "avg_commute_min": 25.4
+   }
   },
   {
    "state": "Texas",
@@ -3497,8 +6694,20 @@
    "geoid": "4845000",
    "census_name": "Lubbock city",
    "sumlev": "162",
+   "county_fips": "48303",
+   "county_name": "Lubbock County (part)",
    "lat": 33.561901,
-   "lon": -101.888883
+   "lon": -101.888883,
+   "acs_2020_24": {
+    "median_household_income": 60895,
+    "median_home_value": 212400,
+    "median_rent": 1182,
+    "poverty_rate": 18.9,
+    "median_age": 30.5,
+    "bachelors_or_higher_25plus": 35.1,
+    "owner_occupied_pct": 51.2,
+    "avg_commute_min": 16.3
+   }
   },
   {
    "state": "Texas",
@@ -3510,8 +6719,20 @@
    "geoid": "4827684",
    "census_name": "Frisco city",
    "sumlev": "162",
+   "county_fips": "48085",
+   "county_name": "Collin County (part)",
    "lat": 33.155427,
-   "lon": -96.822596
+   "lon": -96.822596,
+   "acs_2020_24": {
+    "median_household_income": 150212,
+    "median_home_value": 642100,
+    "median_rent": 2014,
+    "poverty_rate": 3.6,
+    "median_age": 38.3,
+    "bachelors_or_higher_25plus": 67.5,
+    "owner_occupied_pct": 65.9,
+    "avg_commute_min": 28.6
+   }
   },
   {
    "state": "Texas",
@@ -3523,8 +6744,20 @@
    "geoid": "4845744",
    "census_name": "McKinney city",
    "sumlev": "162",
+   "county_fips": "48085",
+   "county_name": "Collin County (part)",
    "lat": 33.201125,
-   "lon": -96.664161
+   "lon": -96.664161,
+   "acs_2020_24": {
+    "median_household_income": 124215,
+    "median_home_value": 471800,
+    "median_rent": 1901,
+    "poverty_rate": 5.7,
+    "median_age": 36.9,
+    "bachelors_or_higher_25plus": 54.1,
+    "owner_occupied_pct": 63.8,
+    "avg_commute_min": 27.8
+   }
   },
   {
    "state": "Texas",
@@ -3536,8 +6769,20 @@
    "geoid": "4803000",
    "census_name": "Amarillo city",
    "sumlev": "162",
+   "county_fips": "48381",
+   "county_name": "Randall County (part)",
    "lat": 35.198064,
-   "lon": -101.833107
+   "lon": -101.833107,
+   "acs_2020_24": {
+    "median_household_income": 65912,
+    "median_home_value": 196900,
+    "median_rent": 1092,
+    "poverty_rate": 15.8,
+    "median_age": 35.1,
+    "bachelors_or_higher_25plus": 26.6,
+    "owner_occupied_pct": 59.7,
+    "avg_commute_min": 19.6
+   }
   },
   {
    "state": "Texas",
@@ -3549,8 +6794,20 @@
    "geoid": "4876000",
    "census_name": "Waco city",
    "sumlev": "162",
+   "county_fips": "48309",
+   "county_name": "McLennan County (part)",
    "lat": 31.557994,
-   "lon": -97.18975
+   "lon": -97.18975,
+   "acs_2020_24": {
+    "median_household_income": 54365,
+    "median_home_value": 221700,
+    "median_rent": 1165,
+    "poverty_rate": 23.1,
+    "median_age": 29.7,
+    "bachelors_or_higher_25plus": 28.7,
+    "owner_occupied_pct": 49.4,
+    "avg_commute_min": 18.7
+   }
   },
   {
    "state": "Texas",
@@ -3562,8 +6819,20 @@
    "geoid": "4863500",
    "census_name": "Round Rock city",
    "sumlev": "162",
+   "county_fips": "48491",
+   "county_name": "Williamson County (part)",
    "lat": 30.526146,
-   "lon": -97.663532
+   "lon": -97.663532,
+   "acs_2020_24": {
+    "median_household_income": 99287,
+    "median_home_value": 418600,
+    "median_rent": 1763,
+    "poverty_rate": 7.8,
+    "median_age": 36.2,
+    "bachelors_or_higher_25plus": 44.8,
+    "owner_occupied_pct": 55.5,
+    "avg_commute_min": 24.9
+   }
   },
   {
    "state": "Texas",
@@ -3575,8 +6844,20 @@
    "geoid": "4815976",
    "census_name": "College Station city",
    "sumlev": "162",
+   "county_fips": "48041",
+   "county_name": "Brazos County (part)",
    "lat": 30.58516,
-   "lon": -96.29636
+   "lon": -96.29636,
+   "acs_2020_24": {
+    "median_household_income": 50900,
+    "median_home_value": 346700,
+    "median_rent": 1194,
+    "poverty_rate": 29.2,
+    "median_age": 22.9,
+    "bachelors_or_higher_25plus": 56.5,
+    "owner_occupied_pct": 35.4,
+    "avg_commute_min": 17.4
+   }
   },
   {
    "state": "Texas",
@@ -3588,8 +6869,20 @@
    "geoid": "4850820",
    "census_name": "New Braunfels city",
    "sumlev": "162",
+   "county_fips": "48091",
+   "county_name": "Comal County (part)",
    "lat": 29.699306,
-   "lon": -98.115127
+   "lon": -98.115127,
+   "acs_2020_24": {
+    "median_household_income": 86021,
+    "median_home_value": 339400,
+    "median_rent": 1654,
+    "poverty_rate": 7.4,
+    "median_age": 37.1,
+    "bachelors_or_higher_25plus": 38.6,
+    "owner_occupied_pct": 65.3,
+    "avg_commute_min": 27.1
+   }
   },
   {
    "state": "Texas",
@@ -3601,8 +6894,20 @@
    "geoid": "4870808",
    "census_name": "Sugar Land city",
    "sumlev": "162",
+   "county_fips": "48157",
+   "county_name": "Fort Bend County (part)",
    "lat": 29.592764,
-   "lon": -95.633801
+   "lon": -95.633801,
+   "acs_2020_24": {
+    "median_household_income": 136217,
+    "median_home_value": 430200,
+    "median_rent": 1957,
+    "poverty_rate": 5.5,
+    "median_age": 42.8,
+    "bachelors_or_higher_25plus": 63.0,
+    "owner_occupied_pct": 80.3,
+    "avg_commute_min": 28.9
+   }
   },
   {
    "state": "Texas",
@@ -3614,8 +6919,20 @@
    "geoid": "4829336",
    "census_name": "Georgetown city",
    "sumlev": "162",
+   "county_fips": "48491",
+   "county_name": "Williamson County (part)",
    "lat": 30.668136,
-   "lon": -97.698744
+   "lon": -97.698744,
+   "acs_2020_24": {
+    "median_household_income": 95062,
+    "median_home_value": 429100,
+    "median_rent": 1795,
+    "poverty_rate": 8.0,
+    "median_age": 42.6,
+    "bachelors_or_higher_25plus": 47.8,
+    "owner_occupied_pct": 69.5,
+    "avg_commute_min": 28.2
+   }
   },
   {
    "state": "Texas",
@@ -3627,8 +6944,20 @@
    "geoid": "4865600",
    "census_name": "San Marcos city",
    "sumlev": "162",
+   "county_fips": "48209",
+   "county_name": "Hays County (part)",
    "lat": 29.87361,
-   "lon": -97.936725
+   "lon": -97.936725,
+   "acs_2020_24": {
+    "median_household_income": 51281,
+    "median_home_value": 310400,
+    "median_rent": 1322,
+    "poverty_rate": 26.9,
+    "median_age": 25.5,
+    "bachelors_or_higher_25plus": 38.3,
+    "owner_occupied_pct": 30.8,
+    "avg_commute_min": 24.0
+   }
   },
   {
    "state": "Texas",
@@ -3640,8 +6969,20 @@
    "geoid": "4828068",
    "census_name": "Galveston city",
    "sumlev": "162",
+   "county_fips": "48167",
+   "county_name": "Galveston County (part)",
    "lat": 29.186328,
-   "lon": -94.965758
+   "lon": -94.965758,
+   "acs_2020_24": {
+    "median_household_income": 55631,
+    "median_home_value": 326000,
+    "median_rent": 1298,
+    "poverty_rate": 21.4,
+    "median_age": 41.5,
+    "bachelors_or_higher_25plus": 36.0,
+    "owner_occupied_pct": 46.2,
+    "avg_commute_min": 20.2
+   }
   },
   {
    "state": "Texas",
@@ -3653,8 +6994,20 @@
    "geoid": "4838476",
    "census_name": "Katy city",
    "sumlev": "162",
+   "county_fips": "48201",
+   "county_name": "Harris County (part)",
    "lat": 29.790915,
-   "lon": -95.840711
+   "lon": -95.840711,
+   "acs_2020_24": {
+    "median_household_income": 114912,
+    "median_home_value": 401700,
+    "median_rent": 1602,
+    "poverty_rate": 8.1,
+    "median_age": 37.6,
+    "bachelors_or_higher_25plus": 48.8,
+    "owner_occupied_pct": 80.7,
+    "avg_commute_min": 31.3
+   }
   },
   {
    "state": "Texas",
@@ -3666,8 +7019,20 @@
    "geoid": "4839040",
    "census_name": "Kerrville city",
    "sumlev": "162",
+   "county_fips": "48265",
+   "county_name": "Kerr County (part)",
    "lat": 30.038317,
-   "lon": -99.131069
+   "lon": -99.131069,
+   "acs_2020_24": {
+    "median_household_income": 62102,
+    "median_home_value": 303400,
+    "median_rent": 1086,
+    "poverty_rate": 11.5,
+    "median_age": 41.7,
+    "bachelors_or_higher_25plus": 34.4,
+    "owner_occupied_pct": 59.1,
+    "avg_commute_min": 17.6
+   }
   },
   {
    "state": "Texas",
@@ -3679,8 +7044,20 @@
    "geoid": "4827348",
    "census_name": "Fredericksburg city",
    "sumlev": "162",
+   "county_fips": "48171",
+   "county_name": "Gillespie County (part)",
    "lat": 30.26568,
-   "lon": -98.875676
+   "lon": -98.875676,
+   "acs_2020_24": {
+    "median_household_income": 64534,
+    "median_home_value": 460300,
+    "median_rent": 1386,
+    "poverty_rate": 9.2,
+    "median_age": 48.5,
+    "bachelors_or_higher_25plus": 43.3,
+    "owner_occupied_pct": 63.1,
+    "avg_commute_min": null
+   }
   },
   {
    "state": "Texas",
@@ -3690,8 +7067,20 @@
    "geoid": "4872656",
    "census_name": "The Woodlands CDP",
    "sumlev": "CDP",
+   "county_fips": "48339",
+   "county_name": "Montgomery County (part)",
    "lat": 30.172562,
-   "lon": -95.509813
+   "lon": -95.509813,
+   "acs_2020_24": {
+    "median_household_income": 140701,
+    "median_home_value": 511700,
+    "median_rent": 1822,
+    "poverty_rate": 5.6,
+    "median_age": 40.6,
+    "bachelors_or_higher_25plus": 66.1,
+    "owner_occupied_pct": 72.5,
+    "avg_commute_min": 27.0
+   }
   },
   {
    "state": "Utah",
@@ -3703,8 +7092,20 @@
    "geoid": "4967000",
    "census_name": "Salt Lake City city",
    "sumlev": "162",
+   "county_fips": "49035",
+   "county_name": "Salt Lake County (part)",
    "lat": 40.776928,
-   "lon": -111.930991
+   "lon": -111.930991,
+   "acs_2020_24": {
+    "median_household_income": 75090,
+    "median_home_value": 539500,
+    "median_rent": 1414,
+    "poverty_rate": 13.6,
+    "median_age": 32.9,
+    "bachelors_or_higher_25plus": 51.5,
+    "owner_occupied_pct": 45.8,
+    "avg_commute_min": 19.5
+   }
   },
   {
    "state": "Utah",
@@ -3716,8 +7117,20 @@
    "geoid": "4962470",
    "census_name": "Provo city",
    "sumlev": "162",
+   "county_fips": "49049",
+   "county_name": "Utah County (part)",
    "lat": 40.245312,
-   "lon": -111.645057
+   "lon": -111.645057,
+   "acs_2020_24": {
+    "median_household_income": 64171,
+    "median_home_value": 467200,
+    "median_rent": 1193,
+    "poverty_rate": 23.0,
+    "median_age": 23.6,
+    "bachelors_or_higher_25plus": 45.2,
+    "owner_occupied_pct": 39.4,
+    "avg_commute_min": 18.4
+   }
   },
   {
    "state": "Utah",
@@ -3729,8 +7142,20 @@
    "geoid": "4965330",
    "census_name": "St. George city",
    "sumlev": "162",
+   "county_fips": "49053",
+   "county_name": "Washington County (part)",
    "lat": 37.077006,
-   "lon": -113.576534
+   "lon": -113.576534,
+   "acs_2020_24": {
+    "median_household_income": 76508,
+    "median_home_value": 496100,
+    "median_rent": 1545,
+    "poverty_rate": 11.4,
+    "median_age": 38.3,
+    "bachelors_or_higher_25plus": 36.7,
+    "owner_occupied_pct": 66.7,
+    "avg_commute_min": 17.2
+   }
   },
   {
    "state": "Utah",
@@ -3742,8 +7167,20 @@
    "geoid": "4955980",
    "census_name": "Ogden city",
    "sumlev": "162",
+   "county_fips": "49057",
+   "county_name": "Weber County (part)",
    "lat": 41.228391,
-   "lon": -111.968147
+   "lon": -111.968147,
+   "acs_2020_24": {
+    "median_household_income": 72575,
+    "median_home_value": 355600,
+    "median_rent": 1216,
+    "poverty_rate": 13.7,
+    "median_age": 33.6,
+    "bachelors_or_higher_25plus": 25.9,
+    "owner_occupied_pct": 61.3,
+    "avg_commute_min": 22.5
+   }
   },
   {
    "state": "Utah",
@@ -3755,8 +7192,20 @@
    "geoid": "4958070",
    "census_name": "Park City city",
    "sumlev": "162",
+   "county_fips": "49043",
+   "county_name": "Summit County (part)",
    "lat": 40.657328,
-   "lon": -111.493756
+   "lon": -111.493756,
+   "acs_2020_24": {
+    "median_household_income": 133558,
+    "median_home_value": 1757800,
+    "median_rent": 1943,
+    "poverty_rate": 6.5,
+    "median_age": 48.2,
+    "bachelors_or_higher_25plus": 67.2,
+    "owner_occupied_pct": 74.6,
+    "avg_commute_min": 14.9
+   }
   },
   {
    "state": "Vermont",
@@ -3768,8 +7217,20 @@
    "geoid": "5010675",
    "census_name": "Burlington city",
    "sumlev": "162",
+   "county_fips": "50007",
+   "county_name": "Chittenden County (part)",
    "lat": 44.491927,
-   "lon": -73.238882
+   "lon": -73.238882,
+   "acs_2020_24": {
+    "median_household_income": 71109,
+    "median_home_value": 444800,
+    "median_rent": 1649,
+    "poverty_rate": 20.5,
+    "median_age": 26.8,
+    "bachelors_or_higher_25plus": 60.5,
+    "owner_occupied_pct": 41.5,
+    "avg_commute_min": 18.7
+   }
   },
   {
    "state": "Vermont",
@@ -3778,11 +7239,22 @@
    "setting": "river",
    "pop2024": 11975,
    "change_2020_24": -1.6,
-   "geoid": "5007975",
+   "geoid": "5002507900",
    "census_name": "Brattleboro town",
    "sumlev": "061",
-   "lat": 42.861623,
-   "lon": -72.559216
+   "county_fips": "50025",
+   "lat": 42.860187,
+   "lon": -72.633078,
+   "acs_2020_24": {
+    "median_household_income": 58241,
+    "median_home_value": 257300,
+    "median_rent": 1074,
+    "poverty_rate": 17.8,
+    "median_age": 45.6,
+    "bachelors_or_higher_25plus": 46.5,
+    "owner_occupied_pct": 58.5,
+    "avg_commute_min": 19.1
+   }
   },
   {
    "state": "Vermont",
@@ -3794,8 +7266,20 @@
    "geoid": "5046000",
    "census_name": "Montpelier city",
    "sumlev": "162",
+   "county_fips": "50023",
+   "county_name": "Washington County (part)",
    "lat": 44.266448,
-   "lon": -72.571524
+   "lon": -72.571524,
+   "acs_2020_24": {
+    "median_household_income": 81030,
+    "median_home_value": 375100,
+    "median_rent": 1302,
+    "poverty_rate": 6.5,
+    "median_age": 42.3,
+    "bachelors_or_higher_25plus": 66.1,
+    "owner_occupied_pct": 53.1,
+    "avg_commute_min": 18.1
+   }
   },
   {
    "state": "Virginia",
@@ -3807,8 +7291,20 @@
    "geoid": "5182000",
    "census_name": "Virginia Beach city",
    "sumlev": "162",
+   "county_fips": "51810",
+   "county_name": "Virginia Beach city",
    "lat": 36.779525,
-   "lon": -76.029142
+   "lon": -76.029142,
+   "acs_2020_24": {
+    "median_household_income": 92968,
+    "median_home_value": 382500,
+    "median_rent": 1714,
+    "poverty_rate": 8.6,
+    "median_age": 37.9,
+    "bachelors_or_higher_25plus": 40.9,
+    "owner_occupied_pct": 65.1,
+    "avg_commute_min": 23.4
+   }
   },
   {
    "state": "Virginia",
@@ -3820,8 +7316,20 @@
    "geoid": "5167000",
    "census_name": "Richmond city",
    "sumlev": "162",
+   "county_fips": "51760",
+   "county_name": "Richmond city",
    "lat": 37.531399,
-   "lon": -77.476009
+   "lon": -77.476009,
+   "acs_2020_24": {
+    "median_household_income": 64587,
+    "median_home_value": 353000,
+    "median_rent": 1372,
+    "poverty_rate": 18.2,
+    "median_age": 34.7,
+    "bachelors_or_higher_25plus": 45.6,
+    "owner_occupied_pct": 43.5,
+    "avg_commute_min": 21.7
+   }
   },
   {
    "state": "Virginia",
@@ -3833,8 +7341,20 @@
    "geoid": "5101000",
    "census_name": "Alexandria city",
    "sumlev": "162",
+   "county_fips": "51510",
+   "county_name": "Alexandria city",
    "lat": 38.819251,
-   "lon": -77.08367
+   "lon": -77.08367,
+   "acs_2020_24": {
+    "median_household_income": 119681,
+    "median_home_value": 735100,
+    "median_rent": 2089,
+    "poverty_rate": 7.9,
+    "median_age": 37.7,
+    "bachelors_or_higher_25plus": 66.2,
+    "owner_occupied_pct": 42.1,
+    "avg_commute_min": 28.4
+   }
   },
   {
    "state": "Virginia",
@@ -3846,8 +7366,20 @@
    "geoid": "5168000",
    "census_name": "Roanoke city",
    "sumlev": "162",
+   "county_fips": "51770",
+   "county_name": "Roanoke city",
    "lat": 37.278458,
-   "lon": -79.958174
+   "lon": -79.958174,
+   "acs_2020_24": {
+    "median_household_income": 55378,
+    "median_home_value": 190500,
+    "median_rent": 996,
+    "poverty_rate": 18.3,
+    "median_age": 38.3,
+    "bachelors_or_higher_25plus": 30.0,
+    "owner_occupied_pct": 52.4,
+    "avg_commute_min": 19.0
+   }
   },
   {
    "state": "Virginia",
@@ -3859,8 +7391,20 @@
    "geoid": "5114968",
    "census_name": "Charlottesville city",
    "sumlev": "162",
+   "county_fips": "51540",
+   "county_name": "Charlottesville city",
    "lat": 38.037658,
-   "lon": -78.485381
+   "lon": -78.485381,
+   "acs_2020_24": {
+    "median_household_income": 74824,
+    "median_home_value": 486700,
+    "median_rent": 1540,
+    "poverty_rate": 19.6,
+    "median_age": 33.1,
+    "bachelors_or_higher_25plus": 62.5,
+    "owner_occupied_pct": 44.2,
+    "avg_commute_min": 17.0
+   }
   },
   {
    "state": "Washington",
@@ -3872,8 +7416,20 @@
    "geoid": "5363000",
    "census_name": "Seattle city",
    "sumlev": "162",
+   "county_fips": "53033",
+   "county_name": "King County (part)",
    "lat": 47.619335,
-   "lon": -122.351538
+   "lon": -122.351538,
+   "acs_2020_24": {
+    "median_household_income": 123860,
+    "median_home_value": 938600,
+    "median_rent": 2030,
+    "poverty_rate": 9.9,
+    "median_age": 35.6,
+    "bachelors_or_higher_25plus": 68.4,
+    "owner_occupied_pct": 43.7,
+    "avg_commute_min": 26.0
+   }
   },
   {
    "state": "Washington",
@@ -3885,8 +7441,20 @@
    "geoid": "5367000",
    "census_name": "Spokane city",
    "sumlev": "162",
+   "county_fips": "53063",
+   "county_name": "Spokane County (part)",
    "lat": 47.666935,
-   "lon": -117.433322
+   "lon": -117.433322,
+   "acs_2020_24": {
+    "median_household_income": 70064,
+    "median_home_value": 363500,
+    "median_rent": 1215,
+    "poverty_rate": 13.8,
+    "median_age": 37.2,
+    "bachelors_or_higher_25plus": 33.9,
+    "owner_occupied_pct": 58.8,
+    "avg_commute_min": 20.6
+   }
   },
   {
    "state": "Washington",
@@ -3898,8 +7466,20 @@
    "geoid": "5370000",
    "census_name": "Tacoma city",
    "sumlev": "162",
+   "county_fips": "53053",
+   "county_name": "Pierce County (part)",
    "lat": 47.252199,
-   "lon": -122.459832
+   "lon": -122.459832,
+   "acs_2020_24": {
+    "median_household_income": 85884,
+    "median_home_value": 479600,
+    "median_rent": 1676,
+    "poverty_rate": 12.4,
+    "median_age": 37.2,
+    "bachelors_or_higher_25plus": 34.5,
+    "owner_occupied_pct": 55.8,
+    "avg_commute_min": 28.8
+   }
   },
   {
    "state": "Washington",
@@ -3911,8 +7491,20 @@
    "geoid": "5374060",
    "census_name": "Vancouver city",
    "sumlev": "162",
+   "county_fips": "53011",
+   "county_name": "Clark County (part)",
    "lat": 45.637156,
-   "lon": -122.596567
+   "lon": -122.596567,
+   "acs_2020_24": {
+    "median_household_income": 81338,
+    "median_home_value": 462400,
+    "median_rent": 1702,
+    "poverty_rate": 10.2,
+    "median_age": 37.9,
+    "bachelors_or_higher_25plus": 32.3,
+    "owner_occupied_pct": 50.8,
+    "avg_commute_min": 23.2
+   }
   },
   {
    "state": "Washington",
@@ -3924,8 +7516,20 @@
    "geoid": "5305280",
    "census_name": "Bellingham city",
    "sumlev": "162",
+   "county_fips": "53073",
+   "county_name": "Whatcom County (part)",
    "lat": 48.753442,
-   "lon": -122.470179
+   "lon": -122.470179,
+   "acs_2020_24": {
+    "median_household_income": 66755,
+    "median_home_value": 627500,
+    "median_rent": 1577,
+    "poverty_rate": 18.6,
+    "median_age": 34.1,
+    "bachelors_or_higher_25plus": 48.5,
+    "owner_occupied_pct": 44.6,
+    "avg_commute_min": 18.1
+   }
   },
   {
    "state": "West Virginia",
@@ -3937,8 +7541,20 @@
    "geoid": "5414600",
    "census_name": "Charleston city",
    "sumlev": "162",
+   "county_fips": "54039",
+   "county_name": "Kanawha County (part)",
    "lat": 38.348692,
-   "lon": -81.632324
+   "lon": -81.632324,
+   "acs_2020_24": {
+    "median_household_income": 65812,
+    "median_home_value": 203300,
+    "median_rent": 908,
+    "poverty_rate": 15.8,
+    "median_age": 43.0,
+    "bachelors_or_higher_25plus": 45.2,
+    "owner_occupied_pct": 63.3,
+    "avg_commute_min": 16.9
+   }
   },
   {
    "state": "West Virginia",
@@ -3950,8 +7566,20 @@
    "geoid": "5439460",
    "census_name": "Huntington city",
    "sumlev": "162",
+   "county_fips": "54011",
+   "county_name": "Cabell County (part)",
    "lat": 38.410651,
-   "lon": -82.434689
+   "lon": -82.434689,
+   "acs_2020_24": {
+    "median_household_income": 45100,
+    "median_home_value": 127200,
+    "median_rent": 912,
+    "poverty_rate": 25.7,
+    "median_age": 34.7,
+    "bachelors_or_higher_25plus": 35.3,
+    "owner_occupied_pct": 53.3,
+    "avg_commute_min": 19.0
+   }
   },
   {
    "state": "West Virginia",
@@ -3963,8 +7591,20 @@
    "geoid": "5455756",
    "census_name": "Morgantown city",
    "sumlev": "162",
+   "county_fips": "54061",
+   "county_name": "Monongalia County (part)",
    "lat": 39.637487,
-   "lon": -79.946856
+   "lon": -79.946856,
+   "acs_2020_24": {
+    "median_household_income": 44727,
+    "median_home_value": 259400,
+    "median_rent": 937,
+    "poverty_rate": 30.4,
+    "median_age": 23.9,
+    "bachelors_or_higher_25plus": 58.5,
+    "owner_occupied_pct": 43.7,
+    "avg_commute_min": 16.2
+   }
   },
   {
    "state": "West Virginia",
@@ -3976,8 +7616,20 @@
    "geoid": "5446636",
    "census_name": "Lewisburg city",
    "sumlev": "162",
+   "county_fips": "54025",
+   "county_name": "Greenbrier County (part)",
    "lat": 37.809397,
-   "lon": -80.432601
+   "lon": -80.432601,
+   "acs_2020_24": {
+    "median_household_income": 49560,
+    "median_home_value": 334900,
+    "median_rent": 893,
+    "poverty_rate": 28.0,
+    "median_age": 40.7,
+    "bachelors_or_higher_25plus": 57.8,
+    "owner_occupied_pct": 55.2,
+    "avg_commute_min": null
+   }
   },
   {
    "state": "Wisconsin",
@@ -3989,8 +7641,20 @@
    "geoid": "5553000",
    "census_name": "Milwaukee city",
    "sumlev": "162",
+   "county_fips": "55079",
+   "county_name": "Milwaukee County (part)",
    "lat": 43.063348,
-   "lon": -87.966695
+   "lon": -87.966695,
+   "acs_2020_24": {
+    "median_household_income": 54234,
+    "median_home_value": 184000,
+    "median_rent": 1059,
+    "poverty_rate": 22.8,
+    "median_age": 32.4,
+    "bachelors_or_higher_25plus": 27.4,
+    "owner_occupied_pct": 41.8,
+    "avg_commute_min": 22.4
+   }
   },
   {
    "state": "Wisconsin",
@@ -4002,8 +7666,20 @@
    "geoid": "5548000",
    "census_name": "Madison city",
    "sumlev": "162",
+   "county_fips": "55025",
+   "county_name": "Dane County (part)",
    "lat": 43.087815,
-   "lon": -89.429856
+   "lon": -89.429856,
+   "acs_2020_24": {
+    "median_household_income": 78050,
+    "median_home_value": 372900,
+    "median_rent": 1413,
+    "poverty_rate": 16.4,
+    "median_age": 31.8,
+    "bachelors_or_higher_25plus": 59.9,
+    "owner_occupied_pct": 46.0,
+    "avg_commute_min": 19.4
+   }
   },
   {
    "state": "Wisconsin",
@@ -4015,8 +7691,20 @@
    "geoid": "5531000",
    "census_name": "Green Bay city",
    "sumlev": "162",
+   "county_fips": "55009",
+   "county_name": "Brown County (part)",
    "lat": 44.521542,
-   "lon": -87.986568
+   "lon": -87.986568,
+   "acs_2020_24": {
+    "median_household_income": 66206,
+    "median_home_value": 207200,
+    "median_rent": 932,
+    "poverty_rate": 14.7,
+    "median_age": 36.0,
+    "bachelors_or_higher_25plus": 26.7,
+    "owner_occupied_pct": 57.9,
+    "avg_commute_min": 19.2
+   }
   },
   {
    "state": "Wisconsin",
@@ -4028,8 +7716,20 @@
    "geoid": "5540775",
    "census_name": "La Crosse city",
    "sumlev": "162",
+   "county_fips": "55063",
+   "county_name": "La Crosse County (part)",
    "lat": 43.824685,
-   "lon": -91.224616
+   "lon": -91.224616,
+   "acs_2020_24": {
+    "median_household_income": 55866,
+    "median_home_value": 210100,
+    "median_rent": 1010,
+    "poverty_rate": 21.4,
+    "median_age": 30.5,
+    "bachelors_or_higher_25plus": 34.9,
+    "owner_occupied_pct": 46.1,
+    "avg_commute_min": 15.9
+   }
   },
   {
    "state": "Wyoming",
@@ -4041,8 +7741,20 @@
    "geoid": "5613900",
    "census_name": "Cheyenne city",
    "sumlev": "162",
+   "county_fips": "56021",
+   "county_name": "Laramie County (part)",
    "lat": 41.128702,
-   "lon": -104.790778
+   "lon": -104.790778,
+   "acs_2020_24": {
+    "median_household_income": 78839,
+    "median_home_value": 333700,
+    "median_rent": 1118,
+    "poverty_rate": 8.7,
+    "median_age": 38.9,
+    "bachelors_or_higher_25plus": 33.6,
+    "owner_occupied_pct": 67.1,
+    "avg_commute_min": 16.0
+   }
   },
   {
    "state": "Wyoming",
@@ -4054,8 +7766,20 @@
    "geoid": "5645050",
    "census_name": "Laramie city",
    "sumlev": "162",
+   "county_fips": "56001",
+   "county_name": "Albany County (part)",
    "lat": 41.305955,
-   "lon": -105.608637
+   "lon": -105.608637,
+   "acs_2020_24": {
+    "median_household_income": 55613,
+    "median_home_value": 319500,
+    "median_rent": 925,
+    "poverty_rate": 22.5,
+    "median_age": 26.9,
+    "bachelors_or_higher_25plus": 56.2,
+    "owner_occupied_pct": 44.1,
+    "avg_commute_min": 14.0
+   }
   },
   {
    "state": "Wyoming",
@@ -4067,8 +7791,20 @@
    "geoid": "5640120",
    "census_name": "Jackson town",
    "sumlev": "162",
+   "county_fips": "56039",
+   "county_name": "Teton County (part)",
    "lat": 43.471936,
-   "lon": -110.775267
+   "lon": -110.775267,
+   "acs_2020_24": {
+    "median_household_income": 118991,
+    "median_home_value": 1521900,
+    "median_rent": 2100,
+    "poverty_rate": 4.4,
+    "median_age": 35.3,
+    "bachelors_or_higher_25plus": 52.4,
+    "owner_occupied_pct": 42.2,
+    "avg_commute_min": null
+   }
   }
  ]
 }

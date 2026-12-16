@@ -16,7 +16,7 @@ STATES = sorted(S.values(), key=lambda s: s["name"])
 N = len(STATES)  # 50 states and DC
 
 # Template pages first (Alistair, December 16, 2026: "yes" to a template for MA, TX and WV).
-BUILT = {"MA", "TX", "WV"}
+BUILT = {x["abbr"] for x in S.values()}  # all 51 since December 16, 12:38 pm ("looks good")
 
 CHECKED = "December 15, 2026"
 SOURCES = {
@@ -44,8 +44,13 @@ for _r, _ab in [("Northeast", "CT ME MA NH RI VT NJ NY PA"),
         REGION[_a] = _r
 
 
+def nm(s):
+    """Name used in sentences and titles: 'Washington, DC' rather than 'District of Columbia'."""
+    return "Washington, DC" if s["abbr"] == "DC" else s["name"]
+
+
 def slug(s):
-    return s["name"].lower().replace(" ", "-")
+    return "washington-dc" if s["abbr"] == "DC" else s["name"].lower().replace(" ", "-")
 
 
 def money(n):
@@ -196,7 +201,7 @@ def costs_card(s):
         ("Median household income", money(s["median_household_income"]), money(US["median_household_income"])),
     ])
     inner = f"""{meters}
-      <div class="table-scroll"><table class="data"><thead><tr><th scope="col"></th><th scope="col">{s['name']}</th><th scope="col">US</th></tr></thead><tbody>{rows}</tbody></table></div>
+      <div class="table-scroll"><table class="data"><thead><tr><th scope="col"></th><th scope="col">{nm(s)}</th><th scope="col">US</th></tr></thead><tbody>{rows}</tbody></table></div>
       <p>Costs vary a lot within a state: a city is usually dearer than the countryside. Each town on our list shows its own rent and home values.</p>
       {src('bea', 'acs')}"""
     return card("costs", "💵", "What things cost", f"Everyday prices are {vs_us(pl)}, and housing is {vs_us(hp)}.", inner, rank_badge(s, "costs"))
@@ -218,7 +223,7 @@ def taxes_card(s):
     t = s["income_tax_type_2026"]
     first = ("There's no state income tax" if t == "none" else ("There's no tax on wages" if t.startswith("none") else
              (f"Income tax is a flat {s['income_tax_top_rate_2026']:g}%" if t == "flat" else f"Income tax rises with income, up to {s['income_tax_top_rate_2026']:g}%")))
-    verdict = f"{first}, and {s['name']} {ss}."
+    verdict = f"{first}, and {nm(s)} {ss}."
     return card("taxes", "🧾", "Taxes", verdict, inner, rank_badge(s, "taxes"))
 
 
@@ -227,7 +232,7 @@ def schools_card(s):
     word = "above" if p > 0 else "below"
     n = s["naep2024"]
     rows = "".join(f"<tr><td>{k}</td><td>{n[c]:.0f}</td></tr>" for k, c in [("Grade 4 math", "m4"), ("Grade 8 math", "m8"), ("Grade 4 reading", "r4"), ("Grade 8 reading", "r8")])
-    inner = f"""<p>The Nation's Report Card (NAEP) gives the same tests in every state, so it's the fairest way to compare states. Public-school students in {s['name']} averaged {abs(p):.1f} points {word} the US across grade 4 and 8 math and reading, {place(s, 'naep2024_vs_us_avg_points', 'highest', 'lowest', low_first=False)}.</p>
+    inner = f"""<p>The Nation's Report Card (NAEP) gives the same tests in every state, so it's the fairest way to compare states. Public-school students in {nm(s)} averaged {abs(p):.1f} points {word} the US across grade 4 and 8 math and reading, {place(s, 'naep2024_vs_us_avg_points', 'highest', 'lowest', low_first=False)}.</p>
       <div class="table-scroll"><table class="data"><thead><tr><th scope="col">2024 test</th><th scope="col">Average score</th></tr></thead><tbody>{rows}</tbody></table></div>
       <p>Schools differ far more between districts than between states. Each town on our list has a <b>SchoolHop score</b> from 1 to 10 for its school district, in the state and nationally (see the towns below).</p>
       {src('naep')}"""
@@ -249,7 +254,7 @@ def safety_card(s):
 
 
 def health_card(s):
-    inner = f"""<p>{s['hospitals_rated']} hospitals in {s['name']} have a Medicare star rating, averaging <b>{s['hospital_avg_stars']:.1f} stars</b> out of 5. {s['hospitals_4_5_star_pct']:.0f}% are rated 4 or 5 stars. Each town on our list shows its nearest hospital and nearest 4-5 star hospital.</p>
+    inner = f"""<p>{s['hospitals_rated']} hospitals in {nm(s)} have a Medicare star rating, averaging <b>{s['hospital_avg_stars']:.1f} stars</b> out of 5. {s['hospitals_4_5_star_pct']:.0f}% are rated 4 or 5 stars. Each town on our list shows its nearest hospital and nearest 4-5 star hospital.</p>
       <p>{s['uninsured_rate']:g}% of people have no health insurance (US {US['uninsured_rate']:g}%).</p>
       {src('cms', 'acs')}"""
     return card("health", "🏥", "Health care", None, inner, rank_badge(s, "health"))
@@ -263,7 +268,7 @@ def jobs_card(s):
         ("Adults 25+ with a bachelor's degree or higher", f"{s['bachelors_or_higher_25plus']:g}%", f"{US['bachelors_or_higher_25plus']:g}%"),
         ("Four-year colleges", f"{s['four_year_colleges']}", ""),
     ])
-    inner = f"""<div class="table-scroll"><table class="data"><thead><tr><th scope="col"></th><th scope="col">{s['name']}</th><th scope="col">US</th></tr></thead><tbody>{rows}</tbody></table></div>
+    inner = f"""<div class="table-scroll"><table class="data"><thead><tr><th scope="col"></th><th scope="col">{nm(s)}</th><th scope="col">US</th></tr></thead><tbody>{rows}</tbody></table></div>
       {src('bls', 'acs', 'ipeds')}"""
     return card("jobs", "💼", "Jobs, income and colleges", None, inner, rank_badge(s, "jobs"))
 
@@ -273,7 +278,7 @@ def people_card(s):
     mig = s["net_domestic_migration_2021_24"]
     mig_txt = (f"About {mig:,} more people moved in from other states than moved out, from 2021 to 2024." if mig > 0
                else f"About {-mig:,} more people moved out to other states than moved in, from 2021 to 2024.")
-    inner = f"""<p>{s['population_2024']:,} people live in {s['name']} (2024), {'up' if ch >= 0 else 'down'} {abs(ch):g}% since 2020 (US: up {US['population_change_2020_24_pct']:g}%). {mig_txt} The median age is {s['median_age']:g} (US {US['median_age']:g}).</p>
+    inner = f"""<p>{s['population_2024']:,} people live in {nm(s)} (2024), {'up' if ch >= 0 else 'down'} {abs(ch):g}% since 2020 (US: up {US['population_change_2020_24_pct']:g}%). {mig_txt} The median age is {s['median_age']:g} (US {US['median_age']:g}).</p>
       {src('pop', 'acs')}"""
     if mig > 0:
         verdict = f"More people moved in from other states than moved out: the {ordinal(rank(s, 'net_domestic_migration_2021_24', low_first=False))} biggest gain of {N}."
@@ -294,7 +299,7 @@ def votes_card(s):
       <p>Other candidates got {100 - d - r:.1f}%. Counties often vote very differently from the state as a whole: each town on our list shows how its county voted.</p>
       {src('mit')}
       <h3>LGBTQ+ laws</h3>
-      <p>The Human Rights Campaign, an LGBTQ+ advocacy group, rates state laws each year. In its 2024 State Equality Index it placed {s['name']} in “{s['hrc_sei_2024_category']}”, {groups[s['hrc_sei_2024_rank_group']]}. This is HRC's own rating.</p>
+      <p>The Human Rights Campaign, an LGBTQ+ advocacy group, rates state laws each year. In its 2024 State Equality Index it placed {nm(s)} in “{s['hrc_sei_2024_category']}”, {groups[s['hrc_sei_2024_rank_group']]}. This is HRC's own rating.</p>
       {src('hrc')}
       <p class="small">We show these because some people want to know them, and we don't take sides. In Dreamhop they only count if you say they matter to you.</p>"""
     return card("politics", "🗳️", "Politics and LGBTQ+ laws", None, inner, rank_badge(s, None))
@@ -312,22 +317,24 @@ def towns_card(s):
         for t in ts)
     inner = f"""<div class="table-scroll"><table class="data"><thead><tr><th scope="col">Town</th><th scope="col">People</th><th scope="col">Median rent</th><th scope="col">SchoolHop in state</th><th scope="col">SchoolHop nationally</th></tr></thead><tbody>{rows}</tbody></table></div>
       <p class="small">Rent: Census ACS 2020-24. SchoolHop: our score for each town's public school district, from 1 to 10, ranked against every district in the state and in the US. It combines test results, graduation rates, chronic absence, students per teacher and spending; <a href="/about/#standards">how we check facts</a>.</p>"""
-    return card("towns", "📍", f"Towns on our list in {s['name']}", f"{len(ts)} towns so far. Town pages, with costs, schools, hospitals and the outdoors, are coming soon.", inner)
+    return card("towns", "📍", f"Towns on our list in {nm(s)}", f"{len(ts)} towns so far. Town pages, with costs, schools, hospitals and the outdoors, are coming soon.", inner)
 
 
 def state_page(s):
     region = REGION[s["abbr"]]
     pl = s["price_level_2025_us100"]
     t = s["income_tax_type_2026"]
-    tax = ("No state income tax." if t.startswith("none") else
-           (f"A flat {s['income_tax_top_rate_2026']:g}% state income tax." if t == "flat" else f"State income tax up to {s['income_tax_top_rate_2026']:g}%."))
+    word = "Income tax" if s["abbr"] == "DC" else "State income tax"
+    rate = f"{s['income_tax_top_rate_2026']:g}%"
+    tax = (f"No {word.lower()}." if t.startswith("none") else
+           (f"A flat {rate} {word.lower()}." if t == "flat" else f"{word} up to {rate}."))
     lede = f"{s['population_2024'] / 1e6:.1f} million people. Everyday prices {vs_us(pl)}. {tax}"
     body = f"""
 <section class="block">
   <div class="wrap narrow">
     <p class="back"><a href="/states/">← All states</a></p>
     <div class="eyebrow">{region}</div>
-    <h1>Moving to {s['name']}</h1>
+    <h1>Moving to {nm(s)}</h1>
     <p class="lede">{lede}</p>
     <div style="margin-top:60px">{scorecard(s)}</div>
   </div>
@@ -354,8 +361,8 @@ def state_page(s):
     <p class="checked">Figures last checked {CHECKED}. Spotted something wrong? Tell us at <a href="mailto:corrections@statehopper.com">corrections@statehopper.com</a>.</p>
   </div>
 </section>"""
-    title = f"Moving to {s['name']}: costs, taxes, schools and safety"
-    desc = (f"What it's like to move to {s['name']}: prices {vs_us(pl)}, {income_tax_text(s).lower()}, "
+    title = f"Moving to {nm(s)}: costs, taxes, schools and safety"
+    desc = (f"What it's like to move to {nm(s)}: prices {vs_us(pl)}, {income_tax_text(s).lower()}, "
             f"school test scores, crime, hospitals and the towns on our list.")
     return f"/states/{slug(s)}/", title, desc, body
 
@@ -365,7 +372,7 @@ def index_page():
         name = f'<a href="/states/{slug(s)}/">{s["name"]}</a>' if s["abbr"] in BUILT else s["name"]
         tax = "None" if s["income_tax_type_2026"].startswith("none") else f"{s['income_tax_top_rate_2026']:g}%"
         taxv = 0 if s["income_tax_type_2026"].startswith("none") else s["income_tax_top_rate_2026"]
-        return (f"<tr><td data-v=\"{s['name']}\">{name}</td>"
+        return (f"<tr><td data-v=\"{nm(s)}\">{name}</td>"
                 f"<td data-v=\"{s['price_level_2025_us100']}\">{s['price_level_2025_us100']:.0f}</td>"
                 f"<td data-v=\"{s['median_rent']}\">{money(s['median_rent'])}</td>"
                 f"<td data-v=\"{taxv}\">{tax}</td>"
@@ -380,7 +387,7 @@ def index_page():
 <section class="block">
   <div class="wrap">
     <div class="section-head"><div class="eyebrow">States</div><h1>All 50 states and DC</h1>
-    <p>Click a column heading to sort, for example lowest prices first. State pages for {built_names} are ready to try; the others are coming soon.</p></div>
+    <p>Click a column heading to sort, for example lowest prices first, or open a state for its costs, taxes, schools, safety and the towns on our list.</p></div>
     <div class="table-scroll tall"><table class="data sortable">
       <thead><tr>{th("State", "text", "ascending")}{th("Prices (US = 100)", "num")}{th("Median rent", "num")}{th("Top income tax", "num")}{th("School tests vs US (points)", "num")}{th("Violent crime per 100,000", "num")}{th("Unemployment", "num")}</tr></thead>
       <tbody>{rows}</tbody>

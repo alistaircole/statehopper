@@ -11,10 +11,14 @@ import datetime
 import html
 import json
 import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import plates  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://statehopper.com"
-ASSET_V = "20261215a"  # bump when assets/*.css or assets/*.js change (Cloudflare caches them)
+ASSET_V = "20261215p"  # bump when assets/*.css or assets/*.js change (Cloudflare caches them)
 PRELAUNCH = True  # True: every page is noindex and robots.txt blocks crawlers. Set False on launch day.
 YEAR = datetime.date.today().year
 
@@ -65,6 +69,7 @@ def layout(path, title, desc, body, jsonld=None):
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Caveat:wght@500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css?v={ASSET_V}">
 <link rel="stylesheet" href="/assets/airmail.css?v={ASSET_V}">
+<link rel="stylesheet" href="/assets/plates.css?v={ASSET_V}">
 {ld}</head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -154,12 +159,7 @@ def home():
       <h1>Ready, set, hop.</h1>
       <p>You know what you want. We know where it is.</p>
     </div>
-    <div class="envelope"><div class="envelope-in">
-      <div class="eyebrow">Dreamhop</div>
-      <h2>Your dream town finder is on its way</h2>
-      <p>Tell Dreamhop, our town finder, what matters to you. It shows you the towns that fit, with real costs and where we found them.</p>
-      <p>We're building it now, along with a page for every state.</p>
-    </div></div>
+    {plates.wall()}
   </div>
   <span class="am-credit">{e(ph['place'])}</span>
 </section>
@@ -167,10 +167,10 @@ def home():
 <section class="block am-band">
   <div class="wrap">
     <div class="am-letter"><h2>Three hops to your new home</h2><p>We take you through it in order, and every figure links to where we found it.</p></div>
-    <div class="am-promises">
-      <div><h3>1. Pick your state</h3><p>Taxes, costs, schools and safety for <a href="/states/">all 50 states and DC</a>, side by side.</p></div>
-      <div><h3>2. Find your town</h3><p>Tell <a href="/find/">Dreamhop</a>, our town finder, what matters to you. It shows you the towns that fit, with real costs.</p></div>
-      <div><h3>3. Plan the move</h3><p>The <a href="/hop-planner/">Hop Planner</a> lists what to do and when: driver's license, car, voter registration and taxes.</p></div>
+    <div class="hop-steps">
+      <div>{plates.hop_plate(1)}<h3>Pick your state</h3><p>Taxes, costs, schools and safety for <a href="/states/">all 50 states and DC</a>, side by side.</p></div>
+      <div>{plates.hop_plate(2)}<h3>Find your town</h3><p>Tell <a href="/find/">Dreamhop</a>, our town finder, what matters to you. It shows you the towns that fit, with real costs.</p></div>
+      <div>{plates.hop_plate(3)}<h3>Plan the move</h3><p>The <a href="/hop-planner/">Hop Planner</a> lists what to do and when: driver's license, car, voter registration and taxes.</p></div>
     </div>
   </div>
 </section>

@@ -15,6 +15,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import plates  # noqa: E402
+import states  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://statehopper.com"
@@ -131,7 +132,7 @@ MEASURES = [
     ("💵", "Cost of living", "Prices against the US average, plus typical rent and home value", "BEA and the Census Bureau"),
     ("🧾", "Taxes", "State income tax, tax on Social Security and pensions, sales and property tax", "state revenue departments"),
     ("🛡️", "Crime", "Violent and property crime per 100,000 people", "the FBI"),
-    ("🏫", "Schools", "District test scores on one national scale, so you can compare across states", "Stanford's Education Data Archive"),
+    ("🏫", "Schools", "Our SchoolHop score for each school district, in the state and nationally", "the Department of Education and Brown University"),
     ("🏥", "Health care", "Hospitals nearby, their star ratings and the distance to the nearest", "Medicare's Care Compare"),
     ("💼", "Jobs and income", "Unemployment rate and median household income", "BLS and the Census Bureau"),
     ("🎓", "Colleges nearby", "Colleges within about 30 miles", "the Department of Education"),
@@ -140,7 +141,7 @@ MEASURES = [
     ("🎭", "Culture", "Museums, libraries, music and arts venues per person", "IMLS and the Census Bureau"),
     ("📈", "Growing or shrinking", "Population change over five years", "the Census Bureau"),
     ("☀️", "Climate", "Summer highs, winter lows and rainy days", "NOAA"),
-    ("🗳️", "How the county votes", "Presidential results by county, 2016 to 2024", "MIT Election Data and Science Lab"),
+    ("🗳️", "How the county votes", "2024 presidential results by county", "MIT Election Data and Science Lab"),
     ("⚖️", "LGBTQ+ equality", "The city's score where HRC rates it, and state non-discrimination law", "HRC and state law"),
 ]
 
@@ -239,8 +240,6 @@ def privacy():
 STUBS = [
     ("/find/", "Dreamhop", "Dreamhop: your dream town finder",
      "Tell Dreamhop, our town finder, what matters to you. It shows you the towns that fit, with real costs."),
-    ("/states/", "States", "All 50 states and DC",
-     "A page for every state: taxes, cost of living, schools, safety, health care, the outdoors, and the rules for moving in."),
     ("/grandkid-index/", "Grandkid Index", "Grandkid Index: how far from family?",
      "See how long the drive or flight back to family takes from every town on our list."),
     ("/cost-compare/", "Cost Compare", "Cost Compare: what your life would cost there",
@@ -286,9 +285,11 @@ def main():
     write("/privacy/", privacy())
     for path, eyebrow, h1, lede in STUBS:
         write(path, stub(path, eyebrow, h1, lede))
+    for path, title, desc, body in states.pages():
+        write(path, layout(path, title, desc, body))
     write("/404.html", not_found())
     write("/robots.txt", "User-agent: *\nDisallow: /\n" if PRELAUNCH else f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
-    print("built", 4 + len(STUBS), "pages; prelaunch" if PRELAUNCH else "")
+    print("built", 4 + len(STUBS) + len(states.pages()), "pages; prelaunch" if PRELAUNCH else "")
 
 
 if __name__ == "__main__":

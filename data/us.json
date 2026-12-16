@@ -1,0 +1,18 @@
+{
+ "median_household_income": 81604,
+ "median_home_value": 360600,
+ "median_rent": 1487,
+ "poverty_rate": 12.1,
+ "median_age": 39.2,
+ "uninsured_rate": 8.2,
+ "bachelors_or_higher_25plus": 36.8,
+ "population_2024": 340110988,
+ "population_change_2020_24_pct": 2.6,
+ "unemployment_rate": 4.1,
+ "unemployment_month": "2026-10",
+ "sources": {
+  "acs": "US Census Bureau, ACS 2024 1-year (United States)",
+  "pop": "US Census Bureau, Vintage 2024 estimates",
+  "bls": "BLS, Current Population Survey, seasonally adjusted (LNS14000000)"
+ }
+}

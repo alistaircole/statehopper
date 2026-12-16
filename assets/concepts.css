@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Damion&display=swap");
 /* CONCEPTS ONLY (December 15, 2026): three domestic alternatives to the airmail stripe, for Alistair to compare.
    Not part of the Hopper design system. Whichever he picks is proposed to the design system before it is used on real pages. */
 
@@ -147,3 +148,56 @@
 .sp-p:nth-child(4n) { transform: rotate(2.5deg); } .sp-p:nth-child(5n) { transform: rotate(-2.5deg) translateY(-4px); }
 @media (max-width: 560px) { .sp { grid-template-columns: repeat(2, 1fr); } .sp-p:nth-child(n+7) { display: none; } .sp-n { font-size: 1.2rem; } }
 @media (prefers-reduced-motion: reduce) { .sp-p { transform: none !important; transition: none; } }
+
+/* ---------- 9 (revised). Exact state plates: the eight current standard plates that are lettering, colors and simple shapes only.
+   State outlines from US Census boundaries (public domain). Plate fonts approximated. ---------- */
+.xp { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px 12px; justify-self: end; width: 100%; max-width: 640px; }
+.xp > a { grid-column: span 2; }
+.xp > a:nth-child(7) { grid-column: 2 / span 2; } .xp > a:nth-child(8) { grid-column: 4 / span 2; }
+.xp a { text-decoration: none; display: block; container-type: inline-size; }
+.xp-p { position: relative; aspect-ratio: 2 / 1; border-radius: 3.5cqw; background: var(--bg); border: .9cqw solid var(--edge, #b8bec7); box-shadow: 0 14px 28px rgba(0,0,0,.45); overflow: hidden; transition: transform .15s; }
+.xp a:hover .xp-p { transform: rotate(0) scale(1.05) !important; }
+.xp-p::before, .xp-p::after { content: ""; position: absolute; top: 5cqw; width: 3cqw; height: 3cqw; border-radius: 50%; background: rgba(0,0,0,.28); box-shadow: inset 0 .5cqw .8cqw rgba(0,0,0,.4); }
+.xp-p::before { left: 9cqw; } .xp-p::after { right: 9cqw; }
+.xp-top, .xp-bot { position: absolute; left: 0; right: 0; text-align: center; line-height: 1; white-space: nowrap; }
+.xp-top { top: 4cqw; } .xp-bot { bottom: 3.5cqw; }
+.xp-num { position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-46%) scaleX(.84); text-align: center; font-family: "Atkinson Hyperlegible", sans-serif; font-weight: 700; font-size: 19cqw; letter-spacing: .03em; line-height: 1; white-space: nowrap; display: flex; justify-content: center; align-items: center; gap: 2cqw; color: var(--fg); }
+.xp-num svg { flex: none; height: 13cqw; width: 9cqw; fill: currentColor; transform: scaleX(1.19); }
+.xp-p:nth-child(1) { transform: rotate(-2deg); }
+.xp a:nth-child(3n+1) .xp-p { transform: rotate(-2deg); } .xp a:nth-child(3n+2) .xp-p { transform: rotate(1.5deg) translateY(5px); } .xp a:nth-child(3n) .xp-p { transform: rotate(-1deg); }
+.xp a:nth-child(4) .xp-p { transform: rotate(2.2deg); } .xp a:nth-child(8) .xp-p { transform: rotate(-2.4deg); }
+/* California */
+.xp-ca { --bg: #fff; --fg: #1c2a6b; }
+.xp-ca .xp-top { font-family: "Damion", cursive; color: #c8102e; font-size: 13cqw; top: 2cqw; }
+.xp-ca .xp-bot { color: #c8102e; font-size: 5.5cqw; font-weight: 700; font-family: "Atkinson Hyperlegible", sans-serif; }
+/* Delaware */
+.xp-de { --bg: #14295a; --fg: #e7b84a; --edge: #e7b84a; }
+.xp-de .xp-top, .xp-de .xp-bot { color: #e7b84a; font-weight: 700; font-family: "Atkinson Hyperlegible", sans-serif; letter-spacing: .12em; font-size: 6.5cqw; }
+/* Massachusetts */
+.xp-ma { --bg: #fff; --fg: #c8102e; }
+.xp-ma .xp-top, .xp-ma .xp-bot { color: #1f3f8f; font-family: "Atkinson Hyperlegible", sans-serif; font-style: italic; font-weight: 700; }
+.xp-ma .xp-top { font-size: 9cqw; top: 2.5cqw; } .xp-ma .xp-bot { font-size: 6cqw; }
+/* Connecticut */
+.xp-ct { --bg: linear-gradient(#9cc2ea 0%, #d7e7f6 55%, #fff 100%); --fg: #182f6b; --edge: #182f6b; }
+.xp-ct .xp-top, .xp-ct .xp-bot { color: #182f6b; font-family: "Atkinson Hyperlegible", sans-serif; font-weight: 700; }
+.xp-ct .xp-top { font-size: 8cqw; } .xp-ct .xp-bot { font-size: 6.5cqw; }
+.xp-ct .xp-shape { position: absolute; left: 7cqw; top: 3.5cqw; height: 9cqw; fill: #182f6b; }
+/* Kentucky */
+.xp-ky { --bg: linear-gradient(#fff 15%, #cfe0f3 70%, #9fbfe6 100%); --fg: #13306a; }
+.xp-ky .xp-top { color: #13306a; font-family: "Atkinson Hyperlegible", sans-serif; font-weight: 700; font-size: 8.5cqw; }
+.xp-ky .xp-shape { position: absolute; left: 4cqw; top: 50%; transform: translateY(-50%); height: 11cqw; fill: #13306a; opacity: .9; }
+.xp-ky .xp-num { padding-left: 14cqw; font-size: 17cqw; }
+/* New Jersey */
+.xp-nj { --bg: linear-gradient(#f3d34f 0%, #f7e79a 45%, #fffbe8 100%); --fg: #111; }
+.xp-nj .xp-top, .xp-nj .xp-bot { color: #111; font-family: "DM Serif Display", Georgia, serif; }
+.xp-nj .xp-top { font-size: 9cqw; top: 2.5cqw; } .xp-nj .xp-bot { font-size: 7cqw; }
+/* Texas */
+.xp-tx { --bg: #fff; --fg: #111; }
+.xp-tx .xp-top { color: #111; font-family: "Atkinson Hyperlegible", sans-serif; font-weight: 700; font-size: 8.5cqw; letter-spacing: .14em; }
+.xp-tx .xp-star { position: absolute; left: 6cqw; top: 2.5cqw; font-size: 11cqw; line-height: 1; color: #111; }
+.xp-tx .xp-bot { color: #111; font-family: "Atkinson Hyperlegible", sans-serif; font-size: 6cqw; }
+/* Virginia */
+.xp-va { --bg: #fff; --fg: #1f3f8f; }
+.xp-va .xp-top { color: #1f3f8f; font-family: "Atkinson Hyperlegible", sans-serif; font-weight: 700; font-size: 8.5cqw; letter-spacing: .1em; }
+@media (max-width: 560px) { .xp { grid-template-columns: repeat(4, 1fr); } .xp > a:nth-child(n) { grid-column: span 2; } }
+@media (prefers-reduced-motion: reduce) { .xp-p { transform: none !important; transition: none; } }

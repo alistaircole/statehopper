@@ -110,34 +110,35 @@ def main():
     page("plate-wall", "c-plate", "8, Plate wall", wall, wall_steps,
          "A wall of plates from different states, each carrying a StateHopper tool or idea, and each one a link. Our own plate design in Hopper colors; only the state names are real.")
 
-    # Alistair's 12 states (December 15, 2026). Colors and layout only: no slogans, scenes or plate artwork.
-    ORANGE, PEACH, STAR = '<span class="sp-ic sp-orange" aria-hidden="true"></span>', '<span class="sp-ic sp-peach" aria-hidden="true"></span>', '<span class="sp-ic sp-star" aria-hidden="true">★</span>'
-    SP = [  # state, header class, vanity, link, css vars, icon, bar
-        ("California", "script", "DREAMHOP", "/find/", "--bg:#fff;--hd:#c8102e;--fg:#1c2f7a", "", ""),
-        ("Florida", "", "HOP {i} IT", "/", "--bg:#fff;--hd:#0b6b3a;--fg:#0b6b3a", ORANGE, ""),
-        ("Georgia", "", "NEW ZIP", "/states/", "--bg:#fff;--hd:#1d2733;--fg:#1d2733", PEACH, ""),
-        ("Massachusetts", "serif", "SHORTLST", "/shortlist/", "--bg:#fff;--hd:#1f3f8f;--fg:#c8102e", "", ""),
-        ("Connecticut", "", "COST CMP", "/cost-compare/", "--bg:linear-gradient(#bcd3ee,#fff 70%);--hd:#14306b;--fg:#14306b", "", ""),
-        ("Delaware", "", "GRNDKID", "/grandkid-index/", "--bg:#122a57;--hd:#e3b23c;--fg:#e3b23c;--edge:#e3b23c", "", ""),
-        ("Kentucky", "", "HOP PLAN", "/hop-planner/", "--bg:linear-gradient(#fff 40%,#c9daf0);--hd:#13306a;--fg:#13306a", "", ""),
-        ("New Jersey", "", "MOVE DAY", "/hop-planner/", "--bg:linear-gradient(#f7e9a6,#fffbe6);--hd:#111;--fg:#111", "", ""),
-        ("North Carolina", "", "3 HOPS", "/", "--bg:#fff;--hd:#c8102e;--fg:#1f3f8f", "", ""),
-        ("Texas", "", "RDY SET", "/", "--bg:#fff;--hd:#111;--fg:#111", STAR, ""),
-        ("Virginia", "serif", "HOME SWT", "/", "--bg:#fff;--hd:#1f3f8f;--fg:#1f3f8f", "", ""),
-        ("Wisconsin", "", "ALL 50", "/states/", "--bg:#fff;--hd:#c8102e;--fg:#111;--bar:#c8102e", "", "1"),
+    # Exact current standard plates (December 15, 2026). Only the eight whose current standard plate is lettering, colors and
+    # simple shapes; Florida, Georgia, North Carolina and Wisconsin carry state artwork and are left out. Virginia's tourism
+    # slogan is left off its plate. Outlines: US Census boundaries via us-atlas (public domain).
+    import json as _json
+    OUT = _json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "state_outlines.json")))
+    def shape(code, cls):
+        return f'<svg class="{cls}" viewBox="0 0 100 100" aria-hidden="true"><path d="{OUT[code]}"/></svg>'
+    XP = [
+        ("/find/", "xp-ca", "California", '<div class="xp-top">California</div>', "DREAMHOP", '<div class="xp-bot">dmv.ca.gov</div>'),
+        ("/grandkid-index/", "xp-de", "Delaware", '<div class="xp-top">THE FIRST STATE</div>', "GRNDKID", '<div class="xp-bot">DELAWARE</div>'),
+        ("/shortlist/", "xp-ma", "Massachusetts", '<div class="xp-top">Massachusetts</div>', "SHORTLST", '<div class="xp-bot">The Spirit of America</div>'),
+        ("/cost-compare/", "xp-ct", "Connecticut", shape("CT", "xp-shape") + '<div class="xp-top">Connecticut</div>', "COST CMP", '<div class="xp-bot">Constitution State</div>'),
+        ("/hop-planner/", "xp-ky", "Kentucky", shape("KY", "xp-shape") + '<div class="xp-top">Kentucky</div>', "HOPPLAN", ""),
+        ("/hop-planner/", "xp-nj", "New Jersey", '<div class="xp-top">New Jersey</div>', "MOVE|NJ|DAY", '<div class="xp-bot">Garden State</div>'),
+        ("/", "xp-tx", "Texas", '<span class="xp-star" aria-hidden="true">★</span><div class="xp-top">TEXAS</div>', "RDY|TX|SET", '<div class="xp-bot">The Lone Star State</div>'),
+        ("/", "xp-va", "Virginia", '<div class="xp-top">VIRGINIA</div>', "HOME SWT", ""),
     ]
-    def sp_plate(st, hc, n, u, css, ic, bar):
-        if "{i}" in n:
-            n = n.replace(" {i} ", f" {ic} ") ; ic = ""
-        num = (ic + n) if ic else n
-        return (f'<a class="sp-p" href="{u}" style="{css}"><span class="sp-in"><span class="sp-h {hc}">{st}</span>'
-                f'<span class="sp-n">{num}</span>' + ('<span class="sp-bar"></span>' if bar else '') + '</span></a>')
-    spwall = '<div class="sp" aria-label="StateHopper tools, as state license plates">' + "".join(sp_plate(*x) for x in SP) + "</div>"
-    page("state-plates", "c-plate", "9, State plate wall", spwall, wall_steps,
-         "Twelve states' plates, recognizable by their colors and layout, each carrying a StateHopper tool name and linking to it. No state slogans or plate artwork: the orange, peach and star are our own simple icons.")
+    def xp_plate(u, cls, st, top, num, bot):
+        if "|" in num:
+            a, code, b = num.split("|")
+            num = f'{a}{shape(code, "")}{b}'
+        return (f'<a href="{u}" aria-label="{st} plate: {num.split("<")[0]}"><div class="xp-p {cls}">{top}'
+                f'<div class="xp-num">{num}</div>{bot}</div></a>')
+    spwall = '<div class="xp">' + "".join(xp_plate(*x) for x in XP) + "</div>"
+    page("state-plates", "c-plate", "9, State plates", spwall, wall_steps,
+         "Eight states' real current standard plates, each with a StateHopper tool name as a vanity plate, linking to the tool. Plates with state artwork (Florida, Georgia, North Carolina, Wisconsin) are left out. Virginia's tourism slogan is left off.")
 
     links = "".join(f'<li><a href="/concepts/{s}/">{n}</a></li>' for s, n in
-                    [("road-trip", "1. Road trip"), ("moving-day", "2. Moving day"), ("road-atlas", "3. Road atlas"), ("license-plates", "4. License plates"), ("train-ticket", "5. Train ticket"), ("travel-journal", "6. Travel journal"), ("street-signs", "7. Street signs"), ("plate-wall", "8. Plate wall"), ("state-plates", "9. State plate wall")])
+                    [("road-trip", "1. Road trip"), ("moving-day", "2. Moving day"), ("road-atlas", "3. Road atlas"), ("license-plates", "4. License plates"), ("train-ticket", "5. Train ticket"), ("travel-journal", "6. Travel journal"), ("street-signs", "7. Street signs"), ("plate-wall", "8. Plate wall"), ("state-plates", "9. State plates")])
     idx = f"""<section class="block"><div class="wrap narrow prose"><div class="eyebrow">Concepts</div><h1>Nine domestic looks</h1>
 <p class="lede">The same home page in nine styles, to replace the airmail stripe. Pick one, and we'll propose it to the Hopper design system.</p>
 <ul>{links}</ul><p>The current version with the airmail stripe is the <a href="/">home page</a>.</p></div></section>"""

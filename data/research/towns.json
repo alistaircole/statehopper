@@ -1,5 +1,5 @@
 {
- "about": "StateHopper town list, approved by Alistair December 15, 2026 (312 towns, with Ponte Vedra Beach added at 8:24 pm). Population: Census Vintage 2024 city and town estimates (SUB-EST2024); four unincorporated places use the ACS 2020-24 5-year estimate; Martha's Vineyard uses Dukes County. Coordinates: Census 2024 Gazetteer. Ponte Vedra Beach uses its ZIP code area (ZCTA 32082). Town figures (acs_2020_24): ACS 2020-24 5-year estimates. Plymouth MA and Brattleboro VT use the whole town (county subdivision), not the village. must_haves: straight-line miles to the nearest hospital (CMS), 4-5 star hospital, FAA large/medium hub airport and 4-year college (IPEDS), plus state tax flags.",
+ "about": "StateHopper town list, approved by Alistair December 15, 2026 (312 towns, with Ponte Vedra Beach added at 8:24 pm). Population: Census Vintage 2024 city and town estimates (SUB-EST2024); four unincorporated places use the ACS 2020-24 5-year estimate; Martha's Vineyard uses Dukes County. Coordinates: Census 2024 Gazetteer. Ponte Vedra Beach uses its ZIP code area (ZCTA 32082). Town figures (acs_2020_24): ACS 2020-24 5-year estimates. Plymouth MA and Brattleboro VT use the whole town (county subdivision), not the village. must_haves: straight-line miles to the nearest hospital (CMS), 4-5 star hospital, FAA large/medium hub airport and 4-year college (IPEDS), plus state tax flags. county_vote_2024: MIT Election Lab county returns (doi:10.7910/DVN/VOQCHQ); NYC = five boroughs, Connecticut = old counties, Alaska = statewide.",
  "checked": "2026-12-15",
  "towns": [
   {
@@ -25,6 +25,12 @@
     "bachelors_or_higher_25plus": 47.2,
     "owner_occupied_pct": 58.3,
     "avg_commute_min": 19.7
+   },
+   "county_vote_2024": {
+    "dem_pct": 44.4,
+    "rep_pct": 53.4,
+    "total_votes": 197617,
+    "area": "Madison County"
    },
    "must_haves": {
     "nearest_major_airport": "Nashville International (BNA)",
@@ -64,6 +70,12 @@
     "owner_occupied_pct": 54.0,
     "avg_commute_min": 22.8
    },
+   "county_vote_2024": {
+    "dem_pct": 41.1,
+    "rep_pct": 57.5,
+    "total_votes": 175164,
+    "area": "Mobile County"
+   },
    "must_haves": {
     "nearest_major_airport": "Louis Armstrong New Orleans International (MSY)",
     "nearest_major_airport_miles": 137,
@@ -101,6 +113,12 @@
     "bachelors_or_higher_25plus": 31.1,
     "owner_occupied_pct": 45.5,
     "avg_commute_min": 20.8
+   },
+   "county_vote_2024": {
+    "dem_pct": 54.3,
+    "rep_pct": 43.9,
+    "total_votes": 298704,
+    "area": "Jefferson County"
    },
    "must_haves": {
     "nearest_major_airport": "Hartsfield/Jackson Atlanta International (ATL)",
@@ -140,6 +158,12 @@
     "owner_occupied_pct": 42.9,
     "avg_commute_min": 19.6
    },
+   "county_vote_2024": {
+    "dem_pct": 39.2,
+    "rep_pct": 59.5,
+    "total_votes": 85256,
+    "area": "Tuscaloosa County"
+   },
    "must_haves": {
     "nearest_major_airport": "Hartsfield/Jackson Atlanta International (ATL)",
     "nearest_major_airport_miles": 181,
@@ -177,6 +201,12 @@
     "bachelors_or_higher_25plus": 64.1,
     "owner_occupied_pct": 53.1,
     "avg_commute_min": 19.9
+   },
+   "county_vote_2024": {
+    "dem_pct": 35.3,
+    "rep_pct": 62.9,
+    "total_votes": 73127,
+    "area": "Lee County"
    },
    "must_haves": {
     "nearest_major_airport": "Hartsfield/Jackson Atlanta International (ATL)",
@@ -216,6 +246,12 @@
     "owner_occupied_pct": 80.4,
     "avg_commute_min": 25.9
    },
+   "county_vote_2024": {
+    "dem_pct": 20.4,
+    "rep_pct": 78.4,
+    "total_votes": 122249,
+    "area": "Baldwin County"
+   },
    "must_haves": {
     "nearest_major_airport": "Louis Armstrong New Orleans International (MSY)",
     "nearest_major_airport_miles": 147,
@@ -253,6 +289,12 @@
     "bachelors_or_higher_25plus": 38.7,
     "owner_occupied_pct": 63.9,
     "avg_commute_min": 18.8
+   },
+   "county_vote_2024": {
+    "dem_pct": 41.4,
+    "rep_pct": 54.5,
+    "total_votes": 338177,
+    "area": "Statewide (Alaska reports by state house district, not by borough)"
    },
    "must_haves": {
     "nearest_major_airport": "Ted Stevens Anchorage International (ANC)",
@@ -292,6 +334,12 @@
     "owner_occupied_pct": 39.8,
     "avg_commute_min": 14.5
    },
+   "county_vote_2024": {
+    "dem_pct": 41.4,
+    "rep_pct": 54.5,
+    "total_votes": 338177,
+    "area": "Statewide (Alaska reports by state house district, not by borough)"
+   },
    "must_haves": {
     "nearest_major_airport": "Ted Stevens Anchorage International (ANC)",
     "nearest_major_airport_miles": 263,
@@ -329,6 +377,12 @@
     "bachelors_or_higher_25plus": 41.2,
     "owner_occupied_pct": 63.6,
     "avg_commute_min": 15.1
+   },
+   "county_vote_2024": {
+    "dem_pct": 41.4,
+    "rep_pct": 54.5,
+    "total_votes": 338177,
+    "area": "Statewide (Alaska reports by state house district, not by borough)"
    },
    "must_haves": {
     "nearest_major_airport": "Ted Stevens Anchorage International (ANC)",
@@ -368,6 +422,12 @@
     "owner_occupied_pct": 57.3,
     "avg_commute_min": 25.6
    },
+   "county_vote_2024": {
+    "dem_pct": 47.5,
+    "rep_pct": 51.0,
+    "total_votes": 2061574,
+    "area": "Maricopa County"
+   },
    "must_haves": {
     "nearest_major_airport": "Phoenix Sky Harbor International (PHX)",
     "nearest_major_airport_miles": 11,
@@ -405,6 +465,12 @@
     "bachelors_or_higher_25plus": 31.1,
     "owner_occupied_pct": 51.8,
     "avg_commute_min": 21.9
+   },
+   "county_vote_2024": {
+    "dem_pct": 56.2,
+    "rep_pct": 41.3,
+    "total_votes": 520317,
+    "area": "Pima County"
    },
    "must_haves": {
     "nearest_major_airport": "Phoenix Sky Harbor International (PHX)",
@@ -444,6 +510,12 @@
     "owner_occupied_pct": 64.4,
     "avg_commute_min": 24.7
    },
+   "county_vote_2024": {
+    "dem_pct": 47.5,
+    "rep_pct": 51.0,
+    "total_votes": 2061574,
+    "area": "Maricopa County"
+   },
    "must_haves": {
     "nearest_major_airport": "Phoenix Sky Harbor International (PHX)",
     "nearest_major_airport_miles": 17,
@@ -481,6 +553,12 @@
     "bachelors_or_higher_25plus": 48.2,
     "owner_occupied_pct": 73.1,
     "avg_commute_min": 25.9
+   },
+   "county_vote_2024": {
+    "dem_pct": 47.5,
+    "rep_pct": 51.0,
+    "total_votes": 2061574,
+    "area": "Maricopa County"
    },
    "must_haves": {
     "nearest_major_airport": "Phoenix Sky Harbor International (PHX)",
@@ -520,6 +598,12 @@
     "owner_occupied_pct": 67.0,
     "avg_commute_min": 21.6
    },
+   "county_vote_2024": {
+    "dem_pct": 47.5,
+    "rep_pct": 51.0,
+    "total_votes": 2061574,
+    "area": "Maricopa County"
+   },
    "must_haves": {
     "nearest_major_airport": "Phoenix Sky Harbor International (PHX)",
     "nearest_major_airport_miles": 19,
@@ -557,6 +641,12 @@
     "bachelors_or_higher_25plus": 52.3,
     "owner_occupied_pct": 42.3,
     "avg_commute_min": 16.5
+   },
+   "county_vote_2024": {
+    "dem_pct": 58.5,
+    "rep_pct": 38.8,
+    "total_votes": 70993,
+    "area": "Coconino County"
    },
    "must_haves": {
     "nearest_major_airport": "Phoenix Sky Harbor International (PHX)",
@@ -596,6 +686,12 @@
     "owner_occupied_pct": 73.2,
     "avg_commute_min": 15.9
    },
+   "county_vote_2024": {
+    "dem_pct": 21.6,
+    "rep_pct": 76.9,
+    "total_votes": 111355,
+    "area": "Mohave County"
+   },
    "must_haves": {
     "nearest_major_airport": "Harry Reid International (LAS)",
     "nearest_major_airport_miles": 119,
@@ -633,6 +729,12 @@
     "bachelors_or_higher_25plus": 39.9,
     "owner_occupied_pct": 68.0,
     "avg_commute_min": 19.0
+   },
+   "county_vote_2024": {
+    "dem_pct": 32.3,
+    "rep_pct": 65.9,
+    "total_votes": 150862,
+    "area": "Yavapai County"
    },
    "must_haves": {
     "nearest_major_airport": "Phoenix Sky Harbor International (PHX)",
@@ -672,6 +774,12 @@
     "owner_occupied_pct": 72.6,
     "avg_commute_min": 21.3
    },
+   "county_vote_2024": {
+    "dem_pct": 32.3,
+    "rep_pct": 65.9,
+    "total_votes": 150862,
+    "area": "Yavapai County"
+   },
    "must_haves": {
     "nearest_major_airport": "Phoenix Sky Harbor International (PHX)",
     "nearest_major_airport_miles": 99,
@@ -709,6 +817,12 @@
     "bachelors_or_higher_25plus": 44.6,
     "owner_occupied_pct": 53.5,
     "avg_commute_min": 18.5
+   },
+   "county_vote_2024": {
+    "dem_pct": 59.8,
+    "rep_pct": 37.7,
+    "total_votes": 153924,
+    "area": "Pulaski County"
    },
    "must_haves": {
     "nearest_major_airport": "Dallas Love Field (DAL)",
@@ -748,6 +862,12 @@
     "owner_occupied_pct": 41.8,
     "avg_commute_min": 18.5
    },
+   "county_vote_2024": {
+    "dem_pct": 45.1,
+    "rep_pct": 51.7,
+    "total_votes": 97158,
+    "area": "Washington County"
+   },
    "must_haves": {
     "nearest_major_airport": "Kansas City International (MCI)",
     "nearest_major_airport_miles": 225,
@@ -785,6 +905,12 @@
     "bachelors_or_higher_25plus": 42.7,
     "owner_occupied_pct": 45.4,
     "avg_commute_min": 22.8
+   },
+   "county_vote_2024": {
+    "dem_pct": 32.6,
+    "rep_pct": 64.9,
+    "total_votes": 54465,
+    "area": "Faulkner County"
    },
    "must_haves": {
     "nearest_major_airport": "St Louis Lambert International (STL)",
@@ -824,6 +950,12 @@
     "owner_occupied_pct": 50.4,
     "avg_commute_min": 19.0
    },
+   "county_vote_2024": {
+    "dem_pct": 35.2,
+    "rep_pct": 62.1,
+    "total_votes": 128595,
+    "area": "Benton County"
+   },
    "must_haves": {
     "nearest_major_airport": "Kansas City International (MCI)",
     "nearest_major_airport_miles": 205,
@@ -861,6 +993,12 @@
     "bachelors_or_higher_25plus": 26.1,
     "owner_occupied_pct": 57.0,
     "avg_commute_min": 16.9
+   },
+   "county_vote_2024": {
+    "dem_pct": 30.7,
+    "rep_pct": 67.0,
+    "total_votes": 42327,
+    "area": "Garland County"
    },
    "must_haves": {
     "nearest_major_airport": "Dallas Love Field (DAL)",
@@ -900,6 +1038,12 @@
     "owner_occupied_pct": 36.0,
     "avg_commute_min": 30.7
    },
+   "county_vote_2024": {
+    "dem_pct": 64.8,
+    "rep_pct": 31.9,
+    "total_votes": 3728427,
+    "area": "Los Angeles County"
+   },
    "must_haves": {
     "nearest_major_airport": "Los Angeles International (LAX)",
     "nearest_major_airport_miles": 5,
@@ -937,6 +1081,12 @@
     "bachelors_or_higher_25plus": 51.0,
     "owner_occupied_pct": 47.3,
     "avg_commute_min": 23.5
+   },
+   "county_vote_2024": {
+    "dem_pct": 56.9,
+    "rep_pct": 40.1,
+    "total_votes": 1477786,
+    "area": "San Diego County"
    },
    "must_haves": {
     "nearest_major_airport": "San Diego International (SAN)",
@@ -976,6 +1126,12 @@
     "owner_occupied_pct": 55.8,
     "avg_commute_min": 27.3
    },
+   "county_vote_2024": {
+    "dem_pct": 68.1,
+    "rep_pct": 28.1,
+    "total_votes": 750433,
+    "area": "Santa Clara County"
+   },
    "must_haves": {
     "nearest_major_airport": "Mineta San Jose International (SJC)",
     "nearest_major_airport_miles": 8,
@@ -1013,6 +1169,12 @@
     "bachelors_or_higher_25plus": 60.3,
     "owner_occupied_pct": 38.2,
     "avg_commute_min": 30.4
+   },
+   "county_vote_2024": {
+    "dem_pct": 80.3,
+    "rep_pct": 15.5,
+    "total_votes": 402964,
+    "area": "San Francisco County"
    },
    "must_haves": {
     "nearest_major_airport": "San Francisco International (SFO)",
@@ -1052,6 +1214,12 @@
     "owner_occupied_pct": 50.1,
     "avg_commute_min": 22.4
    },
+   "county_vote_2024": {
+    "dem_pct": 46.5,
+    "rep_pct": 50.9,
+    "total_votes": 325994,
+    "area": "Fresno County"
+   },
    "must_haves": {
     "nearest_major_airport": "Mineta San Jose International (SJC)",
     "nearest_major_airport_miles": 124,
@@ -1089,6 +1257,12 @@
     "bachelors_or_higher_25plus": 37.1,
     "owner_occupied_pct": 51.7,
     "avg_commute_min": 25.3
+   },
+   "county_vote_2024": {
+    "dem_pct": 58.1,
+    "rep_pct": 38.4,
+    "total_votes": 656626,
+    "area": "Sacramento County"
    },
    "must_haves": {
     "nearest_major_airport": "Sacramento International (SMF)",
@@ -1128,6 +1302,12 @@
     "owner_occupied_pct": 44.5,
     "avg_commute_min": 24.7
    },
+   "county_vote_2024": {
+    "dem_pct": 49.7,
+    "rep_pct": 47.1,
+    "total_votes": 1390965,
+    "area": "Orange County"
+   },
    "must_haves": {
     "nearest_major_airport": "John Wayne/Orange County (SNA)",
     "nearest_major_airport_miles": 6,
@@ -1165,6 +1345,12 @@
     "bachelors_or_higher_25plus": 26.9,
     "owner_occupied_pct": 54.8,
     "avg_commute_min": 16.7
+   },
+   "county_vote_2024": {
+    "dem_pct": 30.5,
+    "rep_pct": 67.0,
+    "total_votes": 88900,
+    "area": "Shasta County"
    },
    "must_haves": {
     "nearest_major_airport": "Sacramento International (SMF)",
@@ -1204,6 +1390,12 @@
     "owner_occupied_pct": 39.9,
     "avg_commute_min": 17.3
    },
+   "county_vote_2024": {
+    "dem_pct": 61.8,
+    "rep_pct": 35.1,
+    "total_votes": 184715,
+    "area": "Santa Barbara County"
+   },
    "must_haves": {
     "nearest_major_airport": "Hollywood Burbank (BUR)",
     "nearest_major_airport_miles": 79,
@@ -1241,6 +1433,12 @@
     "bachelors_or_higher_25plus": 57.6,
     "owner_occupied_pct": 48.4,
     "avg_commute_min": 22.8
+   },
+   "county_vote_2024": {
+    "dem_pct": 75.3,
+    "rep_pct": 20.9,
+    "total_votes": 134135,
+    "area": "Santa Cruz County"
    },
    "must_haves": {
     "nearest_major_airport": "Mineta San Jose International (SJC)",
@@ -1280,6 +1478,12 @@
     "owner_occupied_pct": 40.3,
     "avg_commute_min": 16.1
    },
+   "county_vote_2024": {
+    "dem_pct": 53.9,
+    "rep_pct": 43.1,
+    "total_votes": 150766,
+    "area": "San Luis Obispo County"
+   },
    "must_haves": {
     "nearest_major_airport": "Hollywood Burbank (BUR)",
     "nearest_major_airport_miles": 150,
@@ -1317,6 +1521,12 @@
     "bachelors_or_higher_25plus": 44.5,
     "owner_occupied_pct": 65.9,
     "avg_commute_min": 22.2
+   },
+   "county_vote_2024": {
+    "dem_pct": 48.0,
+    "rep_pct": 49.3,
+    "total_votes": 940405,
+    "area": "Riverside County"
    },
    "must_haves": {
     "nearest_major_airport": "Ontario International (ONT)",
@@ -1356,6 +1566,12 @@
     "owner_occupied_pct": 48.8,
     "avg_commute_min": 24.9
    },
+   "county_vote_2024": {
+    "dem_pct": 76.7,
+    "rep_pct": 20.6,
+    "total_votes": 363076,
+    "area": "Denver County"
+   },
    "must_haves": {
     "nearest_major_airport": "Denver International (DEN)",
     "nearest_major_airport_miles": 13,
@@ -1393,6 +1609,12 @@
     "bachelors_or_higher_25plus": 42.7,
     "owner_occupied_pct": 60.9,
     "avg_commute_min": 22.7
+   },
+   "county_vote_2024": {
+    "dem_pct": 43.7,
+    "rep_pct": 53.6,
+    "total_votes": 380813,
+    "area": "El Paso County"
    },
    "must_haves": {
     "nearest_major_airport": "Denver International (DEN)",
@@ -1432,6 +1654,12 @@
     "owner_occupied_pct": 51.6,
     "avg_commute_min": 19.5
    },
+   "county_vote_2024": {
+    "dem_pct": 57.4,
+    "rep_pct": 39.8,
+    "total_votes": 225482,
+    "area": "Larimer County"
+   },
    "must_haves": {
     "nearest_major_airport": "Denver International (DEN)",
     "nearest_major_airport_miles": 52,
@@ -1469,6 +1697,12 @@
     "bachelors_or_higher_25plus": 76.8,
     "owner_occupied_pct": 47.2,
     "avg_commute_min": 18.1
+   },
+   "county_vote_2024": {
+    "dem_pct": 76.5,
+    "rep_pct": 20.8,
+    "total_votes": 196150,
+    "area": "Boulder County"
    },
    "must_haves": {
     "nearest_major_airport": "Denver International (DEN)",
@@ -1508,6 +1742,12 @@
     "owner_occupied_pct": 53.0,
     "avg_commute_min": 14.3
    },
+   "county_vote_2024": {
+    "dem_pct": 57.9,
+    "rep_pct": 39.3,
+    "total_votes": 35681,
+    "area": "La Plata County"
+   },
    "must_haves": {
     "nearest_major_airport": "Albuquerque International Sunport (ABQ)",
     "nearest_major_airport_miles": 169,
@@ -1545,6 +1785,12 @@
     "bachelors_or_higher_25plus": 51.7,
     "owner_occupied_pct": 48.8,
     "avg_commute_min": 28.5
+   },
+   "county_vote_2024": {
+    "dem_pct": 59.0,
+    "rep_pct": 39.4,
+    "total_votes": 452303,
+    "area": "Fairfield County (Connecticut reports by its old counties)"
    },
    "must_haves": {
     "nearest_major_airport": "Laguardia (LGA)",
@@ -1584,6 +1830,12 @@
     "owner_occupied_pct": 28.4,
     "avg_commute_min": 21.5
    },
+   "county_vote_2024": {
+    "dem_pct": 55.0,
+    "rep_pct": 43.1,
+    "total_votes": 397987,
+    "area": "New Haven County (Connecticut reports by its old counties)"
+   },
    "must_haves": {
     "nearest_major_airport": "Bradley International (BDL)",
     "nearest_major_airport_miles": 45,
@@ -1621,6 +1873,12 @@
     "bachelors_or_higher_25plus": 19.4,
     "owner_occupied_pct": 25.7,
     "avg_commute_min": 23.1
+   },
+   "county_vote_2024": {
+    "dem_pct": 60.4,
+    "rep_pct": 37.9,
+    "total_votes": 429325,
+    "area": "Hartford County (Connecticut reports by its old counties)"
    },
    "must_haves": {
     "nearest_major_airport": "Bradley International (BDL)",
@@ -1660,6 +1918,12 @@
     "owner_occupied_pct": 52.9,
     "avg_commute_min": 23.3
    },
+   "county_vote_2024": {
+    "dem_pct": 55.6,
+    "rep_pct": 42.7,
+    "total_votes": 97519,
+    "area": "Middlesex County (Connecticut reports by its old counties)"
+   },
    "must_haves": {
     "nearest_major_airport": "Bradley International (BDL)",
     "nearest_major_airport_miles": 27,
@@ -1697,6 +1961,12 @@
     "bachelors_or_higher_25plus": 33.1,
     "owner_occupied_pct": 48.0,
     "avg_commute_min": 23.5
+   },
+   "county_vote_2024": {
+    "dem_pct": 65.5,
+    "rep_pct": 32.9,
+    "total_votes": 275917,
+    "area": "New Castle County"
    },
    "must_haves": {
     "nearest_major_airport": "Philadelphia International (PHL)",
@@ -1736,6 +2006,12 @@
     "owner_occupied_pct": 46.9,
     "avg_commute_min": 22.9
    },
+   "county_vote_2024": {
+    "dem_pct": 50.2,
+    "rep_pct": 48.2,
+    "total_votes": 88141,
+    "area": "Kent County"
+   },
    "must_haves": {
     "nearest_major_airport": "Philadelphia International (PHL)",
     "nearest_major_airport_miles": 51,
@@ -1773,6 +2049,12 @@
     "bachelors_or_higher_25plus": 58.2,
     "owner_occupied_pct": 50.7,
     "avg_commute_min": 19.0
+   },
+   "county_vote_2024": {
+    "dem_pct": 65.5,
+    "rep_pct": 32.9,
+    "total_votes": 275917,
+    "area": "New Castle County"
    },
    "must_haves": {
     "nearest_major_airport": "Philadelphia International (PHL)",
@@ -1812,6 +2094,12 @@
     "owner_occupied_pct": 87.1,
     "avg_commute_min": null
    },
+   "county_vote_2024": {
+    "dem_pct": 43.9,
+    "rep_pct": 54.9,
+    "total_votes": 147639,
+    "area": "Sussex County"
+   },
    "must_haves": {
     "nearest_major_airport": "Philadelphia International (PHL)",
     "nearest_major_airport_miles": 76,
@@ -1849,6 +2137,12 @@
     "bachelors_or_higher_25plus": 64.2,
     "owner_occupied_pct": 41.5,
     "avg_commute_min": 30.0
+   },
+   "county_vote_2024": {
+    "dem_pct": 89.6,
+    "rep_pct": 6.4,
+    "total_votes": 328414,
+    "area": "District of Columbia"
    },
    "must_haves": {
     "nearest_major_airport": "Ronald Reagan Washington Ntl (DCA)",
@@ -1888,6 +2182,12 @@
     "owner_occupied_pct": 57.6,
     "avg_commute_min": 24.1
    },
+   "county_vote_2024": {
+    "dem_pct": 48.7,
+    "rep_pct": 50.1,
+    "total_votes": 471282,
+    "area": "Duval County"
+   },
    "must_haves": {
     "nearest_major_airport": "Jacksonville International (JAX)",
     "nearest_major_airport_miles": 11,
@@ -1925,6 +2225,12 @@
     "bachelors_or_higher_25plus": 37.4,
     "owner_occupied_pct": 30.8,
     "avg_commute_min": 27.3
+   },
+   "county_vote_2024": {
+    "dem_pct": 43.9,
+    "rep_pct": 55.4,
+    "total_votes": 1094105,
+    "area": "Miami-Dade County"
    },
    "must_haves": {
     "nearest_major_airport": "Miami International (MIA)",
@@ -1964,6 +2270,12 @@
     "owner_occupied_pct": 50.3,
     "avg_commute_min": 24.8
    },
+   "county_vote_2024": {
+    "dem_pct": 47.8,
+    "rep_pct": 50.9,
+    "total_votes": 671993,
+    "area": "Hillsborough County"
+   },
    "must_haves": {
     "nearest_major_airport": "Tampa International (TPA)",
     "nearest_major_airport_miles": 3,
@@ -2001,6 +2313,12 @@
     "bachelors_or_higher_25plus": 42.5,
     "owner_occupied_pct": 39.5,
     "avg_commute_min": 26.2
+   },
+   "county_vote_2024": {
+    "dem_pct": 56.1,
+    "rep_pct": 42.5,
+    "total_votes": 607199,
+    "area": "Orange County"
    },
    "must_haves": {
     "nearest_major_airport": "Orlando International (MCO)",
@@ -2040,6 +2358,12 @@
     "owner_occupied_pct": 62.8,
     "avg_commute_min": 25.6
    },
+   "county_vote_2024": {
+    "dem_pct": 46.9,
+    "rep_pct": 52.1,
+    "total_votes": 517074,
+    "area": "Pinellas County"
+   },
    "must_haves": {
     "nearest_major_airport": "Tampa International (TPA)",
     "nearest_major_airport_miles": 16,
@@ -2077,6 +2401,12 @@
     "bachelors_or_higher_25plus": 28.1,
     "owner_occupied_pct": 84.0,
     "avg_commute_min": 30.5
+   },
+   "county_vote_2024": {
+    "dem_pct": 45.1,
+    "rep_pct": 54.2,
+    "total_votes": 185131,
+    "area": "St. Lucie County"
    },
    "must_haves": {
     "nearest_major_airport": "President Donald J Trump International (DJT)",
@@ -2116,6 +2446,12 @@
     "owner_occupied_pct": 77.2,
     "avg_commute_min": 29.9
    },
+   "county_vote_2024": {
+    "dem_pct": 35.5,
+    "rep_pct": 63.9,
+    "total_votes": 392532,
+    "area": "Lee County"
+   },
    "must_haves": {
     "nearest_major_airport": "Southwest Florida International (RSW)",
     "nearest_major_airport_miles": 17,
@@ -2153,6 +2489,12 @@
     "bachelors_or_higher_25plus": 51.3,
     "owner_occupied_pct": 40.6,
     "avg_commute_min": 19.1
+   },
+   "county_vote_2024": {
+    "dem_pct": 60.3,
+    "rep_pct": 38.5,
+    "total_votes": 156802,
+    "area": "Leon County"
    },
    "must_haves": {
     "nearest_major_airport": "Jacksonville International (JAX)",
@@ -2192,6 +2534,12 @@
     "owner_occupied_pct": 54.1,
     "avg_commute_min": 26.1
    },
+   "county_vote_2024": {
+    "dem_pct": 58.0,
+    "rep_pct": 41.0,
+    "total_votes": 874539,
+    "area": "Broward County"
+   },
    "must_haves": {
     "nearest_major_airport": "Fort Lauderdale/Hollywood International (FLL)",
     "nearest_major_airport_miles": 5,
@@ -2229,6 +2577,12 @@
     "bachelors_or_higher_25plus": 53.7,
     "owner_occupied_pct": 37.7,
     "avg_commute_min": 18.8
+   },
+   "county_vote_2024": {
+    "dem_pct": 59.7,
+    "rep_pct": 38.8,
+    "total_votes": 136548,
+    "area": "Alachua County"
    },
    "must_haves": {
     "nearest_major_airport": "Jacksonville International (JAX)",
@@ -2268,6 +2622,12 @@
     "owner_occupied_pct": 50.5,
     "avg_commute_min": 23.4
    },
+   "county_vote_2024": {
+    "dem_pct": 50.0,
+    "rep_pct": 49.2,
+    "total_votes": 745709,
+    "area": "Palm Beach County"
+   },
    "must_haves": {
     "nearest_major_airport": "President Donald J Trump International (DJT)",
     "nearest_major_airport_miles": 5,
@@ -2305,6 +2665,12 @@
     "bachelors_or_higher_25plus": 29.4,
     "owner_occupied_pct": 56.4,
     "avg_commute_min": 23.1
+   },
+   "county_vote_2024": {
+    "dem_pct": 39.2,
+    "rep_pct": 59.9,
+    "total_votes": 348931,
+    "area": "Polk County"
    },
    "must_haves": {
     "nearest_major_airport": "Tampa International (TPA)",
@@ -2344,6 +2710,12 @@
     "owner_occupied_pct": 65.7,
     "avg_commute_min": 21.2
    },
+   "county_vote_2024": {
+    "dem_pct": 50.0,
+    "rep_pct": 49.2,
+    "total_votes": 745709,
+    "area": "Palm Beach County"
+   },
    "must_haves": {
     "nearest_major_airport": "Fort Lauderdale/Hollywood International (FLL)",
     "nearest_major_airport_miles": 21,
@@ -2381,6 +2753,12 @@
     "bachelors_or_higher_25plus": 32.0,
     "owner_occupied_pct": 49.1,
     "avg_commute_min": 25.2
+   },
+   "county_vote_2024": {
+    "dem_pct": 35.5,
+    "rep_pct": 63.9,
+    "total_votes": 392532,
+    "area": "Lee County"
    },
    "must_haves": {
     "nearest_major_airport": "Southwest Florida International (RSW)",
@@ -2420,6 +2798,12 @@
     "owner_occupied_pct": 59.7,
     "avg_commute_min": 22.8
    },
+   "county_vote_2024": {
+    "dem_pct": 39.1,
+    "rep_pct": 59.9,
+    "total_votes": 361449,
+    "area": "Brevard County"
+   },
    "must_haves": {
     "nearest_major_airport": "Orlando International (MCO)",
     "nearest_major_airport_miles": 45,
@@ -2457,6 +2841,12 @@
     "bachelors_or_higher_25plus": 27.8,
     "owner_occupied_pct": 47.5,
     "avg_commute_min": 21.4
+   },
+   "county_vote_2024": {
+    "dem_pct": 38.7,
+    "rep_pct": 60.4,
+    "total_votes": 310498,
+    "area": "Volusia County"
    },
    "must_haves": {
     "nearest_major_airport": "Orlando International (MCO)",
@@ -2496,6 +2886,12 @@
     "owner_occupied_pct": 52.1,
     "avg_commute_min": 19.2
    },
+   "county_vote_2024": {
+    "dem_pct": 33.8,
+    "rep_pct": 65.5,
+    "total_votes": 214106,
+    "area": "Marion County"
+   },
    "must_haves": {
     "nearest_major_airport": "Orlando International (MCO)",
     "nearest_major_airport_miles": 73,
@@ -2533,6 +2929,12 @@
     "bachelors_or_higher_25plus": 41.8,
     "owner_occupied_pct": 57.5,
     "avg_commute_min": 20.7
+   },
+   "county_vote_2024": {
+    "dem_pct": 40.5,
+    "rep_pct": 58.7,
+    "total_votes": 277866,
+    "area": "Sarasota County"
    },
    "must_haves": {
     "nearest_major_airport": "Tampa International (TPA)",
@@ -2572,6 +2974,12 @@
     "owner_occupied_pct": 64.2,
     "avg_commute_min": 22.0
    },
+   "county_vote_2024": {
+    "dem_pct": 39.7,
+    "rep_pct": 59.2,
+    "total_votes": 162755,
+    "area": "Escambia County"
+   },
    "must_haves": {
     "nearest_major_airport": "Louis Armstrong New Orleans International (MSY)",
     "nearest_major_airport_miles": 186,
@@ -2609,6 +3017,12 @@
     "bachelors_or_higher_25plus": 65.2,
     "owner_occupied_pct": 66.2,
     "avg_commute_min": 22.0
+   },
+   "county_vote_2024": {
+    "dem_pct": 56.1,
+    "rep_pct": 42.5,
+    "total_votes": 607199,
+    "area": "Orange County"
    },
    "must_haves": {
     "nearest_major_airport": "Orlando International (MCO)",
@@ -2648,6 +3062,12 @@
     "owner_occupied_pct": 80.4,
     "avg_commute_min": 26.1
    },
+   "county_vote_2024": {
+    "dem_pct": 40.5,
+    "rep_pct": 58.7,
+    "total_votes": 277866,
+    "area": "Sarasota County"
+   },
    "must_haves": {
     "nearest_major_airport": "Southwest Florida International (RSW)",
     "nearest_major_airport_miles": 57,
@@ -2683,6 +3103,12 @@
     "bachelors_or_higher_25plus": 70.5,
     "owner_occupied_pct": 83.2,
     "avg_commute_min": 23.3
+   },
+   "county_vote_2024": {
+    "dem_pct": 33.9,
+    "rep_pct": 65.2,
+    "total_votes": 197457,
+    "area": "St. Johns County"
    },
    "must_haves": {
     "nearest_major_airport": "Jacksonville International (JAX)",
@@ -2723,6 +3149,12 @@
     "owner_occupied_pct": 49.2,
     "avg_commute_min": 14.8
    },
+   "county_vote_2024": {
+    "dem_pct": 40.5,
+    "rep_pct": 58.8,
+    "total_votes": 44328,
+    "area": "Monroe County"
+   },
    "must_haves": {
     "nearest_major_airport": "Miami International (MIA)",
     "nearest_major_airport_miles": 126,
@@ -2760,6 +3192,12 @@
     "bachelors_or_higher_25plus": 64.3,
     "owner_occupied_pct": 82.1,
     "avg_commute_min": 22.4
+   },
+   "county_vote_2024": {
+    "dem_pct": 33.1,
+    "rep_pct": 66.2,
+    "total_votes": 216370,
+    "area": "Collier County"
    },
    "must_haves": {
     "nearest_major_airport": "Southwest Florida International (RSW)",
@@ -2799,6 +3237,12 @@
     "owner_occupied_pct": 63.0,
     "avg_commute_min": 20.1
    },
+   "county_vote_2024": {
+    "dem_pct": 33.9,
+    "rep_pct": 65.2,
+    "total_votes": 197457,
+    "area": "St. Johns County"
+   },
    "must_haves": {
     "nearest_major_airport": "Jacksonville International (JAX)",
     "nearest_major_airport_miles": 47,
@@ -2834,6 +3278,12 @@
     "bachelors_or_higher_25plus": 42.8,
     "owner_occupied_pct": 93.3,
     "avg_commute_min": 21.2
+   },
+   "county_vote_2024": {
+    "dem_pct": 30.9,
+    "rep_pct": 68.6,
+    "total_votes": 105218,
+    "area": "Sumter County"
    },
    "must_haves": {
     "nearest_major_airport": "Orlando International (MCO)",
@@ -2873,6 +3323,12 @@
     "owner_occupied_pct": 46.4,
     "avg_commute_min": 26.5
    },
+   "county_vote_2024": {
+    "dem_pct": 71.9,
+    "rep_pct": 27.0,
+    "total_votes": 535238,
+    "area": "Fulton County"
+   },
    "must_haves": {
     "nearest_major_airport": "Hartsfield/Jackson Atlanta International (ATL)",
     "nearest_major_airport_miles": 9,
@@ -2910,6 +3366,12 @@
     "bachelors_or_higher_25plus": 24.7,
     "owner_occupied_pct": 50.8,
     "avg_commute_min": 21.1
+   },
+   "county_vote_2024": {
+    "dem_pct": 67.8,
+    "rep_pct": 31.7,
+    "total_votes": 83578,
+    "area": "Richmond County"
    },
    "must_haves": {
     "nearest_major_airport": "Charleston AFB/International (CHS)",
@@ -2949,6 +3411,12 @@
     "owner_occupied_pct": 51.4,
     "avg_commute_min": 22.2
    },
+   "county_vote_2024": {
+    "dem_pct": 61.0,
+    "rep_pct": 38.5,
+    "total_votes": 69181,
+    "area": "Bibb County"
+   },
    "must_haves": {
     "nearest_major_airport": "Hartsfield/Jackson Atlanta International (ATL)",
     "nearest_major_airport_miles": 71,
@@ -2986,6 +3454,12 @@
     "bachelors_or_higher_25plus": 33.3,
     "owner_occupied_pct": 45.4,
     "avg_commute_min": 20.7
+   },
+   "county_vote_2024": {
+    "dem_pct": 58.6,
+    "rep_pct": 40.6,
+    "total_votes": 141109,
+    "area": "Chatham County"
    },
    "must_haves": {
     "nearest_major_airport": "Charleston AFB/International (CHS)",
@@ -3025,6 +3499,12 @@
     "owner_occupied_pct": 40.7,
     "avg_commute_min": 20.6
    },
+   "county_vote_2024": {
+    "dem_pct": 68.6,
+    "rep_pct": 30.3,
+    "total_votes": 52887,
+    "area": "Clarke County"
+   },
    "must_haves": {
     "nearest_major_airport": "Hartsfield/Jackson Atlanta International (ATL)",
     "nearest_major_airport_miles": 64,
@@ -3062,6 +3542,12 @@
     "bachelors_or_higher_25plus": 70.7,
     "owner_occupied_pct": 65.1,
     "avg_commute_min": 26.3
+   },
+   "county_vote_2024": {
+    "dem_pct": 71.9,
+    "rep_pct": 27.0,
+    "total_votes": 535238,
+    "area": "Fulton County"
    },
    "must_haves": {
     "nearest_major_airport": "Hartsfield/Jackson Atlanta International (ATL)",
@@ -3101,6 +3587,12 @@
     "owner_occupied_pct": 63.9,
     "avg_commute_min": 25.9
    },
+   "county_vote_2024": {
+    "dem_pct": 81.9,
+    "rep_pct": 17.1,
+    "total_votes": 366008,
+    "area": "DeKalb County"
+   },
    "must_haves": {
     "nearest_major_airport": "Hartsfield/Jackson Atlanta International (ATL)",
     "nearest_major_airport_miles": 12,
@@ -3138,6 +3630,12 @@
     "bachelors_or_higher_25plus": 19.4,
     "owner_occupied_pct": 43.4,
     "avg_commute_min": null
+   },
+   "county_vote_2024": {
+    "dem_pct": 36.8,
+    "rep_pct": 62.8,
+    "total_votes": 43912,
+    "area": "Glynn County"
    },
    "must_haves": {
     "nearest_major_airport": "Jacksonville International (JAX)",
@@ -3177,6 +3675,12 @@
     "owner_occupied_pct": 58.8,
     "avg_commute_min": 21.0
    },
+   "county_vote_2024": {
+    "dem_pct": 18.8,
+    "rep_pct": 80.5,
+    "total_votes": 17808,
+    "area": "Lumpkin County"
+   },
    "must_haves": {
     "nearest_major_airport": "Hartsfield/Jackson Atlanta International (ATL)",
     "nearest_major_airport_miles": 67,
@@ -3214,6 +3718,12 @@
     "bachelors_or_higher_25plus": 24.0,
     "owner_occupied_pct": 33.8,
     "avg_commute_min": null
+   },
+   "county_vote_2024": {
+    "dem_pct": 17.4,
+    "rep_pct": 82.2,
+    "total_votes": 16096,
+    "area": "Fannin County"
    },
    "must_haves": {
     "nearest_major_airport": "Hartsfield/Jackson Atlanta International (ATL)",
@@ -3254,6 +3764,12 @@
     "owner_occupied_pct": 48.9,
     "avg_commute_min": 21.9
    },
+   "county_vote_2024": {
+    "dem_pct": 59.9,
+    "rep_pct": 38.3,
+    "total_votes": 340921,
+    "area": "Honolulu County"
+   },
    "must_haves": {
     "nearest_major_airport": "Daniel K Inouye International (HNL)",
     "nearest_major_airport_miles": 5,
@@ -3290,6 +3806,12 @@
     "owner_occupied_pct": 66.1,
     "avg_commute_min": 20.3
    },
+   "county_vote_2024": {
+    "dem_pct": 63.0,
+    "rep_pct": 34.7,
+    "total_votes": 82823,
+    "area": "Hawaii County"
+   },
    "must_haves": {
     "nearest_major_airport": "Kahului (OGG)",
     "nearest_major_airport_miles": 121,
@@ -3325,6 +3847,12 @@
     "bachelors_or_higher_25plus": 31.4,
     "owner_occupied_pct": 59.3,
     "avg_commute_min": 22.1
+   },
+   "county_vote_2024": {
+    "dem_pct": 61.9,
+    "rep_pct": 36.0,
+    "total_votes": 62893,
+    "area": "Maui County"
    },
    "must_haves": {
     "nearest_major_airport": "Kahului (OGG)",
@@ -3364,6 +3892,12 @@
     "owner_occupied_pct": 63.2,
     "avg_commute_min": 18.9
    },
+   "county_vote_2024": {
+    "dem_pct": 43.4,
+    "rep_pct": 53.8,
+    "total_votes": 267419,
+    "area": "Ada County"
+   },
    "must_haves": {
     "nearest_major_airport": "Boise Air Trml/Gowen Field (BOI)",
     "nearest_major_airport_miles": 2,
@@ -3401,6 +3935,12 @@
     "bachelors_or_higher_25plus": 44.2,
     "owner_occupied_pct": 74.6,
     "avg_commute_min": 22.4
+   },
+   "county_vote_2024": {
+    "dem_pct": 43.4,
+    "rep_pct": 53.8,
+    "total_votes": 267419,
+    "area": "Ada County"
    },
    "must_haves": {
     "nearest_major_airport": "Boise Air Trml/Gowen Field (BOI)",
@@ -3440,6 +3980,12 @@
     "owner_occupied_pct": 64.2,
     "avg_commute_min": 18.9
    },
+   "county_vote_2024": {
+    "dem_pct": 25.6,
+    "rep_pct": 71.0,
+    "total_votes": 56436,
+    "area": "Bonneville County"
+   },
    "must_haves": {
     "nearest_major_airport": "Salt Lake City International (SLC)",
     "nearest_major_airport_miles": 187,
@@ -3477,6 +4023,12 @@
     "bachelors_or_higher_25plus": 31.2,
     "owner_occupied_pct": 59.5,
     "avg_commute_min": 18.1
+   },
+   "county_vote_2024": {
+    "dem_pct": 22.9,
+    "rep_pct": 74.8,
+    "total_votes": 96365,
+    "area": "Kootenai County"
    },
    "must_haves": {
     "nearest_major_airport": "Seattle-Tacoma International (SEA)",
@@ -3516,6 +4068,12 @@
     "owner_occupied_pct": 64.1,
     "avg_commute_min": 15.7
    },
+   "county_vote_2024": {
+    "dem_pct": 24.2,
+    "rep_pct": 73.0,
+    "total_votes": 37383,
+    "area": "Twin Falls County"
+   },
    "must_haves": {
     "nearest_major_airport": "Boise Air Trml/Gowen Field (BOI)",
     "nearest_major_airport_miles": 113,
@@ -3553,6 +4111,12 @@
     "bachelors_or_higher_25plus": 36.6,
     "owner_occupied_pct": 57.5,
     "avg_commute_min": null
+   },
+   "county_vote_2024": {
+    "dem_pct": 25.7,
+    "rep_pct": 71.9,
+    "total_votes": 29710,
+    "area": "Bonner County"
    },
    "must_haves": {
     "nearest_major_airport": "Seattle-Tacoma International (SEA)",
@@ -3592,6 +4156,12 @@
     "owner_occupied_pct": 46.0,
     "avg_commute_min": 33.1
    },
+   "county_vote_2024": {
+    "dem_pct": 69.6,
+    "rep_pct": 28.1,
+    "total_votes": 2079239,
+    "area": "Cook County"
+   },
    "must_haves": {
     "nearest_major_airport": "Chicago Midway International (MDW)",
     "nearest_major_airport_miles": 5,
@@ -3629,6 +4199,12 @@
     "bachelors_or_higher_25plus": 72.5,
     "owner_occupied_pct": 74.8,
     "avg_commute_min": 30.5
+   },
+   "county_vote_2024": {
+    "dem_pct": 55.0,
+    "rep_pct": 41.9,
+    "total_votes": 456882,
+    "area": "DuPage County"
    },
    "must_haves": {
     "nearest_major_airport": "Chicago O'Hare International (ORD)",
@@ -3668,6 +4244,12 @@
     "owner_occupied_pct": 64.3,
     "avg_commute_min": 17.4
    },
+   "county_vote_2024": {
+    "dem_pct": 46.5,
+    "rep_pct": 51.4,
+    "total_votes": 99171,
+    "area": "Sangamon County"
+   },
    "must_haves": {
     "nearest_major_airport": "St Louis Lambert International (STL)",
     "nearest_major_airport_miles": 82,
@@ -3705,6 +4287,12 @@
     "bachelors_or_higher_25plus": 52.7,
     "owner_occupied_pct": 43.8,
     "avg_commute_min": 14.9
+   },
+   "county_vote_2024": {
+    "dem_pct": 60.6,
+    "rep_pct": 36.8,
+    "total_votes": 89581,
+    "area": "Champaign County"
    },
    "must_haves": {
     "nearest_major_airport": "Indianapolis International (IND)",
@@ -3744,6 +4332,12 @@
     "owner_occupied_pct": 56.2,
     "avg_commute_min": 27.5
    },
+   "county_vote_2024": {
+    "dem_pct": 69.6,
+    "rep_pct": 28.1,
+    "total_votes": 2079239,
+    "area": "Cook County"
+   },
    "must_haves": {
     "nearest_major_airport": "Chicago O'Hare International (ORD)",
     "nearest_major_airport_miles": 12,
@@ -3781,6 +4375,12 @@
     "bachelors_or_higher_25plus": 36.3,
     "owner_occupied_pct": 56.0,
     "avg_commute_min": null
+   },
+   "county_vote_2024": {
+    "dem_pct": 40.7,
+    "rep_pct": 57.5,
+    "total_votes": 12414,
+    "area": "Jo Daviess County"
    },
    "must_haves": {
     "nearest_major_airport": "Chicago O'Hare International (ORD)",
@@ -3820,6 +4420,12 @@
     "owner_occupied_pct": 56.0,
     "avg_commute_min": 24.6
    },
+   "county_vote_2024": {
+    "dem_pct": 62.9,
+    "rep_pct": 35.3,
+    "total_votes": 352540,
+    "area": "Marion County"
+   },
    "must_haves": {
     "nearest_major_airport": "Indianapolis International (IND)",
     "nearest_major_airport_miles": 9,
@@ -3857,6 +4463,12 @@
     "bachelors_or_higher_25plus": 29.0,
     "owner_occupied_pct": 61.9,
     "avg_commute_min": 21.5
+   },
+   "county_vote_2024": {
+    "dem_pct": 42.9,
+    "rep_pct": 55.3,
+    "total_votes": 163163,
+    "area": "Allen County"
    },
    "must_haves": {
     "nearest_major_airport": "Indianapolis International (IND)",
@@ -3896,6 +4508,12 @@
     "owner_occupied_pct": 76.2,
     "avg_commute_min": 26.7
    },
+   "county_vote_2024": {
+    "dem_pct": 45.9,
+    "rep_pct": 52.0,
+    "total_votes": 196727,
+    "area": "Hamilton County"
+   },
    "must_haves": {
     "nearest_major_airport": "Indianapolis International (IND)",
     "nearest_major_airport_miles": 24,
@@ -3933,6 +4551,12 @@
     "bachelors_or_higher_25plus": 74.4,
     "owner_occupied_pct": 74.3,
     "avg_commute_min": 24.6
+   },
+   "county_vote_2024": {
+    "dem_pct": 45.9,
+    "rep_pct": 52.0,
+    "total_votes": 196727,
+    "area": "Hamilton County"
    },
    "must_haves": {
     "nearest_major_airport": "Indianapolis International (IND)",
@@ -3972,6 +4596,12 @@
     "owner_occupied_pct": 34.7,
     "avg_commute_min": 17.5
    },
+   "county_vote_2024": {
+    "dem_pct": 62.8,
+    "rep_pct": 35.4,
+    "total_votes": 59256,
+    "area": "Monroe County"
+   },
    "must_haves": {
     "nearest_major_airport": "Indianapolis International (IND)",
     "nearest_major_airport_miles": 40,
@@ -4009,6 +4639,12 @@
     "bachelors_or_higher_25plus": 29.7,
     "owner_occupied_pct": 60.5,
     "avg_commute_min": 19.5
+   },
+   "county_vote_2024": {
+    "dem_pct": 54.3,
+    "rep_pct": 43.5,
+    "total_votes": 258067,
+    "area": "Polk County"
    },
    "must_haves": {
     "nearest_major_airport": "Eppley Airfield (OMA)",
@@ -4048,6 +4684,12 @@
     "owner_occupied_pct": 68.5,
     "avg_commute_min": 18.6
    },
+   "county_vote_2024": {
+    "dem_pct": 53.6,
+    "rep_pct": 43.8,
+    "total_votes": 123750,
+    "area": "Linn County"
+   },
    "must_haves": {
     "nearest_major_airport": "Chicago O'Hare International (ORD)",
     "nearest_major_airport_miles": 194,
@@ -4085,6 +4727,12 @@
     "bachelors_or_higher_25plus": 60.5,
     "owner_occupied_pct": 47.2,
     "avg_commute_min": 17.3
+   },
+   "county_vote_2024": {
+    "dem_pct": 67.6,
+    "rep_pct": 29.9,
+    "total_votes": 87107,
+    "area": "Johnson County"
    },
    "must_haves": {
     "nearest_major_airport": "Chicago O'Hare International (ORD)",
@@ -4124,6 +4772,12 @@
     "owner_occupied_pct": 42.1,
     "avg_commute_min": 15.6
    },
+   "county_vote_2024": {
+    "dem_pct": 53.7,
+    "rep_pct": 43.5,
+    "total_votes": 49818,
+    "area": "Story County"
+   },
    "must_haves": {
     "nearest_major_airport": "Eppley Airfield (OMA)",
     "nearest_major_airport_miles": 128,
@@ -4161,6 +4815,12 @@
     "bachelors_or_higher_25plus": 31.1,
     "owner_occupied_pct": 58.9,
     "avg_commute_min": 18.4
+   },
+   "county_vote_2024": {
+    "dem_pct": 42.3,
+    "rep_pct": 56.1,
+    "total_votes": 214152,
+    "area": "Sedgwick County"
    },
    "must_haves": {
     "nearest_major_airport": "Kansas City International (MCI)",
@@ -4200,6 +4860,12 @@
     "owner_occupied_pct": 60.5,
     "avg_commute_min": 19.7
    },
+   "county_vote_2024": {
+    "dem_pct": 53.4,
+    "rep_pct": 44.9,
+    "total_votes": 343780,
+    "area": "Johnson County"
+   },
    "must_haves": {
     "nearest_major_airport": "Kansas City International (MCI)",
     "nearest_major_airport_miles": 29,
@@ -4237,6 +4903,12 @@
     "bachelors_or_higher_25plus": 55.8,
     "owner_occupied_pct": 43.6,
     "avg_commute_min": 19.8
+   },
+   "county_vote_2024": {
+    "dem_pct": 68.2,
+    "rep_pct": 30.2,
+    "total_votes": 58041,
+    "area": "Douglas County"
    },
    "must_haves": {
     "nearest_major_airport": "Kansas City International (MCI)",
@@ -4276,6 +4948,12 @@
     "owner_occupied_pct": 43.5,
     "avg_commute_min": 17.3
    },
+   "county_vote_2024": {
+    "dem_pct": 49.6,
+    "rep_pct": 47.8,
+    "total_votes": 24313,
+    "area": "Riley County"
+   },
    "must_haves": {
     "nearest_major_airport": "Kansas City International (MCI)",
     "nearest_major_airport_miles": 102,
@@ -4313,6 +4991,12 @@
     "bachelors_or_higher_25plus": 33.8,
     "owner_occupied_pct": 60.7,
     "avg_commute_min": 22.5
+   },
+   "county_vote_2024": {
+    "dem_pct": 57.3,
+    "rep_pct": 40.8,
+    "total_votes": 354094,
+    "area": "Jefferson County"
    },
    "must_haves": {
     "nearest_major_airport": "Cincinnati/Northern Kentucky International (CVG)",
@@ -4352,6 +5036,12 @@
     "owner_occupied_pct": 53.8,
     "avg_commute_min": 20.9
    },
+   "county_vote_2024": {
+    "dem_pct": 57.9,
+    "rep_pct": 39.8,
+    "total_votes": 143935,
+    "area": "Fayette County"
+   },
    "must_haves": {
     "nearest_major_airport": "Cincinnati/Northern Kentucky International (CVG)",
     "nearest_major_airport_miles": 71,
@@ -4389,6 +5079,12 @@
     "bachelors_or_higher_25plus": 31.2,
     "owner_occupied_pct": 36.6,
     "avg_commute_min": 17.8
+   },
+   "county_vote_2024": {
+    "dem_pct": 37.0,
+    "rep_pct": 61.3,
+    "total_votes": 56891,
+    "area": "Warren County"
    },
    "must_haves": {
     "nearest_major_airport": "Nashville International (BNA)",
@@ -4428,6 +5124,12 @@
     "owner_occupied_pct": 51.8,
     "avg_commute_min": 21.8
    },
+   "county_vote_2024": {
+    "dem_pct": 38.1,
+    "rep_pct": 59.8,
+    "total_votes": 80948,
+    "area": "Kenton County"
+   },
    "must_haves": {
     "nearest_major_airport": "Cincinnati/Northern Kentucky International (CVG)",
     "nearest_major_airport_miles": 8,
@@ -4465,6 +5167,12 @@
     "bachelors_or_higher_25plus": 28.8,
     "owner_occupied_pct": 55.0,
     "avg_commute_min": 15.7
+   },
+   "county_vote_2024": {
+    "dem_pct": 31.9,
+    "rep_pct": 66.8,
+    "total_votes": 31947,
+    "area": "McCracken County"
    },
    "must_haves": {
     "nearest_major_airport": "Nashville International (BNA)",
@@ -4504,6 +5212,12 @@
     "owner_occupied_pct": 51.2,
     "avg_commute_min": 22.6
    },
+   "county_vote_2024": {
+    "dem_pct": 82.2,
+    "rep_pct": 15.2,
+    "total_votes": 159130,
+    "area": "Orleans Parish"
+   },
    "must_haves": {
     "nearest_major_airport": "Louis Armstrong New Orleans International (MSY)",
     "nearest_major_airport_miles": 20,
@@ -4541,6 +5255,12 @@
     "bachelors_or_higher_25plus": 36.6,
     "owner_occupied_pct": 47.8,
     "avg_commute_min": 21.0
+   },
+   "county_vote_2024": {
+    "dem_pct": 54.5,
+    "rep_pct": 43.4,
+    "total_votes": 190643,
+    "area": "East Baton Rouge Parish"
    },
    "must_haves": {
     "nearest_major_airport": "Louis Armstrong New Orleans International (MSY)",
@@ -4580,6 +5300,12 @@
     "owner_occupied_pct": 53.3,
     "avg_commute_min": 18.8
    },
+   "county_vote_2024": {
+    "dem_pct": 51.6,
+    "rep_pct": 47.0,
+    "total_votes": 94699,
+    "area": "Caddo Parish"
+   },
    "must_haves": {
     "nearest_major_airport": "Dallas Love Field (DAL)",
     "nearest_major_airport_miles": 180,
@@ -4617,6 +5343,12 @@
     "bachelors_or_higher_25plus": 41.1,
     "owner_occupied_pct": 53.1,
     "avg_commute_min": 20.0
+   },
+   "county_vote_2024": {
+    "dem_pct": 33.5,
+    "rep_pct": 64.8,
+    "total_votes": 111086,
+    "area": "Lafayette Parish"
    },
    "must_haves": {
     "nearest_major_airport": "Louis Armstrong New Orleans International (MSY)",
@@ -4656,6 +5388,12 @@
     "owner_occupied_pct": 46.9,
     "avg_commute_min": 19.4
    },
+   "county_vote_2024": {
+    "dem_pct": 66.4,
+    "rep_pct": 31.1,
+    "total_votes": 192656,
+    "area": "Cumberland County"
+   },
    "must_haves": {
     "nearest_major_airport": "General Edward Lawrence Logan International (BOS)",
     "nearest_major_airport_miles": 97,
@@ -4693,6 +5431,12 @@
     "bachelors_or_higher_25plus": 35.1,
     "owner_occupied_pct": 47.2,
     "avg_commute_min": 16.6
+   },
+   "county_vote_2024": {
+    "dem_pct": 43.6,
+    "rep_pct": 54.5,
+    "total_votes": 87073,
+    "area": "Penobscot County"
    },
    "must_haves": {
     "nearest_major_airport": "General Edward Lawrence Logan International (BOS)",
@@ -4732,6 +5476,12 @@
     "owner_occupied_pct": 64.3,
     "avg_commute_min": 24.0
    },
+   "county_vote_2024": {
+    "dem_pct": 57.2,
+    "rep_pct": 40.6,
+    "total_votes": 24456,
+    "area": "Sagadahoc County"
+   },
    "must_haves": {
     "nearest_major_airport": "General Edward Lawrence Logan International (BOS)",
     "nearest_major_airport_miles": 123,
@@ -4770,6 +5520,12 @@
     "owner_occupied_pct": 62.0,
     "avg_commute_min": null
    },
+   "county_vote_2024": {
+    "dem_pct": 58.2,
+    "rep_pct": 39.6,
+    "total_votes": 25893,
+    "area": "Knox County"
+   },
    "must_haves": {
     "nearest_major_airport": "General Edward Lawrence Logan International (BOS)",
     "nearest_major_airport_miles": 154,
@@ -4806,6 +5562,12 @@
     "bachelors_or_higher_25plus": 41.3,
     "owner_occupied_pct": 82.9,
     "avg_commute_min": null
+   },
+   "county_vote_2024": {
+    "dem_pct": 42.7,
+    "rep_pct": 55.6,
+    "total_votes": 34590,
+    "area": "Oxford County"
    },
    "must_haves": {
     "nearest_major_airport": "General Edward Lawrence Logan International (BOS)",
@@ -4846,6 +5608,12 @@
     "owner_occupied_pct": 47.5,
     "avg_commute_min": 29.1
    },
+   "county_vote_2024": {
+    "dem_pct": 84.6,
+    "rep_pct": 12.1,
+    "total_votes": 230754,
+    "area": "Baltimore (independent city)"
+   },
    "must_haves": {
     "nearest_major_airport": "Baltimore/Washington International Thurgood Marshall (BWI)",
     "nearest_major_airport_miles": 9,
@@ -4883,6 +5651,12 @@
     "bachelors_or_higher_25plus": 43.2,
     "owner_occupied_pct": 58.8,
     "avg_commute_min": 30.0
+   },
+   "county_vote_2024": {
+    "dem_pct": 52.8,
+    "rep_pct": 44.0,
+    "total_votes": 156114,
+    "area": "Frederick County"
    },
    "must_haves": {
     "nearest_major_airport": "Washington Dulles International (IAD)",
@@ -4922,6 +5696,12 @@
     "owner_occupied_pct": 62.0,
     "avg_commute_min": 29.5
    },
+   "county_vote_2024": {
+    "dem_pct": 55.2,
+    "rep_pct": 41.4,
+    "total_votes": 311572,
+    "area": "Anne Arundel County"
+   },
    "must_haves": {
     "nearest_major_airport": "Baltimore/Washington International Thurgood Marshall (BWI)",
     "nearest_major_airport_miles": 17,
@@ -4959,6 +5739,12 @@
     "bachelors_or_higher_25plus": 41.7,
     "owner_occupied_pct": 74.2,
     "avg_commute_min": 19.6
+   },
+   "county_vote_2024": {
+    "dem_pct": 37.8,
+    "rep_pct": 59.7,
+    "total_votes": 32881,
+    "area": "Worcester County"
    },
    "must_haves": {
     "nearest_major_airport": "Baltimore/Washington International Thurgood Marshall (BWI)",
@@ -4998,6 +5784,12 @@
     "owner_occupied_pct": 35.7,
     "avg_commute_min": 30.3
    },
+   "county_vote_2024": {
+    "dem_pct": 74.3,
+    "rep_pct": 22.2,
+    "total_votes": 299193,
+    "area": "Suffolk County"
+   },
    "must_haves": {
     "nearest_major_airport": "General Edward Lawrence Logan International (BOS)",
     "nearest_major_airport_miles": 2,
@@ -5035,6 +5827,12 @@
     "bachelors_or_higher_25plus": 35.2,
     "owner_occupied_pct": 42.8,
     "avg_commute_min": 24.1
+   },
+   "county_vote_2024": {
+    "dem_pct": 53.6,
+    "rep_pct": 43.7,
+    "total_votes": 420841,
+    "area": "Worcester County"
    },
    "must_haves": {
     "nearest_major_airport": "General Edward Lawrence Logan International (BOS)",
@@ -5074,6 +5872,12 @@
     "owner_occupied_pct": 33.5,
     "avg_commute_min": 25.8
    },
+   "county_vote_2024": {
+    "dem_pct": 68.0,
+    "rep_pct": 28.9,
+    "total_votes": 814832,
+    "area": "Middlesex County"
+   },
    "must_haves": {
     "nearest_major_airport": "General Edward Lawrence Logan International (BOS)",
     "nearest_major_airport_miles": 6,
@@ -5110,6 +5914,12 @@
     "bachelors_or_higher_25plus": 46.5,
     "owner_occupied_pct": 79.0,
     "avg_commute_min": 31.3
+   },
+   "county_vote_2024": {
+    "dem_pct": 53.3,
+    "rep_pct": 44.5,
+    "total_votes": 300129,
+    "area": "Plymouth County"
    },
    "must_haves": {
     "nearest_major_airport": "General Edward Lawrence Logan International (BOS)",
@@ -5148,6 +5958,12 @@
     "owner_occupied_pct": 75.7,
     "avg_commute_min": 24.8
    },
+   "county_vote_2024": {
+    "dem_pct": 59.2,
+    "rep_pct": 38.6,
+    "total_votes": 148785,
+    "area": "Barnstable County"
+   },
    "must_haves": {
     "nearest_major_airport": "General Edward Lawrence Logan International (BOS)",
     "nearest_major_airport_miles": 59,
@@ -5185,6 +6001,12 @@
     "bachelors_or_higher_25plus": 51.8,
     "owner_occupied_pct": 81.6,
     "avg_commute_min": 24.3
+   },
+   "county_vote_2024": {
+    "dem_pct": 59.2,
+    "rep_pct": 38.6,
+    "total_votes": 148785,
+    "area": "Barnstable County"
    },
    "must_haves": {
     "nearest_major_airport": "General Edward Lawrence Logan International (BOS)",
@@ -5225,6 +6047,12 @@
     "owner_occupied_pct": 57.3,
     "avg_commute_min": 21.4
    },
+   "county_vote_2024": {
+    "dem_pct": 69.2,
+    "rep_pct": 27.5,
+    "total_votes": 84720,
+    "area": "Hampshire County"
+   },
    "must_haves": {
     "nearest_major_airport": "Bradley International (BDL)",
     "nearest_major_airport_miles": 27,
@@ -5261,6 +6089,12 @@
     "bachelors_or_higher_25plus": 51.9,
     "owner_occupied_pct": 82.1,
     "avg_commute_min": null
+   },
+   "county_vote_2024": {
+    "dem_pct": 74.8,
+    "rep_pct": 22.5,
+    "total_votes": 12209,
+    "area": "Dukes County"
    },
    "must_haves": {
     "nearest_major_airport": "General Edward Lawrence Logan International (BOS)",
@@ -5310,6 +6144,12 @@
     "owner_occupied_pct": 50.3,
     "avg_commute_min": 24.8
    },
+   "county_vote_2024": {
+    "dem_pct": 62.7,
+    "rep_pct": 33.7,
+    "total_votes": 856690,
+    "area": "Wayne County"
+   },
    "must_haves": {
     "nearest_major_airport": "Detroit Metro Wayne County (DTW)",
     "nearest_major_airport_miles": 17,
@@ -5347,6 +6187,12 @@
     "bachelors_or_higher_25plus": 41.6,
     "owner_occupied_pct": 54.0,
     "avg_commute_min": 19.0
+   },
+   "county_vote_2024": {
+    "dem_pct": 51.8,
+    "rep_pct": 46.4,
+    "total_votes": 371947,
+    "area": "Kent County"
    },
    "must_haves": {
     "nearest_major_airport": "General Mitchell International (MKE)",
@@ -5386,6 +6232,12 @@
     "owner_occupied_pct": 45.5,
     "avg_commute_min": 20.0
    },
+   "county_vote_2024": {
+    "dem_pct": 70.9,
+    "rep_pct": 26.6,
+    "total_votes": 221542,
+    "area": "Washtenaw County"
+   },
    "must_haves": {
     "nearest_major_airport": "Detroit Metro Wayne County (DTW)",
     "nearest_major_airport_miles": 20,
@@ -5423,6 +6275,12 @@
     "bachelors_or_higher_25plus": 38.5,
     "owner_occupied_pct": 42.3,
     "avg_commute_min": 18.5
+   },
+   "county_vote_2024": {
+    "dem_pct": 58.0,
+    "rep_pct": 40.3,
+    "total_votes": 145710,
+    "area": "Kalamazoo County"
    },
    "must_haves": {
     "nearest_major_airport": "Detroit Metro Wayne County (DTW)",
@@ -5462,6 +6320,12 @@
     "owner_occupied_pct": 63.7,
     "avg_commute_min": 17.2
    },
+   "county_vote_2024": {
+    "dem_pct": 48.3,
+    "rep_pct": 50.1,
+    "total_votes": 62772,
+    "area": "Grand Traverse County"
+   },
    "must_haves": {
     "nearest_major_airport": "General Mitchell International (MKE)",
     "nearest_major_airport_miles": 169,
@@ -5499,6 +6363,12 @@
     "bachelors_or_higher_25plus": 55.5,
     "owner_occupied_pct": 47.7,
     "avg_commute_min": 22.0
+   },
+   "county_vote_2024": {
+    "dem_pct": 69.8,
+    "rep_pct": 27.4,
+    "total_votes": 720173,
+    "area": "Hennepin County"
    },
    "must_haves": {
     "nearest_major_airport": "Minneapolis-St Paul International/Wold-Chamberlain (MSP)",
@@ -5538,6 +6408,12 @@
     "owner_occupied_pct": 52.9,
     "avg_commute_min": 21.1
    },
+   "county_vote_2024": {
+    "dem_pct": 70.2,
+    "rep_pct": 27.1,
+    "total_votes": 278025,
+    "area": "Ramsey County"
+   },
    "must_haves": {
     "nearest_major_airport": "Minneapolis-St Paul International/Wold-Chamberlain (MSP)",
     "nearest_major_airport_miles": 7,
@@ -5575,6 +6451,12 @@
     "bachelors_or_higher_25plus": 50.9,
     "owner_occupied_pct": 65.1,
     "avg_commute_min": 17.4
+   },
+   "county_vote_2024": {
+    "dem_pct": 54.0,
+    "rep_pct": 43.4,
+    "total_votes": 90924,
+    "area": "Olmsted County"
    },
    "must_haves": {
     "nearest_major_airport": "Minneapolis-St Paul International/Wold-Chamberlain (MSP)",
@@ -5614,6 +6496,12 @@
     "owner_occupied_pct": 59.4,
     "avg_commute_min": 17.3
    },
+   "county_vote_2024": {
+    "dem_pct": 55.7,
+    "rep_pct": 42.1,
+    "total_votes": 119009,
+    "area": "St. Louis County"
+   },
    "must_haves": {
     "nearest_major_airport": "Minneapolis-St Paul International/Wold-Chamberlain (MSP)",
     "nearest_major_airport_miles": 141,
@@ -5651,6 +6539,12 @@
     "bachelors_or_higher_25plus": 28.8,
     "owner_occupied_pct": 48.6,
     "avg_commute_min": 19.9
+   },
+   "county_vote_2024": {
+    "dem_pct": 72.4,
+    "rep_pct": 26.3,
+    "total_votes": 86830,
+    "area": "Hinds County"
    },
    "must_haves": {
     "nearest_major_airport": "Louis Armstrong New Orleans International (MSY)",
@@ -5690,6 +6584,12 @@
     "owner_occupied_pct": 37.2,
     "avg_commute_min": 17.4
    },
+   "county_vote_2024": {
+    "dem_pct": 40.3,
+    "rep_pct": 58.2,
+    "total_votes": 28466,
+    "area": "Forrest County"
+   },
    "must_haves": {
     "nearest_major_airport": "Louis Armstrong New Orleans International (MSY)",
     "nearest_major_airport_miles": 107,
@@ -5727,6 +6627,12 @@
     "bachelors_or_higher_25plus": 57.5,
     "owner_occupied_pct": 43.2,
     "avg_commute_min": 23.5
+   },
+   "county_vote_2024": {
+    "dem_pct": 38.3,
+    "rep_pct": 60.0,
+    "total_votes": 23409,
+    "area": "Lafayette County"
    },
    "must_haves": {
     "nearest_major_airport": "Nashville International (BNA)",
@@ -5766,6 +6672,12 @@
     "owner_occupied_pct": 68.7,
     "avg_commute_min": 26.3
    },
+   "county_vote_2024": {
+    "dem_pct": 29.5,
+    "rep_pct": 69.4,
+    "total_votes": 52410,
+    "area": "Jackson County"
+   },
    "must_haves": {
     "nearest_major_airport": "Louis Armstrong New Orleans International (MSY)",
     "nearest_major_airport_miles": 93,
@@ -5803,6 +6715,12 @@
     "bachelors_or_higher_25plus": 38.4,
     "owner_occupied_pct": 55.4,
     "avg_commute_min": 21.7
+   },
+   "county_vote_2024": {
+    "dem_pct": 47.2,
+    "rep_pct": 51.3,
+    "total_votes": 193729,
+    "area": "Jackson County"
    },
    "must_haves": {
     "nearest_major_airport": "Kansas City International (MCI)",
@@ -5842,6 +6760,12 @@
     "owner_occupied_pct": 45.3,
     "avg_commute_min": 22.1
    },
+   "county_vote_2024": {
+    "dem_pct": 81.2,
+    "rep_pct": 16.6,
+    "total_votes": 116271,
+    "area": "St. Louis (independent city)"
+   },
    "must_haves": {
     "nearest_major_airport": "St Louis Lambert International (STL)",
     "nearest_major_airport_miles": 10,
@@ -5879,6 +6803,12 @@
     "bachelors_or_higher_25plus": 31.4,
     "owner_occupied_pct": 43.9,
     "avg_commute_min": 17.6
+   },
+   "county_vote_2024": {
+    "dem_pct": 38.9,
+    "rep_pct": 59.7,
+    "total_votes": 144037,
+    "area": "Greene County"
    },
    "must_haves": {
     "nearest_major_airport": "Kansas City International (MCI)",
@@ -5918,6 +6848,12 @@
     "owner_occupied_pct": 48.7,
     "avg_commute_min": 16.4
    },
+   "county_vote_2024": {
+    "dem_pct": 53.8,
+    "rep_pct": 44.0,
+    "total_votes": 90110,
+    "area": "Boone County"
+   },
    "must_haves": {
     "nearest_major_airport": "St Louis Lambert International (STL)",
     "nearest_major_airport_miles": 106,
@@ -5955,6 +6891,12 @@
     "bachelors_or_higher_25plus": 27.6,
     "owner_occupied_pct": 48.3,
     "avg_commute_min": 17.5
+   },
+   "county_vote_2024": {
+    "dem_pct": 19.9,
+    "rep_pct": 79.2,
+    "total_votes": 26824,
+    "area": "Taney County"
    },
    "must_haves": {
     "nearest_major_airport": "Kansas City International (MCI)",
@@ -5994,6 +6936,12 @@
     "owner_occupied_pct": 64.8,
     "avg_commute_min": 16.5
    },
+   "county_vote_2024": {
+    "dem_pct": 34.9,
+    "rep_pct": 62.0,
+    "total_votes": 81391,
+    "area": "Yellowstone County"
+   },
    "must_haves": {
     "nearest_major_airport": "Salt Lake City International (SLC)",
     "nearest_major_airport_miles": 386,
@@ -6031,6 +6979,12 @@
     "bachelors_or_higher_25plus": 53.0,
     "owner_occupied_pct": 47.0,
     "avg_commute_min": 15.8
+   },
+   "county_vote_2024": {
+    "dem_pct": 59.0,
+    "rep_pct": 37.5,
+    "total_votes": 72773,
+    "area": "Missoula County"
    },
    "must_haves": {
     "nearest_major_airport": "Boise Air Trml/Gowen Field (BOI)",
@@ -6070,6 +7024,12 @@
     "owner_occupied_pct": 44.7,
     "avg_commute_min": 15.5
    },
+   "county_vote_2024": {
+    "dem_pct": 50.0,
+    "rep_pct": 46.8,
+    "total_votes": 69897,
+    "area": "Gallatin County"
+   },
    "must_haves": {
     "nearest_major_airport": "Boise Air Trml/Gowen Field (BOI)",
     "nearest_major_airport_miles": 293,
@@ -6107,6 +7067,12 @@
     "bachelors_or_higher_25plus": 56.8,
     "owner_occupied_pct": 61.7,
     "avg_commute_min": null
+   },
+   "county_vote_2024": {
+    "dem_pct": 31.8,
+    "rep_pct": 65.6,
+    "total_votes": 63140,
+    "area": "Flathead County"
    },
    "must_haves": {
     "nearest_major_airport": "Boise Air Trml/Gowen Field (BOI)",
@@ -6146,6 +7112,12 @@
     "owner_occupied_pct": 57.4,
     "avg_commute_min": 19.6
    },
+   "county_vote_2024": {
+    "dem_pct": 54.4,
+    "rep_pct": 44.2,
+    "total_votes": 273403,
+    "area": "Douglas County"
+   },
    "must_haves": {
     "nearest_major_airport": "Eppley Airfield (OMA)",
     "nearest_major_airport_miles": 9,
@@ -6183,6 +7155,12 @@
     "bachelors_or_higher_25plus": 41.8,
     "owner_occupied_pct": 56.1,
     "avg_commute_min": 18.4
+   },
+   "county_vote_2024": {
+    "dem_pct": 51.4,
+    "rep_pct": 47.1,
+    "total_votes": 157633,
+    "area": "Lancaster County"
    },
    "must_haves": {
     "nearest_major_airport": "Eppley Airfield (OMA)",
@@ -6222,6 +7200,12 @@
     "owner_occupied_pct": 60.6,
     "avg_commute_min": 13.9
    },
+   "county_vote_2024": {
+    "dem_pct": 26.9,
+    "rep_pct": 71.8,
+    "total_votes": 23759,
+    "area": "Buffalo County"
+   },
    "must_haves": {
     "nearest_major_airport": "Eppley Airfield (OMA)",
     "nearest_major_airport_miles": 171,
@@ -6259,6 +7243,12 @@
     "bachelors_or_higher_25plus": 27.7,
     "owner_occupied_pct": 56.6,
     "avg_commute_min": 25.7
+   },
+   "county_vote_2024": {
+    "dem_pct": 50.4,
+    "rep_pct": 47.8,
+    "total_votes": 1031223,
+    "area": "Clark County"
    },
    "must_haves": {
     "nearest_major_airport": "Harry Reid International (LAS)",
@@ -6298,6 +7288,12 @@
     "owner_occupied_pct": 66.1,
     "avg_commute_min": 24.3
    },
+   "county_vote_2024": {
+    "dem_pct": 50.4,
+    "rep_pct": 47.8,
+    "total_votes": 1031223,
+    "area": "Clark County"
+   },
    "must_haves": {
     "nearest_major_airport": "Harry Reid International (LAS)",
     "nearest_major_airport_miles": 9,
@@ -6335,6 +7331,12 @@
     "bachelors_or_higher_25plus": 36.8,
     "owner_occupied_pct": 49.8,
     "avg_commute_min": 20.3
+   },
+   "county_vote_2024": {
+    "dem_pct": 49.3,
+    "rep_pct": 48.3,
+    "total_votes": 263734,
+    "area": "Washoe County"
    },
    "must_haves": {
     "nearest_major_airport": "Sacramento International (SMF)",
@@ -6374,6 +7376,12 @@
     "owner_occupied_pct": 62.3,
     "avg_commute_min": 20.5
    },
+   "county_vote_2024": {
+    "dem_pct": 43.1,
+    "rep_pct": 54.3,
+    "total_votes": 31068,
+    "area": "Carson City (independent city)"
+   },
    "must_haves": {
     "nearest_major_airport": "Sacramento International (SMF)",
     "nearest_major_airport_miles": 104,
@@ -6411,6 +7419,12 @@
     "bachelors_or_higher_25plus": 31.1,
     "owner_occupied_pct": 77.9,
     "avg_commute_min": 23.2
+   },
+   "county_vote_2024": {
+    "dem_pct": 50.4,
+    "rep_pct": 47.8,
+    "total_votes": 1031223,
+    "area": "Clark County"
    },
    "must_haves": {
     "nearest_major_airport": "Harry Reid International (LAS)",
@@ -6450,6 +7464,12 @@
     "owner_occupied_pct": 48.7,
     "avg_commute_min": 23.9
    },
+   "county_vote_2024": {
+    "dem_pct": 50.7,
+    "rep_pct": 47.8,
+    "total_votes": 234440,
+    "area": "Hillsborough County"
+   },
    "must_haves": {
     "nearest_major_airport": "General Edward Lawrence Logan International (BOS)",
     "nearest_major_airport_miles": 48,
@@ -6487,6 +7507,12 @@
     "bachelors_or_higher_25plus": 41.2,
     "owner_occupied_pct": 55.8,
     "avg_commute_min": 26.0
+   },
+   "county_vote_2024": {
+    "dem_pct": 50.7,
+    "rep_pct": 47.8,
+    "total_votes": 234440,
+    "area": "Hillsborough County"
    },
    "must_haves": {
     "nearest_major_airport": "General Edward Lawrence Logan International (BOS)",
@@ -6526,6 +7552,12 @@
     "owner_occupied_pct": 56.8,
     "avg_commute_min": 23.0
    },
+   "county_vote_2024": {
+    "dem_pct": 51.8,
+    "rep_pct": 46.6,
+    "total_votes": 92978,
+    "area": "Merrimack County"
+   },
    "must_haves": {
     "nearest_major_airport": "General Edward Lawrence Logan International (BOS)",
     "nearest_major_airport_miles": 66,
@@ -6564,6 +7596,12 @@
     "owner_occupied_pct": 51.9,
     "avg_commute_min": 22.2
    },
+   "county_vote_2024": {
+    "dem_pct": 48.1,
+    "rep_pct": 50.5,
+    "total_votes": 202922,
+    "area": "Rockingham County"
+   },
    "must_haves": {
     "nearest_major_airport": "General Edward Lawrence Logan International (BOS)",
     "nearest_major_airport_miles": 50,
@@ -6600,6 +7638,12 @@
     "bachelors_or_higher_25plus": 61.5,
     "owner_occupied_pct": 85.5,
     "avg_commute_min": 28.9
+   },
+   "county_vote_2024": {
+    "dem_pct": 48.1,
+    "rep_pct": 50.5,
+    "total_votes": 202922,
+    "area": "Rockingham County"
    },
    "must_haves": {
     "nearest_major_airport": "General Edward Lawrence Logan International (BOS)",
@@ -6640,6 +7684,12 @@
     "owner_occupied_pct": 27.9,
     "avg_commute_min": 36.8
    },
+   "county_vote_2024": {
+    "dem_pct": 62.6,
+    "rep_pct": 34.6,
+    "total_votes": 231181,
+    "area": "Hudson County"
+   },
    "must_haves": {
     "nearest_major_airport": "Newark Liberty International (EWR)",
     "nearest_major_airport_miles": 6,
@@ -6677,6 +7727,12 @@
     "bachelors_or_higher_25plus": 82.6,
     "owner_occupied_pct": 33.8,
     "avg_commute_min": 36.8
+   },
+   "county_vote_2024": {
+    "dem_pct": 62.6,
+    "rep_pct": 34.6,
+    "total_votes": 231181,
+    "area": "Hudson County"
    },
    "must_haves": {
     "nearest_major_airport": "Newark Liberty International (EWR)",
@@ -6716,6 +7772,12 @@
     "owner_occupied_pct": 55.4,
     "avg_commute_min": 24.2
    },
+   "county_vote_2024": {
+    "dem_pct": 65.9,
+    "rep_pct": 32.0,
+    "total_votes": 163270,
+    "area": "Mercer County"
+   },
    "must_haves": {
     "nearest_major_airport": "Newark Liberty International (EWR)",
     "nearest_major_airport_miles": 35,
@@ -6753,6 +7815,12 @@
     "bachelors_or_higher_25plus": 58.1,
     "owner_occupied_pct": 36.7,
     "avg_commute_min": 23.9
+   },
+   "county_vote_2024": {
+    "dem_pct": 47.7,
+    "rep_pct": 50.4,
+    "total_votes": 284666,
+    "area": "Morris County"
    },
    "must_haves": {
     "nearest_major_airport": "Newark Liberty International (EWR)",
@@ -6792,6 +7860,12 @@
     "owner_occupied_pct": 64.5,
     "avg_commute_min": null
    },
+   "county_vote_2024": {
+    "dem_pct": 39.7,
+    "rep_pct": 58.9,
+    "total_votes": 54568,
+    "area": "Cape May County"
+   },
    "must_haves": {
     "nearest_major_airport": "Philadelphia International (PHL)",
     "nearest_major_airport_miles": 67,
@@ -6829,6 +7903,12 @@
     "bachelors_or_higher_25plus": 39.2,
     "owner_occupied_pct": 61.8,
     "avg_commute_min": 22.4
+   },
+   "county_vote_2024": {
+    "dem_pct": 59.2,
+    "rep_pct": 38.2,
+    "total_votes": 310844,
+    "area": "Bernalillo County"
    },
    "must_haves": {
     "nearest_major_airport": "Albuquerque International Sunport (ABQ)",
@@ -6868,6 +7948,12 @@
     "owner_occupied_pct": 55.9,
     "avg_commute_min": 18.9
    },
+   "county_vote_2024": {
+    "dem_pct": 53.8,
+    "rep_pct": 44.0,
+    "total_votes": 85407,
+    "area": "Doña Ana County"
+   },
    "must_haves": {
     "nearest_major_airport": "Albuquerque International Sunport (ABQ)",
     "nearest_major_airport_miles": 188,
@@ -6905,6 +7991,12 @@
     "bachelors_or_higher_25plus": 47.8,
     "owner_occupied_pct": 63.6,
     "avg_commute_min": 21.0
+   },
+   "county_vote_2024": {
+    "dem_pct": 73.3,
+    "rep_pct": 24.4,
+    "total_votes": 83719,
+    "area": "Santa Fe County"
    },
    "must_haves": {
     "nearest_major_airport": "Albuquerque International Sunport (ABQ)",
@@ -6944,6 +8036,12 @@
     "owner_occupied_pct": 59.3,
     "avg_commute_min": null
    },
+   "county_vote_2024": {
+    "dem_pct": 72.4,
+    "rep_pct": 24.9,
+    "total_votes": 16636,
+    "area": "Taos County"
+   },
    "must_haves": {
     "nearest_major_airport": "Albuquerque International Sunport (ABQ)",
     "nearest_major_airport_miles": 110,
@@ -6981,6 +8079,12 @@
     "bachelors_or_higher_25plus": 41.6,
     "owner_occupied_pct": 32.8,
     "avg_commute_min": 40.3
+   },
+   "county_vote_2024": {
+    "dem_pct": 68.5,
+    "rep_pct": 30.2,
+    "total_votes": 2777007,
+    "area": "All five boroughs"
    },
    "must_haves": {
     "nearest_major_airport": "John F Kennedy International (JFK)",
@@ -7020,6 +8124,12 @@
     "owner_occupied_pct": 43.0,
     "avg_commute_min": 19.9
    },
+   "county_vote_2024": {
+    "dem_pct": 54.5,
+    "rep_pct": 44.9,
+    "total_votes": 456550,
+    "area": "Erie County"
+   },
    "must_haves": {
     "nearest_major_airport": "Buffalo Niagara International (BUF)",
     "nearest_major_airport_miles": 7,
@@ -7057,6 +8167,12 @@
     "bachelors_or_higher_25plus": 30.0,
     "owner_occupied_pct": 38.1,
     "avg_commute_min": 19.3
+   },
+   "county_vote_2024": {
+    "dem_pct": 59.2,
+    "rep_pct": 40.2,
+    "total_votes": 362715,
+    "area": "Monroe County"
    },
    "must_haves": {
     "nearest_major_airport": "Buffalo Niagara International (BUF)",
@@ -7096,6 +8212,12 @@
     "owner_occupied_pct": 38.2,
     "avg_commute_min": 20.0
    },
+   "county_vote_2024": {
+    "dem_pct": 62.3,
+    "rep_pct": 36.7,
+    "total_votes": 148577,
+    "area": "Albany County"
+   },
    "must_haves": {
     "nearest_major_airport": "Bradley International (BDL)",
     "nearest_major_airport_miles": 76,
@@ -7133,6 +8255,12 @@
     "bachelors_or_higher_25plus": 67.7,
     "owner_occupied_pct": 29.6,
     "avg_commute_min": 18.7
+   },
+   "county_vote_2024": {
+    "dem_pct": 74.4,
+    "rep_pct": 24.4,
+    "total_votes": 46532,
+    "area": "Tompkins County"
    },
    "must_haves": {
     "nearest_major_airport": "Buffalo Niagara International (BUF)",
@@ -7172,6 +8300,12 @@
     "owner_occupied_pct": 57.8,
     "avg_commute_min": 27.2
    },
+   "county_vote_2024": {
+    "dem_pct": 50.7,
+    "rep_pct": 48.9,
+    "total_votes": 130812,
+    "area": "Saratoga County"
+   },
    "must_haves": {
     "nearest_major_airport": "Bradley International (BDL)",
     "nearest_major_airport_miles": 96,
@@ -7209,6 +8343,12 @@
     "bachelors_or_higher_25plus": 48.9,
     "owner_occupied_pct": 61.1,
     "avg_commute_min": 41.4
+   },
+   "county_vote_2024": {
+    "dem_pct": 52.4,
+    "rep_pct": 47.0,
+    "total_votes": 152659,
+    "area": "Dutchess County"
    },
    "must_haves": {
     "nearest_major_airport": "Laguardia (LGA)",
@@ -7248,6 +8388,12 @@
     "owner_occupied_pct": 51.0,
     "avg_commute_min": 24.7
    },
+   "county_vote_2024": {
+    "dem_pct": 65.2,
+    "rep_pct": 32.5,
+    "total_votes": 577505,
+    "area": "Mecklenburg County"
+   },
    "must_haves": {
     "nearest_major_airport": "Charlotte/Douglas International (CLT)",
     "nearest_major_airport_miles": 6,
@@ -7285,6 +8431,12 @@
     "bachelors_or_higher_25plus": 54.0,
     "owner_occupied_pct": 50.7,
     "avg_commute_min": 23.0
+   },
+   "county_vote_2024": {
+    "dem_pct": 61.7,
+    "rep_pct": 36.2,
+    "total_votes": 653580,
+    "area": "Wake County"
    },
    "must_haves": {
     "nearest_major_airport": "Raleigh-Durham International (RDU)",
@@ -7324,6 +8476,12 @@
     "owner_occupied_pct": 50.5,
     "avg_commute_min": 21.7
    },
+   "county_vote_2024": {
+    "dem_pct": 60.0,
+    "rep_pct": 38.3,
+    "total_votes": 285053,
+    "area": "Guilford County"
+   },
    "must_haves": {
     "nearest_major_airport": "Raleigh-Durham International (RDU)",
     "nearest_major_airport_miles": 60,
@@ -7361,6 +8519,12 @@
     "bachelors_or_higher_25plus": 57.3,
     "owner_occupied_pct": 52.3,
     "avg_commute_min": 22.3
+   },
+   "county_vote_2024": {
+    "dem_pct": 79.8,
+    "rep_pct": 18.2,
+    "total_votes": 180912,
+    "area": "Durham County"
    },
    "must_haves": {
     "nearest_major_airport": "Raleigh-Durham International (RDU)",
@@ -7400,6 +8564,12 @@
     "owner_occupied_pct": 55.6,
     "avg_commute_min": 21.5
    },
+   "county_vote_2024": {
+    "dem_pct": 55.8,
+    "rep_pct": 42.6,
+    "total_votes": 204726,
+    "area": "Forsyth County"
+   },
    "must_haves": {
     "nearest_major_airport": "Charlotte/Douglas International (CLT)",
     "nearest_major_airport_miles": 72,
@@ -7437,6 +8607,12 @@
     "bachelors_or_higher_25plus": 70.5,
     "owner_occupied_pct": 66.6,
     "avg_commute_min": 22.5
+   },
+   "county_vote_2024": {
+    "dem_pct": 61.7,
+    "rep_pct": 36.2,
+    "total_votes": 653580,
+    "area": "Wake County"
    },
    "must_haves": {
     "nearest_major_airport": "Raleigh-Durham International (RDU)",
@@ -7476,6 +8652,12 @@
     "owner_occupied_pct": 47.6,
     "avg_commute_min": 18.5
    },
+   "county_vote_2024": {
+    "dem_pct": 49.6,
+    "rep_pct": 49.0,
+    "total_votes": 138734,
+    "area": "New Hanover County"
+   },
    "must_haves": {
     "nearest_major_airport": "Raleigh-Durham International (RDU)",
     "nearest_major_airport_miles": 126,
@@ -7513,6 +8695,12 @@
     "bachelors_or_higher_25plus": 53.4,
     "owner_occupied_pct": 51.9,
     "avg_commute_min": 18.2
+   },
+   "county_vote_2024": {
+    "dem_pct": 61.5,
+    "rep_pct": 36.8,
+    "total_votes": 160510,
+    "area": "Buncombe County"
    },
    "must_haves": {
     "nearest_major_airport": "Charlotte/Douglas International (CLT)",
@@ -7552,6 +8740,12 @@
     "owner_occupied_pct": 76.5,
     "avg_commute_min": 25.2
    },
+   "county_vote_2024": {
+    "dem_pct": 61.7,
+    "rep_pct": 36.2,
+    "total_votes": 653580,
+    "area": "Wake County"
+   },
    "must_haves": {
     "nearest_major_airport": "Raleigh-Durham International (RDU)",
     "nearest_major_airport_miles": 12,
@@ -7589,6 +8783,12 @@
     "bachelors_or_higher_25plus": 76.6,
     "owner_occupied_pct": 47.4,
     "avg_commute_min": 19.5
+   },
+   "county_vote_2024": {
+    "dem_pct": 74.5,
+    "rep_pct": 23.7,
+    "total_votes": 87807,
+    "area": "Orange County"
    },
    "must_haves": {
     "nearest_major_airport": "Raleigh-Durham International (RDU)",
@@ -7628,6 +8828,12 @@
     "owner_occupied_pct": 26.2,
     "avg_commute_min": 15.8
    },
+   "county_vote_2024": {
+    "dem_pct": 52.0,
+    "rep_pct": 46.1,
+    "total_votes": 33095,
+    "area": "Watauga County"
+   },
    "must_haves": {
     "nearest_major_airport": "Charlotte/Douglas International (CLT)",
     "nearest_major_airport_miles": 80,
@@ -7665,6 +8871,12 @@
     "bachelors_or_higher_25plus": 52.9,
     "owner_occupied_pct": 56.6,
     "avg_commute_min": 22.8
+   },
+   "county_vote_2024": {
+    "dem_pct": 34.7,
+    "rep_pct": 64.1,
+    "total_votes": 61790,
+    "area": "Moore County"
    },
    "must_haves": {
     "nearest_major_airport": "Raleigh-Durham International (RDU)",
@@ -7704,6 +8916,12 @@
     "owner_occupied_pct": 46.1,
     "avg_commute_min": 19.2
    },
+   "county_vote_2024": {
+    "dem_pct": 42.0,
+    "rep_pct": 56.4,
+    "total_votes": 69974,
+    "area": "Henderson County"
+   },
    "must_haves": {
     "nearest_major_airport": "Charlotte/Douglas International (CLT)",
     "nearest_major_airport_miles": 86,
@@ -7741,6 +8959,12 @@
     "bachelors_or_higher_25plus": 32.9,
     "owner_occupied_pct": 57.3,
     "avg_commute_min": 19.7
+   },
+   "county_vote_2024": {
+    "dem_pct": 36.8,
+    "rep_pct": 61.8,
+    "total_votes": 37851,
+    "area": "Haywood County"
    },
    "must_haves": {
     "nearest_major_airport": "Charlotte/Douglas International (CLT)",
@@ -7781,6 +9005,12 @@
     "owner_occupied_pct": 66.9,
     "avg_commute_min": 21.4
    },
+   "county_vote_2024": {
+    "dem_pct": 61.5,
+    "rep_pct": 36.8,
+    "total_votes": 160510,
+    "area": "Buncombe County"
+   },
    "must_haves": {
     "nearest_major_airport": "Charlotte/Douglas International (CLT)",
     "nearest_major_airport_miles": 83,
@@ -7819,6 +9049,12 @@
     "bachelors_or_higher_25plus": 43.5,
     "owner_occupied_pct": 50.9,
     "avg_commute_min": 15.5
+   },
+   "county_vote_2024": {
+    "dem_pct": 43.2,
+    "rep_pct": 55.3,
+    "total_votes": 20780,
+    "area": "Transylvania County"
    },
    "must_haves": {
     "nearest_major_airport": "Charlotte/Douglas International (CLT)",
@@ -7859,6 +9095,12 @@
     "owner_occupied_pct": 45.3,
     "avg_commute_min": 23.6
    },
+   "county_vote_2024": {
+    "dem_pct": 44.4,
+    "rep_pct": 53.8,
+    "total_votes": 21942,
+    "area": "Jackson County"
+   },
    "must_haves": {
     "nearest_major_airport": "Charlotte/Douglas International (CLT)",
     "nearest_major_airport_miles": 129,
@@ -7897,6 +9139,12 @@
     "bachelors_or_higher_25plus": 64.2,
     "owner_occupied_pct": 83.3,
     "avg_commute_min": null
+   },
+   "county_vote_2024": {
+    "dem_pct": 52.0,
+    "rep_pct": 46.1,
+    "total_votes": 33095,
+    "area": "Watauga County"
    },
    "must_haves": {
     "nearest_major_airport": "Charlotte/Douglas International (CLT)",
@@ -7937,6 +9185,12 @@
     "owner_occupied_pct": 43.7,
     "avg_commute_min": 15.5
    },
+   "county_vote_2024": {
+    "dem_pct": 44.4,
+    "rep_pct": 52.7,
+    "total_votes": 90851,
+    "area": "Cass County"
+   },
    "must_haves": {
     "nearest_major_airport": "Minneapolis-St Paul International/Wold-Chamberlain (MSP)",
     "nearest_major_airport_miles": 221,
@@ -7974,6 +9228,12 @@
     "bachelors_or_higher_25plus": 39.2,
     "owner_occupied_pct": 65.5,
     "avg_commute_min": 15.6
+   },
+   "county_vote_2024": {
+    "dem_pct": 27.2,
+    "rep_pct": 70.0,
+    "total_votes": 52263,
+    "area": "Burleigh County"
    },
    "must_haves": {
     "nearest_major_airport": "Minneapolis-St Paul International/Wold-Chamberlain (MSP)",
@@ -8013,6 +9273,12 @@
     "owner_occupied_pct": 46.4,
     "avg_commute_min": 14.8
    },
+   "county_vote_2024": {
+    "dem_pct": 39.7,
+    "rep_pct": 57.7,
+    "total_votes": 31411,
+    "area": "Grand Forks County"
+   },
    "must_haves": {
     "nearest_major_airport": "Minneapolis-St Paul International/Wold-Chamberlain (MSP)",
     "nearest_major_airport_miles": 279,
@@ -8050,6 +9316,12 @@
     "bachelors_or_higher_25plus": 38.2,
     "owner_occupied_pct": 44.1,
     "avg_commute_min": 21.5
+   },
+   "county_vote_2024": {
+    "dem_pct": 63.6,
+    "rep_pct": 35.2,
+    "total_votes": 598225,
+    "area": "Franklin County"
    },
    "must_haves": {
     "nearest_major_airport": "John Glenn Columbus International (CMH)",
@@ -8089,6 +9361,12 @@
     "owner_occupied_pct": 41.7,
     "avg_commute_min": 22.5
    },
+   "county_vote_2024": {
+    "dem_pct": 65.3,
+    "rep_pct": 33.9,
+    "total_votes": 576520,
+    "area": "Cuyahoga County"
+   },
    "must_haves": {
     "nearest_major_airport": "Cleveland-Hopkins International (CLE)",
     "nearest_major_airport_miles": 10,
@@ -8126,6 +9404,12 @@
     "bachelors_or_higher_25plus": 41.8,
     "owner_occupied_pct": 39.8,
     "avg_commute_min": 22.4
+   },
+   "county_vote_2024": {
+    "dem_pct": 56.9,
+    "rep_pct": 42.0,
+    "total_votes": 410085,
+    "area": "Hamilton County"
    },
    "must_haves": {
     "nearest_major_airport": "Cincinnati/Northern Kentucky International (CVG)",
@@ -8165,6 +9449,12 @@
     "owner_occupied_pct": 48.4,
     "avg_commute_min": 20.3
    },
+   "county_vote_2024": {
+    "dem_pct": 49.7,
+    "rep_pct": 49.3,
+    "total_votes": 254837,
+    "area": "Montgomery County"
+   },
    "must_haves": {
     "nearest_major_airport": "Cincinnati/Northern Kentucky International (CVG)",
     "nearest_major_airport_miles": 57,
@@ -8202,6 +9492,12 @@
     "bachelors_or_higher_25plus": 73.4,
     "owner_occupied_pct": 77.1,
     "avg_commute_min": 23.2
+   },
+   "county_vote_2024": {
+    "dem_pct": 63.6,
+    "rep_pct": 35.2,
+    "total_votes": 598225,
+    "area": "Franklin County"
    },
    "must_haves": {
     "nearest_major_airport": "John Glenn Columbus International (CMH)",
@@ -8241,6 +9537,12 @@
     "owner_occupied_pct": 32.6,
     "avg_commute_min": 16.2
    },
+   "county_vote_2024": {
+    "dem_pct": 54.8,
+    "rep_pct": 44.1,
+    "total_votes": 25776,
+    "area": "Athens County"
+   },
    "must_haves": {
     "nearest_major_airport": "John Glenn Columbus International (CMH)",
     "nearest_major_airport_miles": 63,
@@ -8278,6 +9580,12 @@
     "bachelors_or_higher_25plus": 34.7,
     "owner_occupied_pct": 58.6,
     "avg_commute_min": 22.2
+   },
+   "county_vote_2024": {
+    "dem_pct": 48.0,
+    "rep_pct": 49.7,
+    "total_votes": 288923,
+    "area": "Oklahoma County"
    },
    "must_haves": {
     "nearest_major_airport": "Dallas-Fort Worth International (DFW)",
@@ -8317,6 +9625,12 @@
     "owner_occupied_pct": 51.9,
     "avg_commute_min": 18.9
    },
+   "county_vote_2024": {
+    "dem_pct": 41.3,
+    "rep_pct": 56.5,
+    "total_votes": 256939,
+    "area": "Tulsa County"
+   },
    "must_haves": {
     "nearest_major_airport": "Kansas City International (MCI)",
     "nearest_major_airport_miles": 229,
@@ -8354,6 +9668,12 @@
     "bachelors_or_higher_25plus": 45.9,
     "owner_occupied_pct": 53.3,
     "avg_commute_min": 22.6
+   },
+   "county_vote_2024": {
+    "dem_pct": 41.4,
+    "rep_pct": 56.4,
+    "total_votes": 119294,
+    "area": "Cleveland County"
    },
    "must_haves": {
     "nearest_major_airport": "Dallas-Fort Worth International (DFW)",
@@ -8393,6 +9713,12 @@
     "owner_occupied_pct": 72.0,
     "avg_commute_min": 21.9
    },
+   "county_vote_2024": {
+    "dem_pct": 41.3,
+    "rep_pct": 56.5,
+    "total_votes": 256939,
+    "area": "Tulsa County"
+   },
    "must_haves": {
     "nearest_major_airport": "Dallas-Fort Worth International (DFW)",
     "nearest_major_airport_miles": 228,
@@ -8430,6 +9756,12 @@
     "bachelors_or_higher_25plus": 57.6,
     "owner_occupied_pct": 70.3,
     "avg_commute_min": 23.3
+   },
+   "county_vote_2024": {
+    "dem_pct": 48.0,
+    "rep_pct": 49.7,
+    "total_votes": 288923,
+    "area": "Oklahoma County"
    },
    "must_haves": {
     "nearest_major_airport": "Dallas-Fort Worth International (DFW)",
@@ -8469,6 +9801,12 @@
     "owner_occupied_pct": 37.1,
     "avg_commute_min": 15.4
    },
+   "county_vote_2024": {
+    "dem_pct": 36.1,
+    "rep_pct": 61.3,
+    "total_votes": 29279,
+    "area": "Payne County"
+   },
    "must_haves": {
     "nearest_major_airport": "Dallas-Fort Worth International (DFW)",
     "nearest_major_airport_miles": 224,
@@ -8506,6 +9844,12 @@
     "bachelors_or_higher_25plus": 53.8,
     "owner_occupied_pct": 52.0,
     "avg_commute_min": 24.1
+   },
+   "county_vote_2024": {
+    "dem_pct": 78.7,
+    "rep_pct": 17.1,
+    "total_votes": 414250,
+    "area": "Multnomah County"
    },
    "must_haves": {
     "nearest_major_airport": "Portland International (PDX)",
@@ -8545,6 +9889,12 @@
     "owner_occupied_pct": 47.9,
     "avg_commute_min": 18.4
    },
+   "county_vote_2024": {
+    "dem_pct": 59.5,
+    "rep_pct": 36.6,
+    "total_votes": 211285,
+    "area": "Lane County"
+   },
    "must_haves": {
     "nearest_major_airport": "Portland International (PDX)",
     "nearest_major_airport_miles": 109,
@@ -8582,6 +9932,12 @@
     "bachelors_or_higher_25plus": 52.9,
     "owner_occupied_pct": 61.7,
     "avg_commute_min": 16.3
+   },
+   "county_vote_2024": {
+    "dem_pct": 53.5,
+    "rep_pct": 43.1,
+    "total_votes": 127375,
+    "area": "Deschutes County"
    },
    "must_haves": {
     "nearest_major_airport": "Portland International (PDX)",
@@ -8621,6 +9977,12 @@
     "owner_occupied_pct": 51.6,
     "avg_commute_min": 16.8
    },
+   "county_vote_2024": {
+    "dem_pct": 45.2,
+    "rep_pct": 51.6,
+    "total_votes": 119572,
+    "area": "Jackson County"
+   },
    "must_haves": {
     "nearest_major_airport": "Portland International (PDX)",
     "nearest_major_airport_miles": 235,
@@ -8658,6 +10020,12 @@
     "bachelors_or_higher_25plus": 35.4,
     "owner_occupied_pct": 51.8,
     "avg_commute_min": 31.7
+   },
+   "county_vote_2024": {
+    "dem_pct": 78.8,
+    "rep_pct": 20.0,
+    "total_votes": 721441,
+    "area": "Philadelphia County"
    },
    "must_haves": {
     "nearest_major_airport": "Philadelphia International (PHL)",
@@ -8697,6 +10065,12 @@
     "owner_occupied_pct": 47.7,
     "avg_commute_min": 22.7
    },
+   "county_vote_2024": {
+    "dem_pct": 59.7,
+    "rep_pct": 39.4,
+    "total_votes": 720504,
+    "area": "Allegheny County"
+   },
    "must_haves": {
     "nearest_major_airport": "Pittsburgh International (PIT)",
     "nearest_major_airport_miles": 14,
@@ -8734,6 +10108,12 @@
     "bachelors_or_higher_25plus": 23.1,
     "owner_occupied_pct": 54.1,
     "avg_commute_min": 18.3
+   },
+   "county_vote_2024": {
+    "dem_pct": 49.0,
+    "rep_pct": 50.0,
+    "total_votes": 137595,
+    "area": "Erie County"
    },
    "must_haves": {
     "nearest_major_airport": "Buffalo Niagara International (BUF)",
@@ -8773,6 +10153,12 @@
     "owner_occupied_pct": 49.9,
     "avg_commute_min": 22.1
    },
+   "county_vote_2024": {
+    "dem_pct": 48.6,
+    "rep_pct": 50.4,
+    "total_votes": 178215,
+    "area": "Northampton County"
+   },
    "must_haves": {
     "nearest_major_airport": "Philadelphia International (PHL)",
     "nearest_major_airport_miles": 53,
@@ -8810,6 +10196,12 @@
     "bachelors_or_higher_25plus": 29.4,
     "owner_occupied_pct": 48.6,
     "avg_commute_min": 23.6
+   },
+   "county_vote_2024": {
+    "dem_pct": 41.5,
+    "rep_pct": 57.5,
+    "total_votes": 289257,
+    "area": "Lancaster County"
    },
    "must_haves": {
     "nearest_major_airport": "Philadelphia International (PHL)",
@@ -8849,6 +10241,12 @@
     "owner_occupied_pct": 26.1,
     "avg_commute_min": 15.5
    },
+   "county_vote_2024": {
+    "dem_pct": 50.9,
+    "rep_pct": 48.1,
+    "total_votes": 80792,
+    "area": "Centre County"
+   },
    "must_haves": {
     "nearest_major_airport": "Pittsburgh International (PIT)",
     "nearest_major_airport_miles": 126,
@@ -8886,6 +10284,12 @@
     "bachelors_or_higher_25plus": 34.6,
     "owner_occupied_pct": 41.4,
     "avg_commute_min": 25.0
+   },
+   "county_vote_2024": {
+    "dem_pct": 55.7,
+    "rep_pct": 41.7,
+    "total_votes": 269679,
+    "area": "Providence County"
    },
    "must_haves": {
     "nearest_major_airport": "General Edward Lawrence Logan International (BOS)",
@@ -8925,6 +10329,12 @@
     "owner_occupied_pct": 73.3,
     "avg_commute_min": 24.6
    },
+   "county_vote_2024": {
+    "dem_pct": 49.7,
+    "rep_pct": 47.8,
+    "total_votes": 93148,
+    "area": "Kent County"
+   },
    "must_haves": {
     "nearest_major_airport": "General Edward Lawrence Logan International (BOS)",
     "nearest_major_airport_miles": 50,
@@ -8962,6 +10372,12 @@
     "bachelors_or_higher_25plus": 57.9,
     "owner_occupied_pct": 49.8,
     "avg_commute_min": 18.9
+   },
+   "county_vote_2024": {
+    "dem_pct": 61.3,
+    "rep_pct": 35.9,
+    "total_votes": 44618,
+    "area": "Newport County"
    },
    "must_haves": {
     "nearest_major_airport": "General Edward Lawrence Logan International (BOS)",
@@ -9001,6 +10417,12 @@
     "owner_occupied_pct": 55.6,
     "avg_commute_min": 24.2
    },
+   "county_vote_2024": {
+    "dem_pct": 51.9,
+    "rep_pct": 46.3,
+    "total_votes": 214521,
+    "area": "Charleston County"
+   },
    "must_haves": {
     "nearest_major_airport": "Charleston AFB/International (CHS)",
     "nearest_major_airport_miles": 6,
@@ -9038,6 +10460,12 @@
     "bachelors_or_higher_25plus": 45.9,
     "owner_occupied_pct": 45.5,
     "avg_commute_min": 17.7
+   },
+   "county_vote_2024": {
+    "dem_pct": 66.4,
+    "rep_pct": 31.8,
+    "total_votes": 182411,
+    "area": "Richland County"
    },
    "must_haves": {
     "nearest_major_airport": "Charlotte/Douglas International (CLT)",
@@ -9077,6 +10505,12 @@
     "owner_occupied_pct": 73.6,
     "avg_commute_min": 24.9
    },
+   "county_vote_2024": {
+    "dem_pct": 51.9,
+    "rep_pct": 46.3,
+    "total_votes": 214521,
+    "area": "Charleston County"
+   },
    "must_haves": {
     "nearest_major_airport": "Charleston AFB/International (CHS)",
     "nearest_major_airport_miles": 12,
@@ -9114,6 +10548,12 @@
     "bachelors_or_higher_25plus": 35.1,
     "owner_occupied_pct": 54.2,
     "avg_commute_min": 25.0
+   },
+   "county_vote_2024": {
+    "dem_pct": 39.7,
+    "rep_pct": 58.8,
+    "total_votes": 150059,
+    "area": "York County"
    },
    "must_haves": {
     "nearest_major_airport": "Charlotte/Douglas International (CLT)",
@@ -9153,6 +10593,12 @@
     "owner_occupied_pct": 41.1,
     "avg_commute_min": 19.0
    },
+   "county_vote_2024": {
+    "dem_pct": 38.0,
+    "rep_pct": 60.2,
+    "total_votes": 263316,
+    "area": "Greenville County"
+   },
    "must_haves": {
     "nearest_major_airport": "Charlotte/Douglas International (CLT)",
     "nearest_major_airport_miles": 84,
@@ -9190,6 +10636,12 @@
     "bachelors_or_higher_25plus": 33.5,
     "owner_occupied_pct": 69.1,
     "avg_commute_min": 31.2
+   },
+   "county_vote_2024": {
+    "dem_pct": 41.8,
+    "rep_pct": 56.4,
+    "total_votes": 77764,
+    "area": "Dorchester County"
    },
    "must_haves": {
     "nearest_major_airport": "Charleston AFB/International (CHS)",
@@ -9229,6 +10681,12 @@
     "owner_occupied_pct": 60.5,
     "avg_commute_min": 17.7
    },
+   "county_vote_2024": {
+    "dem_pct": 30.3,
+    "rep_pct": 68.8,
+    "total_votes": 205954,
+    "area": "Horry County"
+   },
    "must_haves": {
     "nearest_major_airport": "Charleston AFB/International (CHS)",
     "nearest_major_airport_miles": 87,
@@ -9266,6 +10724,12 @@
     "bachelors_or_higher_25plus": 32.6,
     "owner_occupied_pct": 53.9,
     "avg_commute_min": 20.2
+   },
+   "county_vote_2024": {
+    "dem_pct": 32.6,
+    "rep_pct": 66.2,
+    "total_votes": 155597,
+    "area": "Spartanburg County"
    },
    "must_haves": {
     "nearest_major_airport": "Charlotte/Douglas International (CLT)",
@@ -9305,6 +10769,12 @@
     "owner_occupied_pct": 78.7,
     "avg_commute_min": 18.5
    },
+   "county_vote_2024": {
+    "dem_pct": 42.1,
+    "rep_pct": 56.6,
+    "total_votes": 104403,
+    "area": "Beaufort County"
+   },
    "must_haves": {
     "nearest_major_airport": "Charleston AFB/International (CHS)",
     "nearest_major_airport_miles": 64,
@@ -9342,6 +10812,12 @@
     "bachelors_or_higher_25plus": 39.6,
     "owner_occupied_pct": 61.5,
     "avg_commute_min": 18.3
+   },
+   "county_vote_2024": {
+    "dem_pct": 42.1,
+    "rep_pct": 56.6,
+    "total_votes": 104403,
+    "area": "Beaufort County"
    },
    "must_haves": {
     "nearest_major_airport": "Charleston AFB/International (CHS)",
@@ -9381,6 +10857,12 @@
     "owner_occupied_pct": 59.5,
     "avg_commute_min": 17.0
    },
+   "county_vote_2024": {
+    "dem_pct": 42.5,
+    "rep_pct": 55.2,
+    "total_votes": 93986,
+    "area": "Minnehaha County"
+   },
    "must_haves": {
     "nearest_major_airport": "Eppley Airfield (OMA)",
     "nearest_major_airport_miles": 160,
@@ -9418,6 +10900,12 @@
     "bachelors_or_higher_25plus": 37.0,
     "owner_occupied_pct": 62.9,
     "avg_commute_min": 17.5
+   },
+   "county_vote_2024": {
+    "dem_pct": 35.4,
+    "rep_pct": 61.9,
+    "total_votes": 56580,
+    "area": "Pennington County"
    },
    "must_haves": {
     "nearest_major_airport": "Denver International (DEN)",
@@ -9457,6 +10945,12 @@
     "owner_occupied_pct": 47.7,
     "avg_commute_min": 12.5
    },
+   "county_vote_2024": {
+    "dem_pct": 40.0,
+    "rep_pct": 57.4,
+    "total_votes": 14939,
+    "area": "Brookings County"
+   },
    "must_haves": {
     "nearest_major_airport": "Minneapolis-St Paul International/Wold-Chamberlain (MSP)",
     "nearest_major_airport_miles": 180,
@@ -9494,6 +10988,12 @@
     "bachelors_or_higher_25plus": 41.8,
     "owner_occupied_pct": 49.6,
     "avg_commute_min": 16.3
+   },
+   "county_vote_2024": {
+    "dem_pct": 32.9,
+    "rep_pct": 64.3,
+    "total_votes": 15409,
+    "area": "Lawrence County"
    },
    "must_haves": {
     "nearest_major_airport": "Denver International (DEN)",
@@ -9533,6 +11033,12 @@
     "owner_occupied_pct": 52.4,
     "avg_commute_min": 24.7
    },
+   "county_vote_2024": {
+    "dem_pct": 62.7,
+    "rep_pct": 35.3,
+    "total_votes": 290036,
+    "area": "Davidson County"
+   },
    "must_haves": {
     "nearest_major_airport": "Nashville International (BNA)",
     "nearest_major_airport_miles": 7,
@@ -9570,6 +11076,12 @@
     "bachelors_or_higher_25plus": 28.0,
     "owner_occupied_pct": 44.9,
     "avg_commute_min": 21.1
+   },
+   "county_vote_2024": {
+    "dem_pct": 61.8,
+    "rep_pct": 36.4,
+    "total_votes": 326497,
+    "area": "Shelby County"
    },
    "must_haves": {
     "nearest_major_airport": "Nashville International (BNA)",
@@ -9609,6 +11121,12 @@
     "owner_occupied_pct": 46.6,
     "avg_commute_min": 20.2
    },
+   "county_vote_2024": {
+    "dem_pct": 39.4,
+    "rep_pct": 59.0,
+    "total_votes": 221864,
+    "area": "Knox County"
+   },
    "must_haves": {
     "nearest_major_airport": "Nashville International (BNA)",
     "nearest_major_airport_miles": 153,
@@ -9646,6 +11164,12 @@
     "bachelors_or_higher_25plus": 36.0,
     "owner_occupied_pct": 52.4,
     "avg_commute_min": 18.5
+   },
+   "county_vote_2024": {
+    "dem_pct": 42.7,
+    "rep_pct": 55.7,
+    "total_votes": 174438,
+    "area": "Hamilton County"
    },
    "must_haves": {
     "nearest_major_airport": "Nashville International (BNA)",
@@ -9685,6 +11209,12 @@
     "owner_occupied_pct": 55.6,
     "avg_commute_min": 27.0
    },
+   "county_vote_2024": {
+    "dem_pct": 40.0,
+    "rep_pct": 58.5,
+    "total_votes": 81755,
+    "area": "Montgomery County"
+   },
    "must_haves": {
     "nearest_major_airport": "Nashville International (BNA)",
     "nearest_major_airport_miles": 48,
@@ -9722,6 +11252,12 @@
     "bachelors_or_higher_25plus": 43.0,
     "owner_occupied_pct": 52.4,
     "avg_commute_min": 26.7
+   },
+   "county_vote_2024": {
+    "dem_pct": 38.4,
+    "rep_pct": 60.1,
+    "total_votes": 147656,
+    "area": "Rutherford County"
    },
    "must_haves": {
     "nearest_major_airport": "Nashville International (BNA)",
@@ -9761,6 +11297,12 @@
     "owner_occupied_pct": 63.8,
     "avg_commute_min": 23.9
    },
+   "county_vote_2024": {
+    "dem_pct": 33.0,
+    "rep_pct": 65.4,
+    "total_votes": 144668,
+    "area": "Williamson County"
+   },
    "must_haves": {
     "nearest_major_airport": "Nashville International (BNA)",
     "nearest_major_airport_miles": 17,
@@ -9798,6 +11340,12 @@
     "bachelors_or_higher_25plus": 42.5,
     "owner_occupied_pct": 51.3,
     "avg_commute_min": 18.7
+   },
+   "county_vote_2024": {
+    "dem_pct": 29.6,
+    "rep_pct": 69.1,
+    "total_votes": 61234,
+    "area": "Washington County"
    },
    "must_haves": {
     "nearest_major_airport": "Charlotte/Douglas International (CLT)",
@@ -9837,6 +11385,12 @@
     "owner_occupied_pct": 41.1,
     "avg_commute_min": 18.9
    },
+   "county_vote_2024": {
+    "dem_pct": 25.7,
+    "rep_pct": 73.1,
+    "total_votes": 34939,
+    "area": "Putnam County"
+   },
    "must_haves": {
     "nearest_major_airport": "Nashville International (BNA)",
     "nearest_major_airport_miles": 65,
@@ -9874,6 +11428,12 @@
     "bachelors_or_higher_25plus": 36.6,
     "owner_occupied_pct": 42.1,
     "avg_commute_min": 27.2
+   },
+   "county_vote_2024": {
+    "dem_pct": 51.9,
+    "rep_pct": 46.4,
+    "total_votes": 1557484,
+    "area": "Harris County"
    },
    "must_haves": {
     "nearest_major_airport": "William P Hobby (HOU)",
@@ -9913,6 +11473,12 @@
     "owner_occupied_pct": 52.2,
     "avg_commute_min": 24.5
    },
+   "county_vote_2024": {
+    "dem_pct": 54.2,
+    "rep_pct": 44.5,
+    "total_votes": 758323,
+    "area": "Bexar County"
+   },
    "must_haves": {
     "nearest_major_airport": "San Antonio International (SAT)",
     "nearest_major_airport_miles": 6,
@@ -9950,6 +11516,12 @@
     "bachelors_or_higher_25plus": 38.2,
     "owner_occupied_pct": 42.4,
     "avg_commute_min": 25.7
+   },
+   "county_vote_2024": {
+    "dem_pct": 60.1,
+    "rep_pct": 38.0,
+    "total_votes": 849872,
+    "area": "Dallas County"
    },
    "must_haves": {
     "nearest_major_airport": "Dallas Love Field (DAL)",
@@ -9989,6 +11561,12 @@
     "owner_occupied_pct": 57.0,
     "avg_commute_min": 27.1
    },
+   "county_vote_2024": {
+    "dem_pct": 46.7,
+    "rep_pct": 51.8,
+    "total_votes": 823312,
+    "area": "Tarrant County"
+   },
    "must_haves": {
     "nearest_major_airport": "Dallas-Fort Worth International (DFW)",
     "nearest_major_airport_miles": 20,
@@ -10026,6 +11604,12 @@
     "bachelors_or_higher_25plus": 59.6,
     "owner_occupied_pct": 43.4,
     "avg_commute_min": 23.7
+   },
+   "county_vote_2024": {
+    "dem_pct": 68.6,
+    "rep_pct": 29.4,
+    "total_votes": 581276,
+    "area": "Travis County"
    },
    "must_haves": {
     "nearest_major_airport": "Austin-Bergstrom International (AUS)",
@@ -10065,6 +11649,12 @@
     "owner_occupied_pct": 60.8,
     "avg_commute_min": 23.4
    },
+   "county_vote_2024": {
+    "dem_pct": 56.9,
+    "rep_pct": 41.8,
+    "total_votes": 251569,
+    "area": "El Paso County"
+   },
    "must_haves": {
     "nearest_major_airport": "Albuquerque International Sunport (ABQ)",
     "nearest_major_airport_miles": 221,
@@ -10102,6 +11692,12 @@
     "bachelors_or_higher_25plus": 24.4,
     "owner_occupied_pct": 57.9,
     "avg_commute_min": 21.3
+   },
+   "county_vote_2024": {
+    "dem_pct": 43.8,
+    "rep_pct": 55.2,
+    "total_votes": 121678,
+    "area": "Nueces County"
    },
    "must_haves": {
     "nearest_major_airport": "San Antonio International (SAT)",
@@ -10141,6 +11737,12 @@
     "owner_occupied_pct": 56.9,
     "avg_commute_min": 25.4
    },
+   "county_vote_2024": {
+    "dem_pct": 43.1,
+    "rep_pct": 54.2,
+    "total_votes": 515585,
+    "area": "Collin County"
+   },
    "must_haves": {
     "nearest_major_airport": "Dallas Love Field (DAL)",
     "nearest_major_airport_miles": 15,
@@ -10178,6 +11780,12 @@
     "bachelors_or_higher_25plus": 35.1,
     "owner_occupied_pct": 51.2,
     "avg_commute_min": 16.3
+   },
+   "county_vote_2024": {
+    "dem_pct": 29.7,
+    "rep_pct": 69.2,
+    "total_votes": 125038,
+    "area": "Lubbock County"
    },
    "must_haves": {
     "nearest_major_airport": "Dallas-Fort Worth International (DFW)",
@@ -10217,6 +11825,12 @@
     "owner_occupied_pct": 65.9,
     "avg_commute_min": 28.6
    },
+   "county_vote_2024": {
+    "dem_pct": 43.1,
+    "rep_pct": 54.2,
+    "total_votes": 515585,
+    "area": "Collin County"
+   },
    "must_haves": {
     "nearest_major_airport": "Dallas Love Field (DAL)",
     "nearest_major_airport_miles": 22,
@@ -10254,6 +11868,12 @@
     "bachelors_or_higher_25plus": 54.1,
     "owner_occupied_pct": 63.8,
     "avg_commute_min": 27.8
+   },
+   "county_vote_2024": {
+    "dem_pct": 43.1,
+    "rep_pct": 54.2,
+    "total_votes": 515585,
+    "area": "Collin County"
    },
    "must_haves": {
     "nearest_major_airport": "Dallas Love Field (DAL)",
@@ -10293,6 +11913,12 @@
     "owner_occupied_pct": 59.7,
     "avg_commute_min": 19.6
    },
+   "county_vote_2024": {
+    "dem_pct": 19.3,
+    "rep_pct": 79.7,
+    "total_votes": 66901,
+    "area": "Randall County"
+   },
    "must_haves": {
     "nearest_major_airport": "Albuquerque International Sunport (ABQ)",
     "nearest_major_airport_miles": 270,
@@ -10330,6 +11956,12 @@
     "bachelors_or_higher_25plus": 28.7,
     "owner_occupied_pct": 49.4,
     "avg_commute_min": 18.7
+   },
+   "county_vote_2024": {
+    "dem_pct": 34.0,
+    "rep_pct": 64.8,
+    "total_votes": 99672,
+    "area": "McLennan County"
    },
    "must_haves": {
     "nearest_major_airport": "Dallas Love Field (DAL)",
@@ -10369,6 +12001,12 @@
     "owner_occupied_pct": 55.5,
     "avg_commute_min": 24.9
    },
+   "county_vote_2024": {
+    "dem_pct": 47.9,
+    "rep_pct": 50.3,
+    "total_votes": 308469,
+    "area": "Williamson County"
+   },
    "must_haves": {
     "nearest_major_airport": "Austin-Bergstrom International (AUS)",
     "nearest_major_airport_miles": 23,
@@ -10406,6 +12044,12 @@
     "bachelors_or_higher_25plus": 56.5,
     "owner_occupied_pct": 35.4,
     "avg_commute_min": 17.4
+   },
+   "county_vote_2024": {
+    "dem_pct": 36.8,
+    "rep_pct": 61.6,
+    "total_votes": 91961,
+    "area": "Brazos County"
    },
    "must_haves": {
     "nearest_major_airport": "George Bush Intcntl/Houston (IAH)",
@@ -10445,6 +12089,12 @@
     "owner_occupied_pct": 65.3,
     "avg_commute_min": 27.1
    },
+   "county_vote_2024": {
+    "dem_pct": 26.7,
+    "rep_pct": 72.2,
+    "total_votes": 103491,
+    "area": "Comal County"
+   },
    "must_haves": {
     "nearest_major_airport": "San Antonio International (SAT)",
     "nearest_major_airport_miles": 24,
@@ -10482,6 +12132,12 @@
     "bachelors_or_higher_25plus": 63.0,
     "owner_occupied_pct": 80.3,
     "avg_commute_min": 28.9
+   },
+   "county_vote_2024": {
+    "dem_pct": 49.5,
+    "rep_pct": 47.9,
+    "total_votes": 362524,
+    "area": "Fort Bend County"
    },
    "must_haves": {
     "nearest_major_airport": "William P Hobby (HOU)",
@@ -10521,6 +12177,12 @@
     "owner_occupied_pct": 69.5,
     "avg_commute_min": 28.2
    },
+   "county_vote_2024": {
+    "dem_pct": 47.9,
+    "rep_pct": 50.3,
+    "total_votes": 308469,
+    "area": "Williamson County"
+   },
    "must_haves": {
     "nearest_major_airport": "Austin-Bergstrom International (AUS)",
     "nearest_major_airport_miles": 33,
@@ -10558,6 +12220,12 @@
     "bachelors_or_higher_25plus": 38.3,
     "owner_occupied_pct": 30.8,
     "avg_commute_min": 24.0
+   },
+   "county_vote_2024": {
+    "dem_pct": 52.1,
+    "rep_pct": 46.4,
+    "total_votes": 125827,
+    "area": "Hays County"
    },
    "must_haves": {
     "nearest_major_airport": "Austin-Bergstrom International (AUS)",
@@ -10597,6 +12265,12 @@
     "owner_occupied_pct": 46.2,
     "avg_commute_min": 20.2
    },
+   "county_vote_2024": {
+    "dem_pct": 35.7,
+    "rep_pct": 63.1,
+    "total_votes": 158996,
+    "area": "Galveston County"
+   },
    "must_haves": {
     "nearest_major_airport": "William P Hobby (HOU)",
     "nearest_major_airport_miles": 37,
@@ -10634,6 +12308,12 @@
     "bachelors_or_higher_25plus": 48.8,
     "owner_occupied_pct": 80.7,
     "avg_commute_min": 31.3
+   },
+   "county_vote_2024": {
+    "dem_pct": 51.9,
+    "rep_pct": 46.4,
+    "total_votes": 1557484,
+    "area": "Harris County"
    },
    "must_haves": {
     "nearest_major_airport": "George Bush Intcntl/Houston (IAH)",
@@ -10673,6 +12353,12 @@
     "owner_occupied_pct": 59.1,
     "avg_commute_min": 17.6
    },
+   "county_vote_2024": {
+    "dem_pct": 22.4,
+    "rep_pct": 76.7,
+    "total_votes": 28170,
+    "area": "Kerr County"
+   },
    "must_haves": {
     "nearest_major_airport": "San Antonio International (SAT)",
     "nearest_major_airport_miles": 53,
@@ -10711,6 +12397,12 @@
     "owner_occupied_pct": 63.1,
     "avg_commute_min": null
    },
+   "county_vote_2024": {
+    "dem_pct": 19.2,
+    "rep_pct": 80.1,
+    "total_votes": 16492,
+    "area": "Gillespie County"
+   },
    "must_haves": {
     "nearest_major_airport": "San Antonio International (SAT)",
     "nearest_major_airport_miles": 56,
@@ -10746,6 +12438,12 @@
     "bachelors_or_higher_25plus": 66.1,
     "owner_occupied_pct": 72.5,
     "avg_commute_min": 27.0
+   },
+   "county_vote_2024": {
+    "dem_pct": 26.8,
+    "rep_pct": 72.2,
+    "total_votes": 307258,
+    "area": "Montgomery County"
    },
    "must_haves": {
     "nearest_major_airport": "George Bush Intcntl/Houston (IAH)",
@@ -10785,6 +12483,12 @@
     "owner_occupied_pct": 45.8,
     "avg_commute_min": 19.5
    },
+   "county_vote_2024": {
+    "dem_pct": 53.7,
+    "rep_pct": 43.5,
+    "total_votes": 509637,
+    "area": "Salt Lake County"
+   },
    "must_haves": {
     "nearest_major_airport": "Salt Lake City International (SLC)",
     "nearest_major_airport_miles": 3,
@@ -10822,6 +12526,12 @@
     "bachelors_or_higher_25plus": 45.2,
     "owner_occupied_pct": 39.4,
     "avg_commute_min": 18.4
+   },
+   "county_vote_2024": {
+    "dem_pct": 28.5,
+    "rep_pct": 68.2,
+    "total_votes": 298143,
+    "area": "Utah County"
    },
    "must_haves": {
     "nearest_major_airport": "Salt Lake City International (SLC)",
@@ -10861,6 +12571,12 @@
     "owner_occupied_pct": 66.7,
     "avg_commute_min": 17.2
    },
+   "county_vote_2024": {
+    "dem_pct": 23.0,
+    "rep_pct": 75.2,
+    "total_votes": 97256,
+    "area": "Washington County"
+   },
    "must_haves": {
     "nearest_major_airport": "Harry Reid International (LAS)",
     "nearest_major_airport_miles": 111,
@@ -10898,6 +12614,12 @@
     "bachelors_or_higher_25plus": 25.9,
     "owner_occupied_pct": 61.3,
     "avg_commute_min": 22.5
+   },
+   "county_vote_2024": {
+    "dem_pct": 36.8,
+    "rep_pct": 60.3,
+    "total_votes": 112054,
+    "area": "Weber County"
    },
    "must_haves": {
     "nearest_major_airport": "Salt Lake City International (SLC)",
@@ -10937,6 +12659,12 @@
     "owner_occupied_pct": 74.6,
     "avg_commute_min": 14.9
    },
+   "county_vote_2024": {
+    "dem_pct": 56.5,
+    "rep_pct": 41.7,
+    "total_votes": 25876,
+    "area": "Summit County"
+   },
    "must_haves": {
     "nearest_major_airport": "Salt Lake City International (SLC)",
     "nearest_major_airport_miles": 27,
@@ -10975,6 +12703,12 @@
     "owner_occupied_pct": 41.5,
     "avg_commute_min": 18.7
    },
+   "county_vote_2024": {
+    "dem_pct": 74.6,
+    "rep_pct": 21.5,
+    "total_votes": 97329,
+    "area": "Chittenden County"
+   },
    "must_haves": {
     "nearest_major_airport": "Bradley International (BDL)",
     "nearest_major_airport_miles": 179,
@@ -11011,6 +12745,12 @@
     "bachelors_or_higher_25plus": 46.5,
     "owner_occupied_pct": 58.5,
     "avg_commute_min": 19.1
+   },
+   "county_vote_2024": {
+    "dem_pct": 69.0,
+    "rep_pct": 26.7,
+    "total_votes": 25933,
+    "area": "Windham County"
    },
    "must_haves": {
     "nearest_major_airport": "Bradley International (BDL)",
@@ -11050,6 +12790,12 @@
     "owner_occupied_pct": 53.1,
     "avg_commute_min": 18.1
    },
+   "county_vote_2024": {
+    "dem_pct": 69.3,
+    "rep_pct": 26.4,
+    "total_votes": 35369,
+    "area": "Washington County"
+   },
    "must_haves": {
     "nearest_major_airport": "General Edward Lawrence Logan International (BOS)",
     "nearest_major_airport_miles": 153,
@@ -11087,6 +12833,12 @@
     "bachelors_or_higher_25plus": 40.9,
     "owner_occupied_pct": 65.1,
     "avg_commute_min": 23.4
+   },
+   "county_vote_2024": {
+    "dem_pct": 50.7,
+    "rep_pct": 48.0,
+    "total_votes": 227770,
+    "area": "Virginia Beach (independent city)"
    },
    "must_haves": {
     "nearest_major_airport": "Norfolk International (ORF)",
@@ -11126,6 +12878,12 @@
     "owner_occupied_pct": 43.5,
     "avg_commute_min": 21.7
    },
+   "county_vote_2024": {
+    "dem_pct": 82.0,
+    "rep_pct": 15.8,
+    "total_votes": 108143,
+    "area": "Richmond (independent city)"
+   },
    "must_haves": {
     "nearest_major_airport": "Richmond International (RIC)",
     "nearest_major_airport_miles": 9,
@@ -11163,6 +12921,12 @@
     "bachelors_or_higher_25plus": 66.2,
     "owner_occupied_pct": 42.1,
     "avg_commute_min": 28.4
+   },
+   "county_vote_2024": {
+    "dem_pct": 77.8,
+    "rep_pct": 20.1,
+    "total_votes": 80062,
+    "area": "Alexandria (independent city)"
    },
    "must_haves": {
     "nearest_major_airport": "Ronald Reagan Washington Ntl (DCA)",
@@ -11202,6 +12966,12 @@
     "owner_occupied_pct": 52.4,
     "avg_commute_min": 19.0
    },
+   "county_vote_2024": {
+    "dem_pct": 61.1,
+    "rep_pct": 37.5,
+    "total_votes": 42128,
+    "area": "Roanoke (independent city)"
+   },
    "must_haves": {
     "nearest_major_airport": "Raleigh-Durham International (RDU)",
     "nearest_major_airport_miles": 117,
@@ -11239,6 +13009,12 @@
     "bachelors_or_higher_25plus": 62.5,
     "owner_occupied_pct": 44.2,
     "avg_commute_min": 17.0
+   },
+   "county_vote_2024": {
+    "dem_pct": 83.4,
+    "rep_pct": 14.7,
+    "total_votes": 23303,
+    "area": "Charlottesville (independent city)"
    },
    "must_haves": {
     "nearest_major_airport": "Richmond International (RIC)",
@@ -11278,6 +13054,12 @@
     "owner_occupied_pct": 43.7,
     "avg_commute_min": 26.0
    },
+   "county_vote_2024": {
+    "dem_pct": 73.6,
+    "rep_pct": 22.3,
+    "total_votes": 1130502,
+    "area": "King County"
+   },
    "must_haves": {
     "nearest_major_airport": "Seattle-Tacoma International (SEA)",
     "nearest_major_airport_miles": 12,
@@ -11315,6 +13097,12 @@
     "bachelors_or_higher_25plus": 33.9,
     "owner_occupied_pct": 58.8,
     "avg_commute_min": 20.6
+   },
+   "county_vote_2024": {
+    "dem_pct": 45.7,
+    "rep_pct": 50.6,
+    "total_votes": 287082,
+    "area": "Spokane County"
    },
    "must_haves": {
     "nearest_major_airport": "Seattle-Tacoma International (SEA)",
@@ -11354,6 +13142,12 @@
     "owner_occupied_pct": 55.8,
     "avg_commute_min": 28.8
    },
+   "county_vote_2024": {
+    "dem_pct": 53.5,
+    "rep_pct": 42.8,
+    "total_votes": 439581,
+    "area": "Pierce County"
+   },
    "must_haves": {
     "nearest_major_airport": "Seattle-Tacoma International (SEA)",
     "nearest_major_airport_miles": 15,
@@ -11391,6 +13185,12 @@
     "bachelors_or_higher_25plus": 32.3,
     "owner_occupied_pct": 50.8,
     "avg_commute_min": 23.2
+   },
+   "county_vote_2024": {
+    "dem_pct": 51.8,
+    "rep_pct": 44.8,
+    "total_votes": 276578,
+    "area": "Clark County"
    },
    "must_haves": {
     "nearest_major_airport": "Portland International (PDX)",
@@ -11430,6 +13230,12 @@
     "owner_occupied_pct": 44.6,
     "avg_commute_min": 18.1
    },
+   "county_vote_2024": {
+    "dem_pct": 60.4,
+    "rep_pct": 35.7,
+    "total_votes": 137868,
+    "area": "Whatcom County"
+   },
    "must_haves": {
     "nearest_major_airport": "Seattle-Tacoma International (SEA)",
     "nearest_major_airport_miles": 91,
@@ -11467,6 +13273,12 @@
     "bachelors_or_higher_25plus": 45.2,
     "owner_occupied_pct": 63.3,
     "avg_commute_min": 16.9
+   },
+   "county_vote_2024": {
+    "dem_pct": 40.2,
+    "rep_pct": 57.6,
+    "total_votes": 75239,
+    "area": "Kanawha County"
    },
    "must_haves": {
     "nearest_major_airport": "John Glenn Columbus International (CMH)",
@@ -11506,6 +13318,12 @@
     "owner_occupied_pct": 53.3,
     "avg_commute_min": 19.0
    },
+   "county_vote_2024": {
+    "dem_pct": 38.0,
+    "rep_pct": 59.9,
+    "total_votes": 35429,
+    "area": "Cabell County"
+   },
    "must_haves": {
     "nearest_major_airport": "John Glenn Columbus International (CMH)",
     "nearest_major_airport_miles": 112,
@@ -11543,6 +13361,12 @@
     "bachelors_or_higher_25plus": 58.5,
     "owner_occupied_pct": 43.7,
     "avg_commute_min": 16.2
+   },
+   "county_vote_2024": {
+    "dem_pct": 46.5,
+    "rep_pct": 50.9,
+    "total_votes": 41452,
+    "area": "Monongalia County"
    },
    "must_haves": {
     "nearest_major_airport": "Pittsburgh International (PIT)",
@@ -11582,6 +13406,12 @@
     "owner_occupied_pct": 55.2,
     "avg_commute_min": null
    },
+   "county_vote_2024": {
+    "dem_pct": 28.0,
+    "rep_pct": 70.1,
+    "total_votes": 14996,
+    "area": "Greenbrier County"
+   },
    "must_haves": {
     "nearest_major_airport": "Raleigh-Durham International (RDU)",
     "nearest_major_airport_miles": 161,
@@ -11619,6 +13449,12 @@
     "bachelors_or_higher_25plus": 27.4,
     "owner_occupied_pct": 41.8,
     "avg_commute_min": 22.4
+   },
+   "county_vote_2024": {
+    "dem_pct": 68.2,
+    "rep_pct": 29.7,
+    "total_votes": 464107,
+    "area": "Milwaukee County"
    },
    "must_haves": {
     "nearest_major_airport": "General Mitchell International (MKE)",
@@ -11658,6 +13494,12 @@
     "owner_occupied_pct": 46.0,
     "avg_commute_min": 19.4
    },
+   "county_vote_2024": {
+    "dem_pct": 74.9,
+    "rep_pct": 23.4,
+    "total_votes": 365929,
+    "area": "Dane County"
+   },
    "must_haves": {
     "nearest_major_airport": "General Mitchell International (MKE)",
     "nearest_major_airport_miles": 78,
@@ -11695,6 +13537,12 @@
     "bachelors_or_higher_25plus": 26.7,
     "owner_occupied_pct": 57.9,
     "avg_commute_min": 19.2
+   },
+   "county_vote_2024": {
+    "dem_pct": 45.5,
+    "rep_pct": 53.0,
+    "total_votes": 149333,
+    "area": "Brown County"
    },
    "must_haves": {
     "nearest_major_airport": "General Mitchell International (MKE)",
@@ -11734,6 +13582,12 @@
     "owner_occupied_pct": 46.1,
     "avg_commute_min": 15.9
    },
+   "county_vote_2024": {
+    "dem_pct": 54.0,
+    "rep_pct": 44.6,
+    "total_votes": 72261,
+    "area": "La Crosse County"
+   },
    "must_haves": {
     "nearest_major_airport": "Minneapolis-St Paul International/Wold-Chamberlain (MSP)",
     "nearest_major_airport_miles": 123,
@@ -11771,6 +13625,12 @@
     "bachelors_or_higher_25plus": 33.6,
     "owner_occupied_pct": 67.1,
     "avg_commute_min": 16.0
+   },
+   "county_vote_2024": {
+    "dem_pct": 32.6,
+    "rep_pct": 64.7,
+    "total_votes": 43362,
+    "area": "Laramie County"
    },
    "must_haves": {
     "nearest_major_airport": "Denver International (DEN)",
@@ -11810,6 +13670,12 @@
     "owner_occupied_pct": 44.1,
     "avg_commute_min": 14.0
    },
+   "county_vote_2024": {
+    "dem_pct": 46.8,
+    "rep_pct": 50.0,
+    "total_votes": 17877,
+    "area": "Albany County"
+   },
    "must_haves": {
     "nearest_major_airport": "Denver International (DEN)",
     "nearest_major_airport_miles": 111,
@@ -11847,6 +13713,12 @@
     "bachelors_or_higher_25plus": 52.4,
     "owner_occupied_pct": 42.2,
     "avg_commute_min": null
+   },
+   "county_vote_2024": {
+    "dem_pct": 65.8,
+    "rep_pct": 31.1,
+    "total_votes": 13286,
+    "area": "Teton County"
    },
    "must_haves": {
     "nearest_major_airport": "Salt Lake City International (SLC)",

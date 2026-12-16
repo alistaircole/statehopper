@@ -100,6 +100,42 @@ def income_tax_text(s):
     return f"Graduated, with a top rate of {s['income_tax_top_rate_2026']:g}%"
 
 
+def tax_rate(x):
+    return 0 if x["income_tax_type_2026"].startswith("none") else x["income_tax_top_rate_2026"]
+
+
+# Section ranks among the 50 states and DC; 1st = best (Alistair, December 16, 2026, 12:07 pm).
+RANKS = {
+    "costs": (lambda x: x["price_level_2025_us100"], True, "lowest everyday prices (BEA)"),
+    "taxes": (tax_rate, True, "lowest top income tax rate"),
+    "schools": (lambda x: x["naep2024_vs_us_avg_points"], False, "highest school test scores (NAEP)"),
+    "safety": (lambda x: x["violent_crime_rate_2025"], True, "lowest violent crime rate"),
+    "health": (lambda x: x["hospital_avg_stars"], False, "highest average hospital rating"),
+    "jobs": (lambda x: x["unemployment_rate"], True, "lowest unemployment"),
+    "people": (lambda x: x["net_domestic_migration_2021_24"], False, "most people moving in from other states"),
+}
+
+
+def nat_rank(s, key):
+    """Competition ranking: ties share a place (1, 1, 1, 4)."""
+    f, low_best, _ = RANKS[key]
+    v = f(s)
+    better = sum(1 for x in STATES if (f(x) < v if low_best else f(x) > v))
+    tied = sum(1 for x in STATES if f(x) == v) > 1
+    return better + 1, tied
+
+
+def rank_badge(s, key):
+    if key is None:
+        return ('<span class="pill gray" style="margin-left:auto">Not ranked</span>',
+                '<p class="small" style="margin:-6px 0 12px">Not ranked: there\'s no better or worse here.</p>')
+    r, tied = nat_rank(s, key)
+    tone = "" if r <= 17 else ("gray" if r <= 34 else "sun")
+    label = f"{'Tied ' if tied else ''}{ordinal(r)} of {N}"
+    return (f'<span class="pill {tone}" style="margin-left:auto;white-space:nowrap" title="1st has the {RANKS[key][2]}">{label}</span>',
+            f'<p class="small" style="margin:-6px 0 12px">Rank among the 50 states and DC: 1st has the {RANKS[key][2]}.</p>')
+
+
 # ---------- page pieces ----------
 
 def scorecard(s):
@@ -112,7 +148,7 @@ def scorecard(s):
          "ok" if s["income_tax_type_2026"].startswith("none") else "muted"),
         ("🏫", "School test scores", f"{'+' if s['naep2024_vs_us_avg_points'] >= 0 else '−'}{abs(s['naep2024_vs_us_avg_points']):.1f} points", "vs US average (NAEP)",
          "ok" if s["naep2024_vs_us_avg_points"] >= 1 else ("warn" if s["naep2024_vs_us_avg_points"] <= -1 else "muted")),
-        ("🛡️", "Violent crime", f"{s['violent_crime_rate_2025']:,.0f}", "per 100,000; " + place(s, "violent_crime_rate_2025", "lowest", "highest"),
+        ("🛡️", "Violent crime", f"{s['violent_crime_rate_2025']:,.0f}", f"per 100,000; {ordinal(nat_rank(s, 'safety')[0])} of {N}",
          "ok" if rank(s, "violent_crime_rate_2025") <= 17 else ("warn" if rank(s, "violent_crime_rate_2025") >= 35 else "muted")),
         ("🏥", "Hospitals", f"{s['hospital_avg_stars']:.1f} stars", f"Average; {s['hospitals_4_5_star_pct']:.0f}% rated 4-5",
          "ok" if s["hospital_avg_stars"] >= 3.2 else ("warn" if s["hospital_avg_stars"] < 2.9 else "muted")),
@@ -124,11 +160,12 @@ def scorecard(s):
     return f'<div class="scorecard">{cells}</div>'
 
 
-def card(id_, icon, title, verdict, inner):
+def card(id_, icon, title, verdict, inner, badge=("", "")):
     v = f'<p class="verdict">{verdict}</p>' if verdict else ""
     return f"""
     <section class="c-card" id="{id_}">
-      <div class="c-head"><span class="ic" aria-hidden="true">{icon}</span><h2>{title}</h2></div>
+      <div class="c-head"><span class="ic" aria-hidden="true">{icon}</span><h2>{title}</h2>{badge[0]}</div>
+      {badge[1]}
       {v}
       {inner}
     </section>"""
@@ -150,7 +187,7 @@ def costs_card(s):
       <div class="table-scroll"><table class="data"><thead><tr><th scope="col"></th><th scope="col">{s['name']}</th><th scope="col">US</th></tr></thead><tbody>{rows}</tbody></table></div>
       <p>Costs vary a lot within a state: a city is usually dearer than the countryside. Each town on our list shows its own rent and home values.</p>
       {src('bea', 'acs')}"""
-    return card("costs", "💵", "What things cost", f"Everyday prices are {vs_us(pl)}, and housing is {vs_us(hp)}.", inner)
+    return card("costs", "💵", "What things cost", f"Everyday prices are {vs_us(pl)}, and housing is {vs_us(hp)}.", inner, rank_badge(s, "costs"))
 
 
 def taxes_card(s):
@@ -170,7 +207,7 @@ def taxes_card(s):
     first = ("There's no state income tax" if t == "none" else ("There's no tax on wages" if t.startswith("none") else
              (f"Income tax is a flat {s['income_tax_top_rate_2026']:g}%" if t == "flat" else f"Income tax rises with income, up to {s['income_tax_top_rate_2026']:g}%")))
     verdict = f"{first}, and {s['name']} {ss}."
-    return card("taxes", "🧾", "Taxes", verdict, inner)
+    return card("taxes", "🧾", "Taxes", verdict, inner, rank_badge(s, "taxes"))
 
 
 def schools_card(s):
@@ -183,7 +220,7 @@ def schools_card(s):
       <p>Schools differ far more between districts than between states. Each town on our list has a <b>SchoolHop score</b> from 1 to 10 for its school district, in the state and nationally (see the towns below).</p>
       {src('naep')}"""
     verdict = f"Students score {abs(p):.1f} points {word} the US average." if abs(p) >= 0.5 else "Students score about the same as the US average."
-    return card("schools", "🏫", "Schools", verdict, inner)
+    return card("schools", "🏫", "Schools", verdict, inner, rank_badge(s, "schools"))
 
 
 def safety_card(s):
@@ -196,14 +233,14 @@ def safety_card(s):
     inner = f"""{meters}
       <p>Violent crime: {place(s, 'violent_crime_rate_2025', 'lowest', 'highest')}. Property crime: {place(s, 'property_crime_rate_2025', 'lowest', 'highest')}. Rates count the crimes police reported to the FBI, so they depend on how fully local agencies report. Crime is usually concentrated in a few neighborhoods, so look up the town and street too.</p>
       {src('fbi')}"""
-    return card("safety", "🛡️", "Safety", None, inner)
+    return card("safety", "🛡️", "Safety", None, inner, rank_badge(s, "safety"))
 
 
 def health_card(s):
     inner = f"""<p>{s['hospitals_rated']} hospitals in {s['name']} have a Medicare star rating, averaging <b>{s['hospital_avg_stars']:.1f} stars</b> out of 5. {s['hospitals_4_5_star_pct']:.0f}% are rated 4 or 5 stars. Each town on our list shows its nearest hospital and nearest 4-5 star hospital.</p>
       <p>{s['uninsured_rate']:g}% of people have no health insurance (US {US['uninsured_rate']:g}%).</p>
       {src('cms', 'acs')}"""
-    return card("health", "🏥", "Health care", None, inner)
+    return card("health", "🏥", "Health care", None, inner, rank_badge(s, "health"))
 
 
 def jobs_card(s):
@@ -216,7 +253,7 @@ def jobs_card(s):
     ])
     inner = f"""<div class="table-scroll"><table class="data"><thead><tr><th scope="col"></th><th scope="col">{s['name']}</th><th scope="col">US</th></tr></thead><tbody>{rows}</tbody></table></div>
       {src('bls', 'acs', 'ipeds')}"""
-    return card("jobs", "💼", "Jobs, income and colleges", None, inner)
+    return card("jobs", "💼", "Jobs, income and colleges", None, inner, rank_badge(s, "jobs"))
 
 
 def people_card(s):
@@ -230,7 +267,7 @@ def people_card(s):
         verdict = f"More people moved in from other states than moved out: the {ordinal(rank(s, 'net_domestic_migration_2021_24', low_first=False))} biggest gain of {N}."
     else:
         verdict = f"More people moved out to other states than moved in: the {ordinal(rank(s, 'net_domestic_migration_2021_24'))} biggest loss of {N}."
-    return card("people", "👥", "Who lives here", verdict, inner)
+    return card("people", "👥", "Who lives here", verdict, inner, rank_badge(s, "people"))
 
 
 def votes_card(s):
@@ -248,7 +285,7 @@ def votes_card(s):
       <p>The Human Rights Campaign, an LGBTQ+ advocacy group, rates state laws each year. In its 2024 State Equality Index it placed {s['name']} in “{s['hrc_sei_2024_category']}”, {groups[s['hrc_sei_2024_rank_group']]}. This is HRC's own rating.</p>
       {src('hrc')}
       <p class="small">We show these because some people want to know them, and we don't take sides. In Dreamhop they only count if you say they matter to you.</p>"""
-    return card("politics", "🗳️", "Politics and LGBTQ+ laws", None, inner)
+    return card("politics", "🗳️", "Politics and LGBTQ+ laws", None, inner, rank_badge(s, None))
 
 
 def towns_card(s):

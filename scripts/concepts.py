@@ -121,10 +121,10 @@ def main():
     XP = [
         ("/find/", "xp-svgp", "California", "SVG:CA", "DREAMHOP", ""),
         ("/", "xp-svgp", "Florida", "SVG:FL", "HOP IT", ""),
-        ("/grandkid-index/", "xp-svgp", "Delaware", "SVG:DE", "GRNDKID", ""),
+        ("/", "xp-svgp", "Delaware", "SVG:DE", "1ST HOP", ""),
         ("/shortlist/", "xp-svgp", "Massachusetts", "SVG:MA", "SHORTLST", ""),
         ("/states/", "xp-svgp", "Georgia", "SVG:GA", "NEW ZIP", ""),
-        ("/cost-compare/", "xp-svgp", "Connecticut", "SVG:CT", "COST CMP", ""),
+        ("/states/", "xp-svgp", "Connecticut", "SVG:CT", "4 SEASONS", ""),
         ("/hop-planner/", "xp-svgp", "New Jersey", "SVG:NJ", "MOVE DAY", ""),
         ("/", "xp-svgp", "Texas", "SVG:TX", "RDY SET", ""),
         ("/", "xp-svgp", "Virginia", "SVG:VA", "NEW STRT", ""),

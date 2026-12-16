@@ -64,7 +64,7 @@ def connecticut():
         '<rect width="300" height="150" fill="url(#ctg)"/><rect x="4" y="4" width="292" height="142" rx="6" fill="none" stroke="#14295e" stroke-width="2.5"/>'
         + holes(fill="#0e1a33", ring="#0e1a33", ys=(15, 135), xs=(72, 228)) + shape("CT", 16, 8, 26, "#14295e") +
         f'<text x="160" y="37" font-family="{SERIF}" font-size="27" fill="#14295e" text-anchor="middle">Connecticut</text>'
-        + serial("COST·CMP", "#14295e", y=118, size=86, width=246) +
+        + serial("4 SEASONS", "#14295e", y=118, size=86, width=246) +
         f'<text x="150" y="140" font-family="{SERIF}" font-size="18" fill="#14295e" text-anchor="middle">Constitution State</text>', defs)
 
 
@@ -73,7 +73,7 @@ def delaware():
         '<rect width="300" height="150" fill="#0f2350"/><rect x="2" y="2" width="296" height="146" rx="7" fill="none" stroke="#c9a14a" stroke-width="3"/>'
         + holes(fill="#fff", ring="#fff", ys=(16, 134), xs=(72, 228)) +
         f'<text x="150" y="31" font-family="{SANS}" font-weight="700" font-size="17" fill="#d9ad4f" text-anchor="middle" letter-spacing="2">THE FIRST STATE</text>'
-        + serial("GRNDKID", "#d9ad4f", y=117, size=92, width=236, weight=700) +
+        + serial("1ST HOP", "#d9ad4f", y=117, size=92, width=236, weight=700) +
         f'<text x="150" y="142" font-family="{SANS}" font-weight="800" font-size="22" fill="#d9ad4f" text-anchor="middle" letter-spacing="2">DELAWARE</text>'
         '<rect x="262" y="120" width="30" height="24" rx="2" fill="#e0302c"/><text x="277" y="138" font-family="Barlow, sans-serif" font-weight="800" font-size="14" fill="#fff" text-anchor="middle">27</text>')
 

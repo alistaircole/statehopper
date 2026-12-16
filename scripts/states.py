@@ -125,14 +125,23 @@ def nat_rank(s, key):
     return better + 1, tied
 
 
+def rank_style(r):
+    """Solid rank pill: green for the top third, airmail blue for the middle, stamp yellow for the bottom
+    (design-system tokens only; to propose as a .pill variant before launch)."""
+    if r <= 17:
+        return "background:var(--ok);color:#fff"
+    if r <= 34:
+        return "background:var(--teal);color:#fff"
+    return "background:var(--sun);color:var(--ink)"
+
+
 def rank_badge(s, key):
     if key is None:
         return ('<span class="pill gray" style="margin-left:auto">Not ranked</span>',
                 '<p class="small" style="margin:-6px 0 12px">Not ranked: there\'s no better or worse here.</p>')
     r, tied = nat_rank(s, key)
-    tone = "" if r <= 17 else ("gray" if r <= 34 else "sun")
     label = f"{'Tied ' if tied else ''}{ordinal(r)} of {N}"
-    return (f'<span class="pill {tone}" style="margin-left:auto;white-space:nowrap" title="1st has the {RANKS[key][2]}">{label}</span>',
+    return (f'<span class="pill" style="margin-left:auto;white-space:nowrap;{rank_style(r)}" title="1st has the {RANKS[key][2]}">{label}</span>',
             f'<p class="small" style="margin:-6px 0 12px">Rank among the 50 states and DC: 1st has the {RANKS[key][2]}.</p>')
 
 
@@ -156,8 +165,7 @@ def scorecard(s):
     for key, i, k, v, sub in tiles:
         r, tied = nat_rank(s, key)
         tone = "ok" if r <= 17 else ("muted" if r <= 34 else "warn")
-        pill = "" if r <= 17 else ("gray" if r <= 34 else "sun")
-        badge = (f'<span class="pill {pill}" style="white-space:nowrap" '
+        badge = (f'<span class="pill" style="white-space:nowrap;{rank_style(r)}" '
                  f'title="Rank among the 50 states and DC: 1st has the {RANKS[key][2]}">{"Tied " if tied else ""}{ordinal(r)} of {N}</span>')
         cells += (f'<div class="tile {tone}"><div class="t-k"><span aria-hidden="true">{i}</span> {k}</div>'
                   f'<div class="t-v">{v}</div><div class="t-s">{sub}</div><div style="margin-top:8px">{badge}</div></div>')

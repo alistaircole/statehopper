@@ -1,0 +1,408 @@
+{
+ "AK": {
+  "year": 2025,
+  "pct_proficient": 33.7,
+  "tested": 94563,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "AL": {
+  "year": 2025,
+  "pct_proficient": 47.6,
+  "tested": 653830,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "AR": {
+  "year": 2025,
+  "pct_proficient": 37.0,
+  "tested": 842650,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "AZ": {
+  "year": 2025,
+  "pct_proficient": 37.0,
+  "tested": 964647,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "CA": {
+  "year": 2025,
+  "pct_proficient": 42.9,
+  "tested": 5012883,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "CO": {
+  "year": 2025,
+  "pct_proficient": 40.3,
+  "tested": 658505,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "CT": {
+  "year": 2025,
+  "pct_proficient": 48.1,
+  "tested": 435247,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "DC": {
+  "year": 2025,
+  "pct_proficient": 33.1,
+  "tested": 71812,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "DE": {
+  "year": 2025,
+  "pct_proficient": 37.5,
+  "tested": 123941,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "FL": {
+  "year": 2025,
+  "pct_proficient": 57.6,
+  "tested": 2382461,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "GA": {
+  "year": 2025,
+  "pct_proficient": 41.7,
+  "tested": 1522100,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "HI": {
+  "year": 2025,
+  "pct_proficient": 48.8,
+  "tested": 143084,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "IA": {
+  "year": 2025,
+  "pct_proficient": 73.1,
+  "tested": 418149,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "ID": {
+  "year": 2025,
+  "pct_proficient": 48.1,
+  "tested": 287016,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "IL": {
+  "year": 2025,
+  "pct_proficient": 45.8,
+  "tested": 1529259,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "IN": {
+  "year": 2025,
+  "pct_proficient": 41.3,
+  "tested": 993054,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "KS": {
+  "year": 2025,
+  "pct_proficient": 42.6,
+  "tested": 418628,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "KY": {
+  "year": 2025,
+  "pct_proficient": 45.3,
+  "tested": 567874,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "LA": {
+  "year": 2025,
+  "pct_proficient": 37.8,
+  "tested": 577294,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "MA": {
+  "year": 2025,
+  "pct_proficient": 41.1,
+  "tested": 792657,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "MD": {
+  "year": 2025,
+  "pct_proficient": 38.7,
+  "tested": 743979,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "ME": {
+  "year": 2025,
+  "pct_proficient": 57.4,
+  "tested": 145835,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "MI": {
+  "year": 2025,
+  "pct_proficient": 39.9,
+  "tested": 1199080,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "MN": {
+  "year": 2025,
+  "pct_proficient": 48.0,
+  "tested": 740919,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "MO": {
+  "year": 2025,
+  "pct_proficient": 41.6,
+  "tested": 766693,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "MS": {
+  "year": 2025,
+  "pct_proficient": 49.7,
+  "tested": 744428,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "MT": {
+  "year": 2025,
+  "pct_proficient": 39.9,
+  "tested": 131728,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "NC": {
+  "year": 2025,
+  "pct_proficient": 54.8,
+  "tested": 1374490,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "ND": {
+  "year": 2025,
+  "pct_proficient": 42.3,
+  "tested": 106204,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "NE": {
+  "year": 2025,
+  "pct_proficient": 58.5,
+  "tested": 286368,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "NH": {
+  "year": 2025,
+  "pct_proficient": 48.6,
+  "tested": 0,
+  "sch_year": []
+ },
+ "NJ": {
+  "year": 2025,
+  "pct_proficient": 47.5,
+  "tested": 1116312,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "NM": {
+  "year": 2025,
+  "pct_proficient": 35.3,
+  "tested": 260067,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "NV": {
+  "year": 2025,
+  "pct_proficient": 40.6,
+  "tested": 422515,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "NY": {
+  "year": 2025,
+  "pct_proficient": 54.1,
+  "tested": 1832536,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "OH": {
+  "year": 2025,
+  "pct_proficient": 59.0,
+  "tested": 1423063,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "OK": {
+  "year": 2025,
+  "pct_proficient": 25.3,
+  "tested": 593518,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "OR": {
+  "year": 2025,
+  "pct_proficient": 37.9,
+  "tested": 456179,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "PA": {
+  "year": 2025,
+  "pct_proficient": 45.1,
+  "tested": 1407469,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "RI": {
+  "year": 2025,
+  "pct_proficient": 32.5,
+  "tested": 117104,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "SC": {
+  "year": 2025,
+  "pct_proficient": 51.8,
+  "tested": 701746,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "SD": {
+  "year": 2025,
+  "pct_proficient": 47.2,
+  "tested": 124171,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "TN": {
+  "year": 2025,
+  "pct_proficient": 40.6,
+  "tested": 848921,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "TX": {
+  "year": 2025,
+  "pct_proficient": 47.8,
+  "tested": 4637437,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "UT": {
+  "year": 2025,
+  "pct_proficient": 43.5,
+  "tested": 567995,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "VA": {
+  "year": 2025,
+  "pct_proficient": 69.1,
+  "tested": 992062,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "VT": {
+  "year": 2025,
+  "pct_proficient": 47.3,
+  "tested": 66047,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "WA": {
+  "year": 2025,
+  "pct_proficient": 47.6,
+  "tested": 927477,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "WI": {
+  "year": 2025,
+  "pct_proficient": 53.3,
+  "tested": 664761,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "WV": {
+  "year": 2025,
+  "pct_proficient": 43.6,
+  "tested": 194827,
+  "sch_year": [
+   "2024-25"
+  ]
+ },
+ "WY": {
+  "year": 2025,
+  "pct_proficient": 55.2,
+  "tested": 80726,
+  "sch_year": [
+   "2024-25"
+  ]
+ }
+}

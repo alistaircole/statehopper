@@ -117,17 +117,17 @@ def main():
     OUT = _json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "state_outlines.json")))
     def shape(code, cls):
         return f'<svg class="{cls}" viewBox="0 0 100 100" aria-hidden="true"><path d="{OUT[code]}"/></svg>'
+    import plates as _plates
     XP = [
-        ("/find/", "xp-ca", "California", '<div class="xp-top">California</div>', "DREAMHOP", '<div class="xp-bot">dmv.ca.gov</div>'),
-        ("/", "xp-fl xp-svgp", "Florida", "SVG:FL", "HOP IT", ""),
-        ("/grandkid-index/", "xp-de", "Delaware", '<div class="xp-top">THE FIRST STATE</div>', "GRNDKID", '<div class="xp-bot">DELAWARE</div>'),
-        ("/shortlist/", "xp-ma", "Massachusetts", '<div class="xp-top">Massachusetts</div>', "SHORTLST", '<div class="xp-bot">The Spirit of America</div>'),
-        ("/states/", "xp-ga xp-svgp", "Georgia", "SVG:GA", "NEW ZIP", ""),
-        ("/cost-compare/", "xp-ct", "Connecticut", shape("CT", "xp-shape") + '<div class="xp-top">Connecticut</div>', "COST CMP", '<div class="xp-bot">Constitution State</div>'),
-        ("/hop-planner/", "xp-ky", "Kentucky", shape("KY", "xp-shape") + '<div class="xp-top">Kentucky</div>', "HOPPLAN", ""),
-        ("/hop-planner/", "xp-nj", "New Jersey", '<div class="xp-top">New Jersey</div>', "MOVE|NJ|DAY", '<div class="xp-bot">Garden State</div>'),
-        ("/", "xp-tx", "Texas", '<span class="xp-star" aria-hidden="true">★</span><div class="xp-top">TEXAS</div>', "RDY|TX|SET", '<div class="xp-bot">The Lone Star State</div>'),
-        ("/", "xp-va", "Virginia", '<div class="xp-top">VIRGINIA</div>', "HOME SWT", ""),
+        ("/find/", "xp-svgp", "California", "SVG:CA", "DREAMHOP", ""),
+        ("/", "xp-svgp", "Florida", "SVG:FL", "HOP IT", ""),
+        ("/grandkid-index/", "xp-svgp", "Delaware", "SVG:DE", "GRNDKID", ""),
+        ("/shortlist/", "xp-svgp", "Massachusetts", "SVG:MA", "SHORTLST", ""),
+        ("/states/", "xp-svgp", "Georgia", "SVG:GA", "NEW ZIP", ""),
+        ("/cost-compare/", "xp-svgp", "Connecticut", "SVG:CT", "COST CMP", ""),
+        ("/hop-planner/", "xp-svgp", "New Jersey", "SVG:NJ", "MOVE DAY", ""),
+        ("/", "xp-svgp", "Texas", "SVG:TX", "RDY SET", ""),
+        ("/", "xp-svgp", "Virginia", "SVG:VA", "HOME SWT", ""),
     ]
     def fl_svg():
         # Florida standard plate: faint state outline, arched MYFLORIDA.COM, oranges with leaves and blossom, SUNSHINE STATE.
@@ -162,7 +162,8 @@ def main():
 
     def xp_plate(u, cls, st, top, num, bot):
         if top.startswith("SVG:"):
-            art = fl_svg() if top == "SVG:FL" else ga_svg()
+            code = top[4:]
+            art = fl_svg() if code == "FL" else ga_svg() if code == "GA" else _plates.PLATES[code]()
             return f'<a href="{u}" aria-label="{st} plate: {num}"><div class="xp-p {cls}">{art}</div></a>'
         if "|" in num:
             a, code, b = num.split("|")
@@ -171,7 +172,7 @@ def main():
                 f'<div class="xp-num">{num}</div>{bot}</div></a>')
     spwall = '<div class="xp">' + "".join(xp_plate(*x) for x in XP) + "</div>"
     page("state-plates", "c-plate", "9, State plates", spwall, wall_steps,
-         "Ten states' real current standard plates, each with a StateHopper tool name as a vanity plate, linking to the tool. Florida and Georgia are included as public domain under their state laws, pending a legal check. North Carolina and Wisconsin are left out. Virginia's tourism slogan is left off.")
+         "Nine states' real current standard plates, each with a StateHopper tool name as a vanity plate, linking to the tool. Florida and Georgia are included as public domain under their state laws, pending a legal check. Kentucky is left out until we have a clear image of its plate; North Carolina and Wisconsin are left out. Virginia's tourism slogan is left off.")
 
     links = "".join(f'<li><a href="/concepts/{s}/">{n}</a></li>' for s, n in
                     [("road-trip", "1. Road trip"), ("moving-day", "2. Moving day"), ("road-atlas", "3. Road atlas"), ("license-plates", "4. License plates"), ("train-ticket", "5. Train ticket"), ("travel-journal", "6. Travel journal"), ("street-signs", "7. Street signs"), ("plate-wall", "8. Plate wall"), ("state-plates", "9. State plates")])

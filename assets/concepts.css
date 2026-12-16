@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Damion&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Damion&family=Tinos:ital,wght@0,400;0,700;1,700&family=Barlow:wght@700;800&family=Barlow+Condensed:wght@600;700&display=swap");
 /* CONCEPTS ONLY (December 15, 2026): three domestic alternatives to the airmail stripe, for Alistair to compare.
    Not part of the Hopper design system. Whichever he picks is proposed to the design system before it is used on real pages. */
 
@@ -153,7 +153,7 @@
    State outlines from US Census boundaries (public domain). Plate fonts approximated. ---------- */
 .xp { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px 12px; justify-self: end; width: 100%; max-width: 640px; }
 .xp > a { grid-column: span 2; }
-.xp > a:nth-child(10) { grid-column: 3 / span 2; }
+
 .xp a { text-decoration: none; display: block; container-type: inline-size; }
 .xp-p { position: relative; aspect-ratio: 2 / 1; border-radius: 3.5cqw; background: var(--bg); border: .9cqw solid var(--edge, #b8bec7); box-shadow: 0 14px 28px rgba(0,0,0,.45); overflow: hidden; transition: transform .15s; }
 .xp a:hover .xp-p { transform: rotate(0) scale(1.05) !important; }

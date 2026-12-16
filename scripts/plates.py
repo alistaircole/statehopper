@@ -114,7 +114,7 @@ def virginia():
         '<rect x="12" y="9" width="34" height="24" rx="2" fill="#f39c12"/><text x="29" y="27" font-family="Barlow, sans-serif" font-weight="800" font-size="13" fill="#7a2e00" text-anchor="middle">JAN</text>'
         '<rect x="254" y="9" width="34" height="24" rx="2" fill="#1e88e5"/><text x="271" y="27" font-family="Barlow, sans-serif" font-weight="800" font-size="14" fill="#fff" text-anchor="middle">27</text>'
         f'<text x="152" y="36" font-family="{SERIF}" font-weight="700" font-size="29" fill="#1f4f9e" text-anchor="middle" letter-spacing="1">VIRGINIA</text>'
-        f'<text x="150" y="116" font-family="{SERIF}" font-weight="700" font-size="84" fill="#1f4f9e" text-anchor="middle" textLength="248" lengthAdjust="spacingAndGlyphs">HOME-SWT</text>')
+        f'<text x="150" y="116" font-family="{SERIF}" font-weight="700" font-size="84" fill="#1f4f9e" text-anchor="middle" textLength="248" lengthAdjust="spacingAndGlyphs">NEW STRT</text>')
 
 
 PLATES = {"CA": california, "CT": connecticut, "DE": delaware, "MA": massachusetts, "NJ": new_jersey, "TX": texas, "VA": virginia}

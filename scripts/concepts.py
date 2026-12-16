@@ -127,7 +127,7 @@ def main():
         ("/cost-compare/", "xp-svgp", "Connecticut", "SVG:CT", "COST CMP", ""),
         ("/hop-planner/", "xp-svgp", "New Jersey", "SVG:NJ", "MOVE DAY", ""),
         ("/", "xp-svgp", "Texas", "SVG:TX", "RDY SET", ""),
-        ("/", "xp-svgp", "Virginia", "SVG:VA", "HOME SWT", ""),
+        ("/", "xp-svgp", "Virginia", "SVG:VA", "NEW STRT", ""),
     ]
     def fl_svg():
         # Florida standard plate: faint state outline, arched MYFLORIDA.COM, oranges with leaves and blossom, SUNSHINE STATE.

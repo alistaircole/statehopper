@@ -1,5 +1,5 @@
 {
- "about": "StateHopper town list, approved by Alistair December 15, 2026 (312 towns, with Ponte Vedra Beach added at 8:24 pm). Population: Census Vintage 2024 city and town estimates (SUB-EST2024); four unincorporated places use the ACS 2020-24 5-year estimate; Martha's Vineyard uses Dukes County. Coordinates: Census 2024 Gazetteer. Ponte Vedra Beach uses its ZIP code area (ZCTA 32082). Town figures (acs_2020_24): ACS 2020-24 5-year estimates. Plymouth MA and Brattleboro VT use the whole town (county subdivision), not the village. must_haves: straight-line miles to the nearest hospital (CMS), 4-5 star hospital, FAA large/medium hub airport and 4-year college (IPEDS), plus state tax flags. county_vote_2024: MIT Election Lab county returns (doi:10.7910/DVN/VOQCHQ); NYC = five boroughs, Connecticut = old counties, Alaska = statewide. Added: hazards (FEMA NRI Dec 2025), climate_1991_2020 (NOAA nClimDiv county), public libraries (IMLS FY2024). Large cities use a downtown point for distances (coords_note).",
+ "about": "StateHopper town list, approved by Alistair December 15, 2026 (312 towns, with Ponte Vedra Beach added at 8:24 pm). Population: Census Vintage 2024 city and town estimates (SUB-EST2024); four unincorporated places use the ACS 2020-24 5-year estimate; Martha's Vineyard uses Dukes County. Coordinates: Census 2024 Gazetteer. Ponte Vedra Beach uses its ZIP code area (ZCTA 32082). Town figures (acs_2020_24): ACS 2020-24 5-year estimates. Plymouth MA and Brattleboro VT use the whole town (county subdivision), not the village. must_haves: straight-line miles to the nearest hospital (CMS), 4-5 star hospital, FAA large/medium hub airport and 4-year college (IPEDS), plus state tax flags. county_vote_2024: MIT Election Lab county returns (doi:10.7910/DVN/VOQCHQ); NYC = five boroughs, Connecticut = old counties, Alaska = statewide. Added: hazards (FEMA NRI Dec 2025), climate_1991_2020 (NOAA nClimDiv county), public libraries (IMLS FY2024). Large cities use a downtown point for distances (coords_note). school_district: the public school district (unified, else secondary) at the town's point, from Census TIGERweb.",
  "checked": "2026-12-15",
  "towns": [
   {
@@ -17,6 +17,11 @@
    "lat": 34.7304,
    "lon": -86.5861,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "0101800",
+    "name": "Huntsville City School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 74714,
     "median_home_value": 293600,
@@ -83,6 +88,11 @@
    "lat": 30.6954,
    "lon": -88.0399,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "0102370",
+    "name": "Mobile County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 53558,
     "median_home_value": 193300,
@@ -149,6 +159,11 @@
    "lat": 33.5186,
    "lon": -86.8104,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "0100390",
+    "name": "Birmingham City School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 46051,
     "median_home_value": 158800,
@@ -214,6 +229,11 @@
    "county_name": "Tuscaloosa County (part)",
    "lat": 33.234404,
    "lon": -87.5283,
+   "school_district": {
+    "leaid": "0103360",
+    "name": "Tuscaloosa City School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 51464,
     "median_home_value": 255500,
@@ -279,6 +299,11 @@
    "county_name": "Lee County (part)",
    "lat": 32.607806,
    "lon": -85.494746,
+   "school_district": {
+    "leaid": "0100210",
+    "name": "Auburn City School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 63668,
     "median_home_value": 364800,
@@ -344,6 +369,11 @@
    "county_name": "Baldwin County (part)",
    "lat": 30.52092,
    "lon": -87.879122,
+   "school_district": {
+    "leaid": "0100270",
+    "name": "Baldwin County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 94274,
     "median_home_value": 430900,
@@ -410,6 +440,11 @@
    "lat": 61.2176,
    "lon": -149.8997,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "0200180",
+    "name": "Anchorage School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 103284,
     "median_home_value": 395900,
@@ -475,6 +510,11 @@
    "county_name": "Fairbanks North Star Borough (part)",
    "lat": 64.836531,
    "lon": -147.651745,
+   "school_district": {
+    "leaid": "0200600",
+    "name": "Fairbanks North Star Borough School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 73534,
     "median_home_value": 268400,
@@ -541,6 +581,11 @@
    "lat": 58.3019,
    "lon": -134.4197,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "0200210",
+    "name": "Juneau Borough School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 101661,
     "median_home_value": 449300,
@@ -607,6 +652,11 @@
    "lat": 33.4484,
    "lon": -112.074,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "0406300",
+    "name": "Phoenix Elementary District",
+    "type": "secondary"
+   },
    "acs_2020_24": {
     "median_household_income": 81332,
     "median_home_value": 420700,
@@ -673,6 +723,11 @@
    "lat": 32.2226,
    "lon": -110.9747,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "0408800",
+    "name": "Tucson Unified District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 57073,
     "median_home_value": 266200,
@@ -739,6 +794,11 @@
    "lat": 33.4152,
    "lon": -111.8315,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "0404970",
+    "name": "Mesa Unified District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 82752,
     "median_home_value": 408000,
@@ -804,6 +864,11 @@
    "county_name": "Maricopa County (part)",
    "lat": 33.310345,
    "lon": -111.743121,
+   "school_district": {
+    "leaid": "0403400",
+    "name": "Gilbert Unified District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 122551,
     "median_home_value": 575100,
@@ -870,6 +935,11 @@
    "lat": 33.4942,
    "lon": -111.9261,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "0407570",
+    "name": "Scottsdale Unified District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 110886,
     "median_home_value": 789800,
@@ -935,6 +1005,11 @@
    "county_name": "Coconino County (part)",
    "lat": 35.185212,
    "lon": -111.620698,
+   "school_district": {
+    "leaid": "0402860",
+    "name": "Flagstaff Unified District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 71512,
     "median_home_value": 552900,
@@ -1000,6 +1075,11 @@
    "county_name": "Mohave County (part)",
    "lat": 34.499809,
    "lon": -114.310943,
+   "school_district": {
+    "leaid": "0404280",
+    "name": "Lake Havasu Unified District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 70148,
     "median_home_value": 455400,
@@ -1065,6 +1145,11 @@
    "county_name": "Yavapai County (part)",
    "lat": 34.592241,
    "lon": -112.446733,
+   "school_district": {
+    "leaid": "0406730",
+    "name": "Prescott Unified District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 70874,
     "median_home_value": 564100,
@@ -1130,6 +1215,11 @@
    "county_name": "Yavapai County (part)",
    "lat": 34.858517,
    "lon": -111.793057,
+   "school_district": {
+    "leaid": "0409733",
+    "name": "Sedona-Oak Creek Joint Unified District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 73738,
     "median_home_value": 786800,
@@ -1196,6 +1286,11 @@
    "lat": 34.7465,
    "lon": -92.2896,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "0509000",
+    "name": "Little Rock School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 63003,
     "median_home_value": 236400,
@@ -1261,6 +1356,11 @@
    "county_name": "Washington County (part)",
    "lat": 36.071455,
    "lon": -94.166564,
+   "school_district": {
+    "leaid": "0506120",
+    "name": "Fayetteville School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 62695,
     "median_home_value": 349600,
@@ -1326,6 +1426,11 @@
    "county_name": "Faulkner County (part)",
    "lat": 35.074404,
    "lon": -92.467004,
+   "school_district": {
+    "leaid": "0504590",
+    "name": "Conway Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 63004,
     "median_home_value": 252100,
@@ -1391,6 +1496,11 @@
    "county_name": "Benton County (part)",
    "lat": 36.352662,
    "lon": -94.231181,
+   "school_district": {
+    "leaid": "0503060",
+    "name": "Bentonville Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 112792,
     "median_home_value": 428500,
@@ -1456,6 +1566,11 @@
    "county_name": "Garland County (part)",
    "lat": 34.489442,
    "lon": -93.050254,
+   "school_district": {
+    "leaid": "0507890",
+    "name": "Hot Springs School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 47760,
     "median_home_value": 165500,
@@ -1522,6 +1637,11 @@
    "lat": 34.0522,
    "lon": -118.2437,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "0622710",
+    "name": "Los Angeles Unified School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 81939,
     "median_home_value": 921200,
@@ -1588,6 +1708,11 @@
    "lat": 32.7157,
    "lon": -117.1611,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "0634320",
+    "name": "San Diego City Unified School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 108077,
     "median_home_value": 906700,
@@ -1654,6 +1779,11 @@
    "lat": 37.3382,
    "lon": -121.8863,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "0634590",
+    "name": "San Jose Unified School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 146427,
     "median_home_value": 1233200,
@@ -1720,6 +1850,11 @@
    "lat": 37.7793,
    "lon": -122.4193,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "0634410",
+    "name": "San Francisco Unified School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 140970,
     "median_home_value": 1394500,
@@ -1785,6 +1920,11 @@
    "county_name": "Fresno County (part)",
    "lat": 36.782684,
    "lon": -119.793359,
+   "school_district": {
+    "leaid": "0614550",
+    "name": "Fresno Unified School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 70991,
     "median_home_value": 374800,
@@ -1850,6 +1990,11 @@
    "county_name": "Sacramento County (part)",
    "lat": 38.567694,
    "lon": -121.468161,
+   "school_district": {
+    "leaid": "0633840",
+    "name": "Sacramento City Unified School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 87321,
     "median_home_value": 506300,
@@ -1915,6 +2060,11 @@
    "county_name": "Orange County (part)",
    "lat": 33.678399,
    "lon": -117.771254,
+   "school_district": {
+    "leaid": "0684500",
+    "name": "Irvine Unified School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 136719,
     "median_home_value": 1191500,
@@ -1980,6 +2130,11 @@
    "county_name": "Shasta County (part)",
    "lat": 40.570277,
    "lon": -122.366766,
+   "school_district": {
+    "leaid": "0612810",
+    "name": "Enterprise Elementary School District",
+    "type": "secondary"
+   },
    "acs_2020_24": {
     "median_household_income": 70466,
     "median_home_value": 382300,
@@ -2045,6 +2200,11 @@
    "county_name": "Santa Barbara County (part)",
    "lat": 34.403592,
    "lon": -119.713714,
+   "school_district": {
+    "leaid": "0601414",
+    "name": "Santa Barbara Unified School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 106182,
     "median_home_value": 1570800,
@@ -2110,6 +2270,11 @@
    "county_name": "Santa Cruz County (part)",
    "lat": 36.974385,
    "lon": -122.035268,
+   "school_district": {
+    "leaid": "0635590",
+    "name": "Santa Cruz City Elementary School District",
+    "type": "secondary"
+   },
    "acs_2020_24": {
     "median_household_income": 115475,
     "median_home_value": 1209000,
@@ -2175,6 +2340,11 @@
    "county_name": "San Luis Obispo County (part)",
    "lat": 35.266195,
    "lon": -120.668438,
+   "school_district": {
+    "leaid": "0634800",
+    "name": "San Luis Coastal Unified School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 73685,
     "median_home_value": 935100,
@@ -2240,6 +2410,11 @@
    "county_name": "Riverside County (part)",
    "lat": 33.803361,
    "lon": -116.53828,
+   "school_district": {
+    "leaid": "0629550",
+    "name": "Palm Springs Unified School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 73119,
     "median_home_value": 604000,
@@ -2306,6 +2481,11 @@
    "lat": 39.7392,
    "lon": -104.9903,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "0803360",
+    "name": "Denver County School District 1",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 94718,
     "median_home_value": 616000,
@@ -2372,6 +2552,11 @@
    "lat": 38.8339,
    "lon": -104.8214,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "0803060",
+    "name": "Colorado Springs School District 11",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 84818,
     "median_home_value": 452600,
@@ -2437,6 +2622,11 @@
    "county_name": "Larimer County (part)",
    "lat": 40.548216,
    "lon": -105.064833,
+   "school_district": {
+    "leaid": "0803990",
+    "name": "Poudre School District R-1",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 85070,
     "median_home_value": 577900,
@@ -2502,6 +2692,11 @@
    "county_name": "Boulder County (part)",
    "lat": 40.024431,
    "lon": -105.251251,
+   "school_district": {
+    "leaid": "0802490",
+    "name": "Boulder Valley School District RE-2",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 87493,
     "median_home_value": 1039500,
@@ -2567,6 +2762,11 @@
    "county_name": "La Plata County (part)",
    "lat": 37.264534,
    "lon": -107.874124,
+   "school_district": {
+    "leaid": "0803480",
+    "name": "Durango School District 9-R",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 78602,
     "median_home_value": 668400,
@@ -2632,6 +2832,11 @@
    "county_name": "Western Connecticut Planning Region (part)",
    "lat": 41.079611,
    "lon": -73.54608,
+   "school_district": {
+    "leaid": "0904320",
+    "name": "Stamford School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 111586,
     "median_home_value": 624400,
@@ -2697,6 +2902,11 @@
    "county_name": "South Central Connecticut Planning Region (part)",
    "lat": 41.310809,
    "lon": -72.924953,
+   "school_district": {
+    "leaid": "0902790",
+    "name": "New Haven School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 56851,
     "median_home_value": 287100,
@@ -2762,6 +2972,11 @@
    "county_name": "Capitol Planning Region (part)",
    "lat": 41.765933,
    "lon": -72.681579,
+   "school_district": {
+    "leaid": "0901920",
+    "name": "Hartford School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 46411,
     "median_home_value": 228600,
@@ -2827,6 +3042,11 @@
    "county_name": "Lower Connecticut River Valley Planning Region (part)",
    "lat": 41.548611,
    "lon": -72.656784,
+   "school_district": {
+    "leaid": "0902490",
+    "name": "Middletown School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 79438,
     "median_home_value": 295300,
@@ -2892,6 +3112,11 @@
    "county_name": "New Castle County (part)",
    "lat": 39.735651,
    "lon": -75.532104,
+   "school_district": {
+    "leaid": "1000230",
+    "name": "Colonial School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 58671,
     "median_home_value": 231400,
@@ -2957,6 +3182,11 @@
    "county_name": "Kent County (part)",
    "lat": 39.160602,
    "lon": -75.521659,
+   "school_district": {
+    "leaid": "1000190",
+    "name": "Capital School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 60199,
     "median_home_value": 258900,
@@ -3022,6 +3252,11 @@
    "county_name": "New Castle County (part)",
    "lat": 39.677649,
    "lon": -75.757479,
+   "school_district": {
+    "leaid": "1000200",
+    "name": "Christina School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 76912,
     "median_home_value": 382500,
@@ -3087,6 +3322,11 @@
    "county_name": "Sussex County (part)",
    "lat": 38.778644,
    "lon": -75.143689,
+   "school_district": {
+    "leaid": "1000170",
+    "name": "Cape Henlopen School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 96393,
     "median_home_value": 826100,
@@ -3152,6 +3392,11 @@
    "county_name": "District of Columbia",
    "lat": 38.904247,
    "lon": -77.016517,
+   "school_district": {
+    "leaid": "1100030",
+    "name": "District of Columbia Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 109870,
     "median_home_value": 737100,
@@ -3218,6 +3463,11 @@
    "lat": 30.3322,
    "lon": -81.6557,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "1200480",
+    "name": "Duval County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 69872,
     "median_home_value": 293700,
@@ -3283,6 +3533,11 @@
    "county_name": "Miami-Dade County (part)",
    "lat": 25.775163,
    "lon": -80.208615,
+   "school_district": {
+    "leaid": "1200390",
+    "name": "Dade County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 62462,
     "median_home_value": 518100,
@@ -3348,6 +3603,11 @@
    "county_name": "Hillsborough County (part)",
    "lat": 27.970086,
    "lon": -82.479673,
+   "school_district": {
+    "leaid": "1200870",
+    "name": "Hillsborough County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 75475,
     "median_home_value": 420400,
@@ -3414,6 +3674,11 @@
    "lat": 28.5384,
    "lon": -81.3789,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "1201440",
+    "name": "Orange County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 72336,
     "median_home_value": 394100,
@@ -3479,6 +3744,11 @@
    "county_name": "Pinellas County (part)",
    "lat": 27.762727,
    "lon": -82.644131,
+   "school_district": {
+    "leaid": "1201560",
+    "name": "Pinellas County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 75192,
     "median_home_value": 371100,
@@ -3544,6 +3814,11 @@
    "county_name": "St. Lucie County (part)",
    "lat": 27.280554,
    "lon": -80.388261,
+   "school_district": {
+    "leaid": "1201770",
+    "name": "St. Lucie County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 80648,
     "median_home_value": 369200,
@@ -3609,6 +3884,11 @@
    "county_name": "Lee County (part)",
    "lat": 26.643192,
    "lon": -81.997364,
+   "school_district": {
+    "leaid": "1201080",
+    "name": "Lee County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 78104,
     "median_home_value": 373500,
@@ -3674,6 +3954,11 @@
    "county_name": "Leon County (part)",
    "lat": 30.453529,
    "lon": -84.252272,
+   "school_district": {
+    "leaid": "1201110",
+    "name": "Leon County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 57409,
     "median_home_value": 294400,
@@ -3739,6 +4024,11 @@
    "county_name": "Broward County (part)",
    "lat": 26.141227,
    "lon": -80.146731,
+   "school_district": {
+    "leaid": "1200180",
+    "name": "Broward County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 83130,
     "median_home_value": 486700,
@@ -3804,6 +4094,11 @@
    "county_name": "Alachua County (part)",
    "lat": 29.679537,
    "lon": -82.346793,
+   "school_district": {
+    "leaid": "1200030",
+    "name": "Alachua County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 46195,
     "median_home_value": 247500,
@@ -3869,6 +4164,11 @@
    "county_name": "Palm Beach County (part)",
    "lat": 26.745114,
    "lon": -80.127038,
+   "school_district": {
+    "leaid": "1201500",
+    "name": "Palm Beach County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 73446,
     "median_home_value": 414200,
@@ -3934,6 +4234,11 @@
    "county_name": "Polk County (part)",
    "lat": 28.055496,
    "lon": -81.954772,
+   "school_district": {
+    "leaid": "1201590",
+    "name": "Polk County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 64185,
     "median_home_value": 249400,
@@ -3999,6 +4304,11 @@
    "county_name": "Palm Beach County (part)",
    "lat": 26.37269,
    "lon": -80.103711,
+   "school_district": {
+    "leaid": "1201500",
+    "name": "Palm Beach County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 106273,
     "median_home_value": 722700,
@@ -4064,6 +4374,11 @@
    "county_name": "Lee County (part)",
    "lat": 26.61982,
    "lon": -81.831673,
+   "school_district": {
+    "leaid": "1201080",
+    "name": "Lee County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 63732,
     "median_home_value": 384500,
@@ -4129,6 +4444,11 @@
    "county_name": "Brevard County (part)",
    "lat": 28.110438,
    "lon": -80.662717,
+   "school_district": {
+    "leaid": "1200150",
+    "name": "Brevard County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 66991,
     "median_home_value": 306400,
@@ -4194,6 +4514,11 @@
    "county_name": "Volusia County (part)",
    "lat": 29.19071,
    "lon": -81.097083,
+   "school_district": {
+    "leaid": "1201920",
+    "name": "Volusia County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 52058,
     "median_home_value": 287700,
@@ -4259,6 +4584,11 @@
    "county_name": "Marion County (part)",
    "lat": 29.17751,
    "lon": -82.151025,
+   "school_district": {
+    "leaid": "1201260",
+    "name": "Marion County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 56376,
     "median_home_value": 241400,
@@ -4324,6 +4654,11 @@
    "county_name": "Sarasota County (part)",
    "lat": 27.338257,
    "lon": -82.543721,
+   "school_district": {
+    "leaid": "1201680",
+    "name": "Sarasota County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 72105,
     "median_home_value": 463000,
@@ -4389,6 +4724,11 @@
    "county_name": "Escambia County (part)",
    "lat": 30.440989,
    "lon": -87.191242,
+   "school_district": {
+    "leaid": "1200510",
+    "name": "Escambia County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 74212,
     "median_home_value": 314400,
@@ -4454,6 +4794,11 @@
    "county_name": "Orange County (part)",
    "lat": 28.59663,
    "lon": -81.345748,
+   "school_district": {
+    "leaid": "1201440",
+    "name": "Orange County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 105724,
     "median_home_value": 731400,
@@ -4519,6 +4864,11 @@
    "county_name": "Sarasota County (part)",
    "lat": 27.116973,
    "lon": -82.41519,
+   "school_district": {
+    "leaid": "1201680",
+    "name": "Sarasota County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 76755,
     "median_home_value": 434700,
@@ -4582,6 +4932,11 @@
    "county_fips": "12109",
    "lat": 30.111553,
    "lon": -81.371747,
+   "school_district": {
+    "leaid": "1201740",
+    "name": "St. Johns County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 124558,
     "median_home_value": 792600,
@@ -4648,6 +5003,11 @@
    "county_name": "Monroe County (part)",
    "lat": 24.565063,
    "lon": -81.775539,
+   "school_district": {
+    "leaid": "1201320",
+    "name": "Monroe County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 87037,
     "median_home_value": 852400,
@@ -4713,6 +5073,11 @@
    "county_name": "Collier County (part)",
    "lat": 26.150485,
    "lon": -81.795299,
+   "school_district": {
+    "leaid": "1200330",
+    "name": "Collier County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 153182,
     "median_home_value": 1525600,
@@ -4778,6 +5143,11 @@
    "county_name": "St. Johns County (part)",
    "lat": 29.896152,
    "lon": -81.311128,
+   "school_district": {
+    "leaid": "1201740",
+    "name": "St. Johns County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 78151,
     "median_home_value": 439800,
@@ -4841,6 +5211,11 @@
    "county_name": "Sumter County (part)",
    "lat": 28.898947,
    "lon": -81.993737,
+   "school_district": {
+    "leaid": "1201800",
+    "name": "Sumter County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 77622,
     "median_home_value": 400100,
@@ -4907,6 +5282,11 @@
    "lat": 33.749,
    "lon": -84.388,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "1300120",
+    "name": "Atlanta City School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 85652,
     "median_home_value": 439600,
@@ -4973,6 +5353,11 @@
    "lat": 33.4735,
    "lon": -82.0105,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "1304380",
+    "name": "Richmond County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 55485,
     "median_home_value": 178400,
@@ -5039,6 +5424,11 @@
    "lat": 32.8407,
    "lon": -83.6324,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "1300420",
+    "name": "Bibb County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 51234,
     "median_home_value": 174500,
@@ -5104,6 +5494,11 @@
    "county_name": "Chatham County (part)",
    "lat": 32.018043,
    "lon": -81.196492,
+   "school_district": {
+    "leaid": "1301020",
+    "name": "Chatham County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 57137,
     "median_home_value": 248900,
@@ -5169,6 +5564,11 @@
    "county_name": "Clarke County (part)",
    "lat": 33.949597,
    "lon": -83.370088,
+   "school_district": {
+    "leaid": "1301170",
+    "name": "Clarke County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 52974,
     "median_home_value": 299200,
@@ -5234,6 +5634,11 @@
    "county_name": "Fulton County (part)",
    "lat": 34.070866,
    "lon": -84.27265,
+   "school_district": {
+    "leaid": "1302280",
+    "name": "Fulton County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 147612,
     "median_home_value": 649000,
@@ -5299,6 +5704,11 @@
    "county_name": "DeKalb County (part)",
    "lat": 33.771067,
    "lon": -84.295784,
+   "school_district": {
+    "leaid": "1301680",
+    "name": "Decatur City School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 139397,
     "median_home_value": 701400,
@@ -5364,6 +5774,11 @@
    "county_name": "Glynn County (part)",
    "lat": 31.136149,
    "lon": -81.466936,
+   "school_district": {
+    "leaid": "1302400",
+    "name": "Glynn County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 40288,
     "median_home_value": 155900,
@@ -5429,6 +5844,11 @@
    "county_name": "Lumpkin County (part)",
    "lat": 34.529909,
    "lon": -83.979579,
+   "school_district": {
+    "leaid": "1303420",
+    "name": "Lumpkin County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 77516,
     "median_home_value": 531100,
@@ -5494,6 +5914,11 @@
    "county_name": "Fannin County (part)",
    "lat": 34.866491,
    "lon": -84.321858,
+   "school_district": {
+    "leaid": "1302100",
+    "name": "Fannin County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 44773,
     "median_home_value": 348200,
@@ -5560,6 +5985,11 @@
    "county_name": "Honolulu County (part)",
    "lat": 21.324347,
    "lon": -157.84764,
+   "school_district": {
+    "leaid": "1500030",
+    "name": "Hawaii Department of Education",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 86504,
     "median_home_value": 843400,
@@ -5623,6 +6053,11 @@
    "county_name": "Hawaii County (part)",
    "lat": 19.688748,
    "lon": -155.082892,
+   "school_district": {
+    "leaid": "1500030",
+    "name": "Hawaii Department of Education",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 81779,
     "median_home_value": 483000,
@@ -5686,6 +6121,11 @@
    "county_name": "Maui County (part)",
    "lat": 20.766087,
    "lon": -156.435214,
+   "school_district": {
+    "leaid": "1500030",
+    "name": "Hawaii Department of Education",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 87772,
     "median_home_value": 919900,
@@ -5751,6 +6191,11 @@
    "county_name": "Ada County (part)",
    "lat": 43.599335,
    "lon": -116.229817,
+   "school_district": {
+    "leaid": "1600360",
+    "name": "Boise City Independent School District 1",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 83904,
     "median_home_value": 484800,
@@ -5816,6 +6261,11 @@
    "county_name": "Ada County (part)",
    "lat": 43.61149,
    "lon": -116.400662,
+   "school_district": {
+    "leaid": "1602100",
+    "name": "Meridian Joint School District 2",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 100795,
     "median_home_value": 531600,
@@ -5881,6 +6331,11 @@
    "county_name": "Bonneville County (part)",
    "lat": 43.489616,
    "lon": -112.03534,
+   "school_district": {
+    "leaid": "1601530",
+    "name": "Idaho Falls School District 91",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 73110,
     "median_home_value": 335500,
@@ -5946,6 +6401,11 @@
    "county_name": "Kootenai County (part)",
    "lat": 47.702887,
    "lon": -116.795799,
+   "school_district": {
+    "leaid": "1600780",
+    "name": "Coeur d'Alene School District 271",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 72338,
     "median_home_value": 483500,
@@ -6011,6 +6471,11 @@
    "county_name": "Twin Falls County (part)",
    "lat": 42.563807,
    "lon": -114.460597,
+   "school_district": {
+    "leaid": "1603240",
+    "name": "Twin Falls School District 411",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 61205,
     "median_home_value": 321300,
@@ -6076,6 +6541,11 @@
    "county_name": "Bonner County (part)",
    "lat": 48.281694,
    "lon": -116.560013,
+   "school_district": {
+    "leaid": "1600002",
+    "name": "Lake Pend Oreille School District 84",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 72289,
     "median_home_value": 465600,
@@ -6142,6 +6612,11 @@
    "lat": 41.8781,
    "lon": -87.6298,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "1709930",
+    "name": "Chicago Public School District 299",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 77902,
     "median_home_value": 334100,
@@ -6207,6 +6682,11 @@
    "county_name": "DuPage County (part)",
    "lat": 41.749173,
    "lon": -88.162019,
+   "school_district": {
+    "leaid": "1727710",
+    "name": "Naperville Community Unit District 203",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 155105,
     "median_home_value": 540200,
@@ -6272,6 +6752,11 @@
    "county_name": "Sangamon County (part)",
    "lat": 39.791063,
    "lon": -89.644572,
+   "school_district": {
+    "leaid": "1737080",
+    "name": "Springfield School District 186",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 66064,
     "median_home_value": 162100,
@@ -6337,6 +6822,11 @@
    "county_name": "Champaign County (part)",
    "lat": 40.114099,
    "lon": -88.274619,
+   "school_district": {
+    "leaid": "1709420",
+    "name": "Champaign Community Unit School District 4",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 56118,
     "median_home_value": 210900,
@@ -6402,6 +6892,11 @@
    "county_name": "Cook County (part)",
    "lat": 42.046391,
    "lon": -87.694352,
+   "school_district": {
+    "leaid": "1714460",
+    "name": "Evanston Community Consolidated School District 65",
+    "type": "secondary"
+   },
    "acs_2020_24": {
     "median_household_income": 96434,
     "median_home_value": 481200,
@@ -6467,6 +6962,11 @@
    "county_name": "Jo Daviess County (part)",
    "lat": 42.42206,
    "lon": -90.427804,
+   "school_district": {
+    "leaid": "1716050",
+    "name": "Galena Unit School District 120",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 58689,
     "median_home_value": 233200,
@@ -6533,6 +7033,11 @@
    "lat": 39.7684,
    "lon": -86.1581,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "1804770",
+    "name": "Indianapolis Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 66219,
     "median_home_value": 224800,
@@ -6598,6 +7103,11 @@
    "county_name": "Allen County (part)",
    "lat": 41.088193,
    "lon": -85.142791,
+   "school_district": {
+    "leaid": "1803630",
+    "name": "Fort Wayne Community Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 61422,
     "median_home_value": 188900,
@@ -6663,6 +7173,11 @@
    "county_name": "Hamilton County (part)",
    "lat": 39.96183,
    "lon": -85.968364,
+   "school_district": {
+    "leaid": "1810650",
+    "name": "Hamilton Southeastern Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 130203,
     "median_home_value": 391000,
@@ -6728,6 +7243,11 @@
    "county_name": "Hamilton County (part)",
    "lat": 39.965479,
    "lon": -86.148369,
+   "school_district": {
+    "leaid": "1801200",
+    "name": "Carmel Clay Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 141505,
     "median_home_value": 486800,
@@ -6793,6 +7313,11 @@
    "county_name": "Monroe County (part)",
    "lat": 39.1637,
    "lon": -86.524264,
+   "school_district": {
+    "leaid": "1800630",
+    "name": "Monroe County Community School Corporation",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 50465,
     "median_home_value": 321400,
@@ -6858,6 +7383,11 @@
    "county_name": "Polk County (part)",
    "lat": 41.57259,
    "lon": -93.610243,
+   "school_district": {
+    "leaid": "1908970",
+    "name": "Des Moines Independent Community School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 65932,
     "median_home_value": 194700,
@@ -6923,6 +7453,11 @@
    "county_name": "Linn County (part)",
    "lat": 41.96419,
    "lon": -91.67917,
+   "school_district": {
+    "leaid": "1906540",
+    "name": "Cedar Rapids Community School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 70424,
     "median_home_value": 187100,
@@ -6988,6 +7523,11 @@
    "county_name": "Johnson County (part)",
    "lat": 41.655661,
    "lon": -91.530859,
+   "school_district": {
+    "leaid": "1914700",
+    "name": "Iowa City Community School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 58546,
     "median_home_value": 285900,
@@ -7053,6 +7593,11 @@
    "county_name": "Story County (part)",
    "lat": 42.026327,
    "lon": -93.621264,
+   "school_district": {
+    "leaid": "1903540",
+    "name": "Ames Community School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 60991,
     "median_home_value": 277400,
@@ -7119,6 +7664,11 @@
    "lat": 37.6872,
    "lon": -97.3301,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "2012990",
+    "name": "Wichita Unified School District 259",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 64620,
     "median_home_value": 190800,
@@ -7184,6 +7734,11 @@
    "county_name": "Johnson County (part)",
    "lat": 38.889042,
    "lon": -94.690584,
+   "school_district": {
+    "leaid": "2012000",
+    "name": "Blue Valley Unified School District 229",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 104834,
     "median_home_value": 413600,
@@ -7249,6 +7804,11 @@
    "county_name": "Douglas County (part)",
    "lat": 38.959551,
    "lon": -95.265468,
+   "school_district": {
+    "leaid": "2008400",
+    "name": "Lawrence Unified School District 497",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 65009,
     "median_home_value": 292700,
@@ -7314,6 +7874,11 @@
    "county_name": "Riley County (part)",
    "lat": 39.188307,
    "lon": -96.605864,
+   "school_district": {
+    "leaid": "2009180",
+    "name": "Manhattan-Ogden Unified School District 383",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 60172,
     "median_home_value": 246700,
@@ -7380,6 +7945,11 @@
    "lat": 38.2527,
    "lon": -85.7585,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "2102990",
+    "name": "Jefferson County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 66849,
     "median_home_value": 233900,
@@ -7446,6 +8016,11 @@
    "lat": 38.0406,
    "lon": -84.5037,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "2101860",
+    "name": "Fayette County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 69479,
     "median_home_value": 293500,
@@ -7511,6 +8086,11 @@
    "county_name": "Warren County (part)",
    "lat": 36.976832,
    "lon": -86.433661,
+   "school_district": {
+    "leaid": "2100570",
+    "name": "Bowling Green Independent School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 48873,
     "median_home_value": 241900,
@@ -7576,6 +8156,11 @@
    "county_name": "Kenton County (part)",
    "lat": 39.035109,
    "lon": -84.519648,
+   "school_district": {
+    "leaid": "2103090",
+    "name": "Kenton County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 61166,
     "median_home_value": 187300,
@@ -7641,6 +8226,11 @@
    "county_name": "McCracken County (part)",
    "lat": 37.070892,
    "lon": -88.644477,
+   "school_district": {
+    "leaid": "2104650",
+    "name": "Paducah Independent School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 49915,
     "median_home_value": 165300,
@@ -7707,6 +8297,11 @@
    "lat": 29.9511,
    "lon": -90.0715,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "2201170",
+    "name": "Orleans Parish School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 56631,
     "median_home_value": 315700,
@@ -7772,6 +8367,11 @@
    "county_name": "East Baton Rouge Parish (part)",
    "lat": 30.440443,
    "lon": -91.133166,
+   "school_district": {
+    "leaid": "2200540",
+    "name": "East Baton Rouge Parish School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 49994,
     "median_home_value": 234700,
@@ -7837,6 +8437,11 @@
    "county_name": "Caddo Parish (part)",
    "lat": 32.466879,
    "lon": -93.792193,
+   "school_district": {
+    "leaid": "2200300",
+    "name": "Caddo Parish School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 48699,
     "median_home_value": 178900,
@@ -7902,6 +8507,11 @@
    "county_name": "Lafayette Parish (part)",
    "lat": 30.2056,
    "lon": -92.028058,
+   "school_district": {
+    "leaid": "2200870",
+    "name": "Lafayette Parish School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 61915,
     "median_home_value": 257000,
@@ -7967,6 +8577,11 @@
    "county_name": "Cumberland County (part)",
    "lat": 43.633157,
    "lon": -70.185305,
+   "school_district": {
+    "leaid": "2309930",
+    "name": "Portland",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 79540,
     "median_home_value": 489600,
@@ -8032,6 +8647,11 @@
    "county_name": "Penobscot County (part)",
    "lat": 44.829625,
    "lon": -68.788767,
+   "school_district": {
+    "leaid": "2302820",
+    "name": "Bangor",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 59942,
     "median_home_value": 219600,
@@ -8097,6 +8717,11 @@
    "county_name": "Sagadahoc County (part)",
    "lat": 43.93253,
    "lon": -69.847186,
+   "school_district": {
+    "leaid": "2314772",
+    "name": "Regional School Unit 01",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 69390,
     "median_home_value": 310900,
@@ -8162,6 +8787,11 @@
    "county_name": "Knox County (part)",
    "lat": 44.123883,
    "lon": -69.130452,
+   "school_district": {
+    "leaid": "2314787",
+    "name": "Regional School Unit 13",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 56533,
     "median_home_value": 245800,
@@ -8226,6 +8856,11 @@
    "county_fips": "23017",
    "lat": 44.444449,
    "lon": -70.74979,
+   "school_district": {
+    "leaid": "2311670",
+    "name": "School Administrative District 44",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 58929,
     "median_home_value": 344900,
@@ -8292,6 +8927,11 @@
    "county_name": "Baltimore city",
    "lat": 39.300032,
    "lon": -76.610476,
+   "school_district": {
+    "leaid": "2400090",
+    "name": "Baltimore City Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 62177,
     "median_home_value": 229600,
@@ -8357,6 +8997,11 @@
    "county_name": "Frederick County (part)",
    "lat": 39.434089,
    "lon": -77.414539,
+   "school_district": {
+    "leaid": "2400330",
+    "name": "Frederick County Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 97069,
     "median_home_value": 401500,
@@ -8422,6 +9067,11 @@
    "county_name": "Anne Arundel County (part)",
    "lat": 38.972152,
    "lon": -76.505332,
+   "school_district": {
+    "leaid": "2400060",
+    "name": "Anne Arundel County Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 113860,
     "median_home_value": 548900,
@@ -8487,6 +9137,11 @@
    "county_name": "Worcester County (part)",
    "lat": 38.393125,
    "lon": -75.071208,
+   "school_district": {
+    "leaid": "2400720",
+    "name": "Worcester County Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 77750,
     "median_home_value": 429000,
@@ -8552,6 +9207,11 @@
    "county_name": "Suffolk County (part)",
    "lat": 42.338551,
    "lon": -71.018253,
+   "school_district": {
+    "leaid": "2502790",
+    "name": "Boston School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 97344,
     "median_home_value": 731700,
@@ -8617,6 +9277,11 @@
    "county_name": "Worcester County (part)",
    "lat": 42.269478,
    "lon": -71.807783,
+   "school_district": {
+    "leaid": "2513230",
+    "name": "Worcester School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 70102,
     "median_home_value": 374400,
@@ -8682,6 +9347,11 @@
    "county_name": "Middlesex County (part)",
    "lat": 42.376043,
    "lon": -71.11868,
+   "school_district": {
+    "leaid": "2503270",
+    "name": "Cambridge School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 130748,
     "median_home_value": 1092100,
@@ -8746,6 +9416,11 @@
    "county_fips": "25023",
    "lat": 41.894085,
    "lon": -70.61861,
+   "school_district": {
+    "leaid": "2509720",
+    "name": "Plymouth School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 116941,
     "median_home_value": 527400,
@@ -8810,6 +9485,11 @@
    "county_fips": "25001",
    "lat": 41.661478,
    "lon": -70.356951,
+   "school_district": {
+    "leaid": "2502310",
+    "name": "Barnstable School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 91982,
     "median_home_value": 602500,
@@ -8875,6 +9555,11 @@
    "county_fips": "25001",
    "lat": 41.594889,
    "lon": -70.599245,
+   "school_district": {
+    "leaid": "2504860",
+    "name": "Falmouth School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 93043,
     "median_home_value": 629900,
@@ -8941,6 +9626,11 @@
    "county_name": "Hampshire County (part)",
    "lat": 42.327044,
    "lon": -72.67463,
+   "school_district": {
+    "leaid": "2508850",
+    "name": "Northampton School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 80288,
     "median_home_value": 429700,
@@ -9005,6 +9695,11 @@
    "county_fips": "25007",
    "lat": 41.4,
    "lon": -70.62,
+   "school_district": {
+    "leaid": "2500043",
+    "name": "Up-Island Regional School District",
+    "type": "secondary"
+   },
    "acs_2020_24": {
     "median_household_income": 125786,
     "median_home_value": 1165800,
@@ -9081,6 +9776,11 @@
    "lat": 42.3314,
    "lon": -83.0458,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "2601103",
+    "name": "Detroit Public Schools Community District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 39938,
     "median_home_value": 83900,
@@ -9146,6 +9846,11 @@
    "county_name": "Kent County (part)",
    "lat": 42.961156,
    "lon": -85.65557,
+   "school_district": {
+    "leaid": "2616440",
+    "name": "Grand Rapids Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 69108,
     "median_home_value": 244500,
@@ -9211,6 +9916,11 @@
    "county_name": "Washtenaw County (part)",
    "lat": 42.276147,
    "lon": -83.73086,
+   "school_district": {
+    "leaid": "2602820",
+    "name": "Ann Arbor Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 82212,
     "median_home_value": 453400,
@@ -9276,6 +9986,11 @@
    "county_name": "Kalamazoo County (part)",
    "lat": 42.275163,
    "lon": -85.588501,
+   "school_district": {
+    "leaid": "2619950",
+    "name": "Kalamazoo Public School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 52272,
     "median_home_value": 179000,
@@ -9341,6 +10056,11 @@
    "county_name": "Grand Traverse County (part)",
    "lat": 44.754309,
    "lon": -85.603011,
+   "school_district": {
+    "leaid": "2633870",
+    "name": "Traverse City Area Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 74087,
     "median_home_value": 415400,
@@ -9406,6 +10126,11 @@
    "county_name": "Hennepin County (part)",
    "lat": 44.963324,
    "lon": -93.26832,
+   "school_district": {
+    "leaid": "2721240",
+    "name": "Minneapolis Public School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 80846,
     "median_home_value": 362200,
@@ -9471,6 +10196,11 @@
    "county_name": "Ramsey County (part)",
    "lat": 44.948901,
    "lon": -93.104063,
+   "school_district": {
+    "leaid": "2733840",
+    "name": "St. Paul Public School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 73394,
     "median_home_value": 294500,
@@ -9536,6 +10266,11 @@
    "county_name": "Olmsted County (part)",
    "lat": 44.014299,
    "lon": -92.478592,
+   "school_district": {
+    "leaid": "2731800",
+    "name": "Rochester Public School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 89389,
     "median_home_value": 310500,
@@ -9601,6 +10336,11 @@
    "county_name": "St. Louis County (part)",
    "lat": 46.774458,
    "lon": -92.134135,
+   "school_district": {
+    "leaid": "2711040",
+    "name": "Duluth Public School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 68807,
     "median_home_value": 242700,
@@ -9666,6 +10406,11 @@
    "county_name": "Hinds County (part)",
    "lat": 32.315834,
    "lon": -90.21285,
+   "school_district": {
+    "leaid": "2802190",
+    "name": "Jackson Public School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 42071,
     "median_home_value": 111700,
@@ -9731,6 +10476,11 @@
    "county_name": "Forrest County (part)",
    "lat": 31.307305,
    "lon": -89.317434,
+   "school_district": {
+    "leaid": "2801800",
+    "name": "Hattiesburg Public School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 46342,
     "median_home_value": 165900,
@@ -9796,6 +10546,11 @@
    "county_name": "Lafayette County (part)",
    "lat": 34.351262,
    "lon": -89.536981,
+   "school_district": {
+    "leaid": "2803450",
+    "name": "Oxford School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 64451,
     "median_home_value": 385700,
@@ -9861,6 +10616,11 @@
    "county_name": "Jackson County (part)",
    "lat": 30.402704,
    "lon": -88.788647,
+   "school_district": {
+    "leaid": "2803360",
+    "name": "Ocean Springs School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 79712,
     "median_home_value": 259400,
@@ -9927,6 +10687,11 @@
    "lat": 39.0997,
    "lon": -94.5786,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "2916400",
+    "name": "Kansas City 33 School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 69166,
     "median_home_value": 242900,
@@ -9992,6 +10757,11 @@
    "county_name": "St. Louis city",
    "lat": 38.635699,
    "lon": -90.244582,
+   "school_district": {
+    "leaid": "2929280",
+    "name": "St. Louis City School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 56160,
     "median_home_value": 197500,
@@ -10057,6 +10827,11 @@
    "county_name": "Greene County (part)",
    "lat": 37.194157,
    "lon": -93.292642,
+   "school_district": {
+    "leaid": "2928860",
+    "name": "Springfield R-XII School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 49311,
     "median_home_value": 177700,
@@ -10122,6 +10897,11 @@
    "county_name": "Boone County (part)",
    "lat": 38.94729,
    "lon": -92.326387,
+   "school_district": {
+    "leaid": "2901000",
+    "name": "Columbia 93 School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 66498,
     "median_home_value": 284600,
@@ -10187,6 +10967,11 @@
    "county_name": "Taney County (part)",
    "lat": 36.612287,
    "lon": -93.291812,
+   "school_district": {
+    "leaid": "2905760",
+    "name": "Branson R-IV School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 51978,
     "median_home_value": 251000,
@@ -10252,6 +11037,11 @@
    "county_name": "Yellowstone County (part)",
    "lat": 45.788538,
    "lon": -108.552475,
+   "school_district": {
+    "leaid": "3003870",
+    "name": "Billings Elementary School District",
+    "type": "secondary"
+   },
    "acs_2020_24": {
     "median_household_income": 73712,
     "median_home_value": 343400,
@@ -10317,6 +11107,11 @@
    "county_name": "Missoula County (part)",
    "lat": 46.874359,
    "lon": -114.026136,
+   "school_district": {
+    "leaid": "3018570",
+    "name": "Missoula Elementary School District",
+    "type": "secondary"
+   },
    "acs_2020_24": {
     "median_household_income": 70392,
     "median_home_value": 473100,
@@ -10382,6 +11177,11 @@
    "county_name": "Gallatin County (part)",
    "lat": 45.683155,
    "lon": -111.053782,
+   "school_district": {
+    "leaid": "3004560",
+    "name": "Bozeman Elementary School District",
+    "type": "secondary"
+   },
    "acs_2020_24": {
     "median_household_income": 85747,
     "median_home_value": 687900,
@@ -10447,6 +11247,11 @@
    "county_name": "Flathead County (part)",
    "lat": 48.437991,
    "lon": -114.348035,
+   "school_district": {
+    "leaid": "3027740",
+    "name": "Whitefish Elementary School District",
+    "type": "secondary"
+   },
    "acs_2020_24": {
     "median_household_income": 73811,
     "median_home_value": 684300,
@@ -10513,6 +11318,11 @@
    "lat": 41.2565,
    "lon": -95.9345,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "3174820",
+    "name": "Omaha Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 73201,
     "median_home_value": 245500,
@@ -10578,6 +11388,11 @@
    "county_name": "Lancaster County (part)",
    "lat": 40.810284,
    "lon": -96.674856,
+   "school_district": {
+    "leaid": "3172840",
+    "name": "Lincoln Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 71867,
     "median_home_value": 264000,
@@ -10643,6 +11458,11 @@
    "county_name": "Buffalo County (part)",
    "lat": 40.701745,
    "lon": -99.082312,
+   "school_district": {
+    "leaid": "3172390",
+    "name": "Kearney Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 69724,
     "median_home_value": 244600,
@@ -10709,6 +11529,11 @@
    "lat": 36.1699,
    "lon": -115.1398,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "3200060",
+    "name": "Clark County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 73877,
     "median_home_value": 427900,
@@ -10775,6 +11600,11 @@
    "lat": 36.0395,
    "lon": -114.9817,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "3200060",
+    "name": "Clark County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 90138,
     "median_home_value": 484900,
@@ -10840,6 +11670,11 @@
    "county_name": "Washoe County (part)",
    "lat": 39.549097,
    "lon": -119.849907,
+   "school_district": {
+    "leaid": "3200480",
+    "name": "Washoe County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 80760,
     "median_home_value": 548300,
@@ -10906,6 +11741,11 @@
    "lat": 39.1638,
    "lon": -119.7674,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "3200390",
+    "name": "Carson City School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 72355,
     "median_home_value": 453000,
@@ -10972,6 +11812,11 @@
    "lat": 35.9786,
    "lon": -114.8325,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "3200060",
+    "name": "Clark County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 74757,
     "median_home_value": 435600,
@@ -11037,6 +11882,11 @@
    "county_name": "Hillsborough County (part)",
    "lat": 42.984941,
    "lon": -71.444131,
+   "school_district": {
+    "leaid": "3304590",
+    "name": "Manchester School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 81007,
     "median_home_value": 365600,
@@ -11102,6 +11952,11 @@
    "county_name": "Hillsborough County (part)",
    "lat": 42.749074,
    "lon": -71.490544,
+   "school_district": {
+    "leaid": "3304980",
+    "name": "Nashua School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 96326,
     "median_home_value": 403900,
@@ -11167,6 +12022,11 @@
    "county_name": "Merrimack County (part)",
    "lat": 43.232493,
    "lon": -71.561252,
+   "school_district": {
+    "leaid": "3302460",
+    "name": "Concord School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 84902,
     "median_home_value": 350900,
@@ -11232,6 +12092,11 @@
    "county_name": "Rockingham County (part)",
    "lat": 43.060594,
    "lon": -70.780349,
+   "school_district": {
+    "leaid": "3305820",
+    "name": "Portsmouth School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 106219,
     "median_home_value": 688500,
@@ -11296,6 +12161,11 @@
    "county_fips": "33015",
    "lat": 43.033467,
    "lon": -70.719223,
+   "school_district": {
+    "leaid": "3306030",
+    "name": "Rye School District",
+    "type": "secondary"
+   },
    "acs_2020_24": {
     "median_household_income": 140655,
     "median_home_value": 1028100,
@@ -11362,6 +12232,11 @@
    "county_name": "Hudson County (part)",
    "lat": 40.711417,
    "lon": -74.06476,
+   "school_district": {
+    "leaid": "3407830",
+    "name": "Jersey City School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 97710,
     "median_home_value": 566900,
@@ -11427,6 +12302,11 @@
    "county_name": "Hudson County (part)",
    "lat": 40.745251,
    "lon": -74.027926,
+   "school_district": {
+    "leaid": "3407350",
+    "name": "Hoboken City School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 180579,
     "median_home_value": 895100,
@@ -11492,6 +12372,11 @@
    "county_name": "Mercer County (part)",
    "lat": 40.358244,
    "lon": -74.666728,
+   "school_district": {
+    "leaid": "3413410",
+    "name": "Princeton Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 192079,
     "median_home_value": 1050600,
@@ -11557,6 +12442,11 @@
    "county_name": "Morris County (part)",
    "lat": 40.796562,
    "lon": -74.477318,
+   "school_district": {
+    "leaid": "3410810",
+    "name": "Morris Township School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 121340,
     "median_home_value": 567600,
@@ -11622,6 +12512,11 @@
    "county_name": "Cape May County (part)",
    "lat": 38.941147,
    "lon": -74.898372,
+   "school_district": {
+    "leaid": "3402700",
+    "name": "Cape May City School District",
+    "type": "secondary"
+   },
    "acs_2020_24": {
     "median_household_income": 62576,
     "median_home_value": 863900,
@@ -11688,6 +12583,11 @@
    "lat": 35.0844,
    "lon": -106.6504,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "3500060",
+    "name": "Albuquerque Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 68317,
     "median_home_value": 291500,
@@ -11753,6 +12653,11 @@
    "county_name": "Doña Ana County (part)",
    "lat": 32.326444,
    "lon": -106.789695,
+   "school_district": {
+    "leaid": "3501500",
+    "name": "Las Cruces Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 55422,
     "median_home_value": 231700,
@@ -11818,6 +12723,11 @@
    "county_name": "Santa Fe County (part)",
    "lat": 35.661981,
    "lon": -105.981815,
+   "school_district": {
+    "leaid": "3502370",
+    "name": "Santa Fe Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 73482,
     "median_home_value": 444900,
@@ -11883,6 +12793,11 @@
    "county_name": "Taos County (part)",
    "lat": 36.38715,
    "lon": -105.580386,
+   "school_district": {
+    "leaid": "3502520",
+    "name": "Taos Municipal Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 47304,
     "median_home_value": 445900,
@@ -11949,6 +12864,11 @@
    "lat": 40.7128,
    "lon": -74.006,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "3620580",
+    "name": "New York City Department Of Education",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 80483,
     "median_home_value": 777600,
@@ -12014,6 +12934,11 @@
    "county_name": "Erie County (part)",
    "lat": 42.892492,
    "lon": -78.859686,
+   "school_district": {
+    "leaid": "3605850",
+    "name": "Buffalo City School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 50041,
     "median_home_value": 164200,
@@ -12079,6 +13004,11 @@
    "county_name": "Monroe County (part)",
    "lat": 43.169927,
    "lon": -77.616891,
+   "school_district": {
+    "leaid": "3624750",
+    "name": "Rochester City School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 47213,
     "median_home_value": 139600,
@@ -12144,6 +13074,11 @@
    "county_name": "Albany County (part)",
    "lat": 42.665745,
    "lon": -73.798353,
+   "school_district": {
+    "leaid": "3602460",
+    "name": "Albany City School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 61986,
     "median_home_value": 234700,
@@ -12209,6 +13144,11 @@
    "county_name": "Tompkins County (part)",
    "lat": 42.443937,
    "lon": -76.503055,
+   "school_district": {
+    "leaid": "3615570",
+    "name": "Ithaca City School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 48784,
     "median_home_value": 342700,
@@ -12274,6 +13214,11 @@
    "county_name": "Saratoga County (part)",
    "lat": 43.067704,
    "lon": -73.778142,
+   "school_district": {
+    "leaid": "3625770",
+    "name": "Saratoga Springs City School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 105944,
     "median_home_value": 478100,
@@ -12339,6 +13284,11 @@
    "county_name": "Dutchess County (part)",
    "lat": 41.50324,
    "lon": -73.964735,
+   "school_district": {
+    "leaid": "3604140",
+    "name": "Beacon City School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 107859,
     "median_home_value": 471600,
@@ -12405,6 +13355,11 @@
    "lat": 35.2271,
    "lon": -80.8431,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "3702970",
+    "name": "Charlotte-Mecklenburg Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 82068,
     "median_home_value": 385700,
@@ -12471,6 +13426,11 @@
    "lat": 35.7796,
    "lon": -78.6382,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "3704720",
+    "name": "Wake County Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 85395,
     "median_home_value": 415800,
@@ -12537,6 +13497,11 @@
    "lat": 36.0726,
    "lon": -79.792,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "3701920",
+    "name": "Guilford County Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 61515,
     "median_home_value": 244800,
@@ -12602,6 +13567,11 @@
    "county_name": "Durham County (part)",
    "lat": 35.977928,
    "lon": -78.898109,
+   "school_district": {
+    "leaid": "3701260",
+    "name": "Durham Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 81619,
     "median_home_value": 392800,
@@ -12668,6 +13638,11 @@
    "lat": 36.0999,
    "lon": -80.2442,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "3701500",
+    "name": "Forsyth County Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 59268,
     "median_home_value": 233800,
@@ -12733,6 +13708,11 @@
    "county_name": "Wake County (part)",
    "lat": 35.781302,
    "lon": -78.823444,
+   "school_district": {
+    "leaid": "3704720",
+    "name": "Wake County Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 134905,
     "median_home_value": 580200,
@@ -12798,6 +13778,11 @@
    "county_name": "New Hanover County (part)",
    "lat": 34.209225,
    "lon": -77.885767,
+   "school_district": {
+    "leaid": "3703330",
+    "name": "New Hanover County Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 66738,
     "median_home_value": 383800,
@@ -12863,6 +13848,11 @@
    "county_name": "Buncombe County (part)",
    "lat": 35.570972,
    "lon": -82.552725,
+   "school_district": {
+    "leaid": "3700270",
+    "name": "Asheville City Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 71102,
     "median_home_value": 440000,
@@ -12928,6 +13918,11 @@
    "county_name": "Wake County (part)",
    "lat": 35.725577,
    "lon": -78.879919,
+   "school_district": {
+    "leaid": "3704720",
+    "name": "Wake County Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 144135,
     "median_home_value": 576100,
@@ -12993,6 +13988,11 @@
    "county_name": "Orange County (part)",
    "lat": 35.928328,
    "lon": -79.041375,
+   "school_district": {
+    "leaid": "3700720",
+    "name": "Chapel Hill-Carrboro Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 85989,
     "median_home_value": 613700,
@@ -13058,6 +14058,11 @@
    "county_name": "Watauga County (part)",
    "lat": 36.213842,
    "lon": -81.665197,
+   "school_district": {
+    "leaid": "3704830",
+    "name": "Watauga County Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 30065,
     "median_home_value": 411100,
@@ -13123,6 +14128,11 @@
    "county_name": "Moore County (part)",
    "lat": 35.195039,
    "lon": -79.402053,
+   "school_district": {
+    "leaid": "3703090",
+    "name": "Moore County Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 88535,
     "median_home_value": 451100,
@@ -13188,6 +14198,11 @@
    "county_name": "Henderson County (part)",
    "lat": 35.323353,
    "lon": -82.45584,
+   "school_district": {
+    "leaid": "3702100",
+    "name": "Henderson County Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 53449,
     "median_home_value": 317000,
@@ -13253,6 +14268,11 @@
    "county_name": "Haywood County (part)",
    "lat": 35.485663,
    "lon": -82.999206,
+   "school_district": {
+    "leaid": "3702040",
+    "name": "Haywood County Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 54923,
     "median_home_value": 281700,
@@ -13319,6 +14339,11 @@
    "county_name": "Buncombe County (part)",
    "lat": 35.614705,
    "lon": -82.325516,
+   "school_district": {
+    "leaid": "3700450",
+    "name": "Buncombe County Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 77042,
     "median_home_value": 358900,
@@ -13385,6 +14410,11 @@
    "county_name": "Transylvania County (part)",
    "lat": 35.247786,
    "lon": -82.728546,
+   "school_district": {
+    "leaid": "3704530",
+    "name": "Transylvania County Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 54103,
     "median_home_value": 450000,
@@ -13451,6 +14481,11 @@
    "county_name": "Jackson County (part)",
    "lat": 35.375434,
    "lon": -83.218481,
+   "school_district": {
+    "leaid": "3702340",
+    "name": "Jackson County Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 44086,
     "median_home_value": 201200,
@@ -13517,6 +14552,11 @@
    "county_name": "Watauga County (part)",
    "lat": 36.129182,
    "lon": -81.666326,
+   "school_district": {
+    "leaid": "3704830",
+    "name": "Watauga County Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 120938,
     "median_home_value": 705000,
@@ -13583,6 +14623,11 @@
    "county_name": "Cass County (part)",
    "lat": 46.8647,
    "lon": -96.82908,
+   "school_district": {
+    "leaid": "3806780",
+    "name": "Fargo Public School District 1",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 66998,
     "median_home_value": 281900,
@@ -13648,6 +14693,11 @@
    "county_name": "Burleigh County (part)",
    "lat": 46.814583,
    "lon": -100.770089,
+   "school_district": {
+    "leaid": "3800014",
+    "name": "Bismarck Public School District 1",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 78387,
     "median_home_value": 300300,
@@ -13713,6 +14763,11 @@
    "county_name": "Grand Forks County (part)",
    "lat": 47.919595,
    "lon": -97.087328,
+   "school_district": {
+    "leaid": "3808130",
+    "name": "Grand Forks Public School District 1",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 63627,
     "median_home_value": 249900,
@@ -13779,6 +14834,11 @@
    "lat": 39.9612,
    "lon": -82.9988,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "3904380",
+    "name": "Columbus City School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 66082,
     "median_home_value": 252900,
@@ -13844,6 +14904,11 @@
    "county_name": "Cuyahoga County (part)",
    "lat": 41.478462,
    "lon": -81.679435,
+   "school_district": {
+    "leaid": "3904378",
+    "name": "Cleveland Municipal School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 40801,
     "median_home_value": 102000,
@@ -13909,6 +14974,11 @@
    "county_name": "Hamilton County (part)",
    "lat": 39.140183,
    "lon": -84.505829,
+   "school_district": {
+    "leaid": "3904375",
+    "name": "Cincinnati City School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 52909,
     "median_home_value": 230900,
@@ -13974,6 +15044,11 @@
    "county_name": "Montgomery County (part)",
    "lat": 39.784743,
    "lon": -84.199632,
+   "school_district": {
+    "leaid": "3904384",
+    "name": "Dayton City School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 45247,
     "median_home_value": 100600,
@@ -14039,6 +15114,11 @@
    "county_name": "Franklin County (part)",
    "lat": 40.113304,
    "lon": -83.145774,
+   "school_district": {
+    "leaid": "3904702",
+    "name": "Dublin City School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 160296,
     "median_home_value": 563500,
@@ -14104,6 +15184,11 @@
    "county_name": "Athens County (part)",
    "lat": 39.326286,
    "lon": -82.100187,
+   "school_district": {
+    "leaid": "3904352",
+    "name": "Athens City School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 38204,
     "median_home_value": 247000,
@@ -14170,6 +15255,11 @@
    "lat": 35.4676,
    "lon": -97.5164,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "4022770",
+    "name": "Oklahoma City Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 68656,
     "median_home_value": 231300,
@@ -14236,6 +15326,11 @@
    "lat": 36.154,
    "lon": -95.9928,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "4030240",
+    "name": "Tulsa Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 59838,
     "median_home_value": 205300,
@@ -14302,6 +15397,11 @@
    "lat": 35.2226,
    "lon": -97.4395,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "4021720",
+    "name": "Norman Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 67704,
     "median_home_value": 250100,
@@ -14367,6 +15467,11 @@
    "county_name": "Tulsa County (part)",
    "lat": 36.036529,
    "lon": -95.780996,
+   "school_district": {
+    "leaid": "4005490",
+    "name": "Broken Arrow Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 86765,
     "median_home_value": 250400,
@@ -14432,6 +15537,11 @@
    "county_name": "Oklahoma County (part)",
    "lat": 35.673807,
    "lon": -97.413076,
+   "school_district": {
+    "leaid": "4010590",
+    "name": "Edmond Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 103183,
     "median_home_value": 351400,
@@ -14497,6 +15607,11 @@
    "county_name": "Payne County (part)",
    "lat": 36.131496,
    "lon": -97.074464,
+   "school_district": {
+    "leaid": "4028680",
+    "name": "Stillwater Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 43700,
     "median_home_value": 237200,
@@ -14563,6 +15678,11 @@
    "lat": 45.5152,
    "lon": -122.6784,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "4110040",
+    "name": "Portland School District 1J",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 90919,
     "median_home_value": 581500,
@@ -14628,6 +15748,11 @@
    "county_name": "Lane County (part)",
    "lat": 44.056848,
    "lon": -123.119019,
+   "school_district": {
+    "leaid": "4104740",
+    "name": "Eugene School District 4J",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 66562,
     "median_home_value": 460400,
@@ -14693,6 +15818,11 @@
    "county_name": "Deschutes County (part)",
    "lat": 44.056683,
    "lon": -121.307991,
+   "school_district": {
+    "leaid": "4101980",
+    "name": "Bend-La Pine Administrative School District 1",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 96394,
     "median_home_value": 718400,
@@ -14758,6 +15888,11 @@
    "county_name": "Jackson County (part)",
    "lat": 42.192216,
    "lon": -122.69825,
+   "school_district": {
+    "leaid": "4101560",
+    "name": "Ashland School District 5",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 68028,
     "median_home_value": 583800,
@@ -14824,6 +15959,11 @@
    "lat": 39.9526,
    "lon": -75.1652,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "4218990",
+    "name": "Philadelphia City School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 61953,
     "median_home_value": 243100,
@@ -14889,6 +16029,11 @@
    "county_name": "Allegheny County (part)",
    "lat": 40.439936,
    "lon": -79.975676,
+   "school_district": {
+    "leaid": "4219170",
+    "name": "Pittsburgh School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 65742,
     "median_home_value": 205800,
@@ -14954,6 +16099,11 @@
    "county_name": "Erie County (part)",
    "lat": 42.116594,
    "lon": -80.073503,
+   "school_district": {
+    "leaid": "4209300",
+    "name": "Erie City School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 46113,
     "median_home_value": 115200,
@@ -15019,6 +16169,11 @@
    "county_name": "Northampton County (part)",
    "lat": 40.626424,
    "lon": -75.367898,
+   "school_district": {
+    "leaid": "4203570",
+    "name": "Bethlehem Area School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 68879,
     "median_home_value": 260400,
@@ -15084,6 +16239,11 @@
    "county_name": "Lancaster County (part)",
    "lat": 40.042061,
    "lon": -76.30099,
+   "school_district": {
+    "leaid": "4213140",
+    "name": "Lancaster School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 63690,
     "median_home_value": 219500,
@@ -15149,6 +16309,11 @@
    "county_name": "Centre County (part)",
    "lat": 40.791039,
    "lon": -77.856813,
+   "school_district": {
+    "leaid": "4222770",
+    "name": "State College Area School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 45424,
     "median_home_value": 437800,
@@ -15214,6 +16379,11 @@
    "county_name": "Providence County (part)",
    "lat": 41.823056,
    "lon": -71.418784,
+   "school_district": {
+    "leaid": "4400900",
+    "name": "Providence School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 68119,
     "median_home_value": 362200,
@@ -15279,6 +16449,11 @@
    "county_name": "Kent County (part)",
    "lat": 41.703085,
    "lon": -71.42031,
+   "school_district": {
+    "leaid": "4401110",
+    "name": "Warwick School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 88708,
     "median_home_value": 354600,
@@ -15344,6 +16519,11 @@
    "county_name": "Newport County (part)",
    "lat": 41.476681,
    "lon": -71.319627,
+   "school_district": {
+    "leaid": "4400720",
+    "name": "Newport School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 86313,
     "median_home_value": 746900,
@@ -15409,6 +16589,11 @@
    "county_name": "Charleston County (part)",
    "lat": 32.828017,
    "lon": -79.972896,
+   "school_district": {
+    "leaid": "4501440",
+    "name": "Charleston County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 92414,
     "median_home_value": 509700,
@@ -15475,6 +16660,11 @@
    "lat": 34.0007,
    "lon": -81.0348,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "4503360",
+    "name": "Richland School District 1",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 55529,
     "median_home_value": 264300,
@@ -15540,6 +16730,11 @@
    "county_name": "Charleston County (part)",
    "lat": 32.808382,
    "lon": -79.865038,
+   "school_district": {
+    "leaid": "4501440",
+    "name": "Charleston County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 124755,
     "median_home_value": 748500,
@@ -15605,6 +16800,11 @@
    "county_name": "York County (part)",
    "lat": 34.938216,
    "lon": -81.019177,
+   "school_district": {
+    "leaid": "4503870",
+    "name": "York School District 3",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 68771,
     "median_home_value": 295100,
@@ -15670,6 +16870,11 @@
    "county_name": "Greenville County (part)",
    "lat": 34.836902,
    "lon": -82.362997,
+   "school_district": {
+    "leaid": "4502310",
+    "name": "Greenville County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 71472,
     "median_home_value": 487500,
@@ -15735,6 +16940,11 @@
    "county_name": "Dorchester County (part)",
    "lat": 33.005836,
    "lon": -80.179306,
+   "school_district": {
+    "leaid": "4502010",
+    "name": "Dorchester School District 2",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 81046,
     "median_home_value": 328100,
@@ -15800,6 +17010,11 @@
    "county_name": "Horry County (part)",
    "lat": 33.71039,
    "lon": -78.886024,
+   "school_district": {
+    "leaid": "4502490",
+    "name": "Horry County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 60394,
     "median_home_value": 388800,
@@ -15865,6 +17080,11 @@
    "county_name": "Spartanburg County (part)",
    "lat": 34.945627,
    "lon": -81.925944,
+   "school_district": {
+    "leaid": "4503660",
+    "name": "Spartanburg School District 7",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 51964,
     "median_home_value": 203700,
@@ -15930,6 +17150,11 @@
    "county_name": "Beaufort County (part)",
    "lat": 32.190307,
    "lon": -80.738434,
+   "school_district": {
+    "leaid": "4501110",
+    "name": "Beaufort County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 94657,
     "median_home_value": 687400,
@@ -15995,6 +17220,11 @@
    "county_name": "Beaufort County (part)",
    "lat": 32.458085,
    "lon": -80.722543,
+   "school_district": {
+    "leaid": "4501110",
+    "name": "Beaufort County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 61220,
     "median_home_value": 345400,
@@ -16060,6 +17290,11 @@
    "county_name": "Minnehaha County (part)",
    "lat": 43.540696,
    "lon": -96.731962,
+   "school_district": {
+    "leaid": "4666270",
+    "name": "Sioux Falls School District 49-5",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 75970,
     "median_home_value": 292400,
@@ -16125,6 +17360,11 @@
    "county_name": "Pennington County (part)",
    "lat": 44.071071,
    "lon": -103.217924,
+   "school_district": {
+    "leaid": "4659820",
+    "name": "Rapid City School District 51-4",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 70870,
     "median_home_value": 299400,
@@ -16190,6 +17430,11 @@
    "county_name": "Brookings County (part)",
    "lat": 44.303364,
    "lon": -96.787339,
+   "school_district": {
+    "leaid": "4608520",
+    "name": "Brookings School District 05-1",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 63493,
     "median_home_value": 265500,
@@ -16255,6 +17500,11 @@
    "county_name": "Lawrence County (part)",
    "lat": 44.491431,
    "lon": -103.816297,
+   "school_district": {
+    "leaid": "4666930",
+    "name": "Spearfish School District 40-2",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 65688,
     "median_home_value": 346200,
@@ -16321,6 +17571,11 @@
    "lat": 36.1627,
    "lon": -86.7816,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "4703180",
+    "name": "Metropolitan Nashville Public School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 77371,
     "median_home_value": 413600,
@@ -16387,6 +17642,11 @@
    "lat": 35.1495,
    "lon": -90.049,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "4700148",
+    "name": "Shelby County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 51736,
     "median_home_value": 169000,
@@ -16452,6 +17712,11 @@
    "county_name": "Knox County (part)",
    "lat": 35.97068,
    "lon": -83.94927,
+   "school_district": {
+    "leaid": "4702220",
+    "name": "Knox County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 54039,
     "median_home_value": 239700,
@@ -16518,6 +17783,11 @@
    "lat": 35.0456,
    "lon": -85.3097,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "4701590",
+    "name": "Hamilton County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 64523,
     "median_home_value": 283200,
@@ -16583,6 +17853,11 @@
    "county_name": "Montgomery County (part)",
    "lat": 36.56643,
    "lon": -87.345216,
+   "school_district": {
+    "leaid": "4703030",
+    "name": "Clarksville-Montgomery County School System",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 69303,
     "median_home_value": 263600,
@@ -16648,6 +17923,11 @@
    "county_name": "Rutherford County (part)",
    "lat": 35.853915,
    "lon": -86.421224,
+   "school_district": {
+    "leaid": "4703150",
+    "name": "Murfreesboro City School District",
+    "type": "secondary"
+   },
    "acs_2020_24": {
     "median_household_income": 80108,
     "median_home_value": 402100,
@@ -16713,6 +17993,11 @@
    "county_name": "Williamson County (part)",
    "lat": 35.914025,
    "lon": -86.852161,
+   "school_district": {
+    "leaid": "4701260",
+    "name": "Franklin Special School District",
+    "type": "secondary"
+   },
    "acs_2020_24": {
     "median_household_income": 119528,
     "median_home_value": 705400,
@@ -16778,6 +18063,11 @@
    "county_name": "Washington County (part)",
    "lat": 36.342325,
    "lon": -82.380915,
+   "school_district": {
+    "leaid": "4702130",
+    "name": "Johnson City School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 57254,
     "median_home_value": 268200,
@@ -16843,6 +18133,11 @@
    "county_name": "Putnam County (part)",
    "lat": 36.146926,
    "lon": -85.512653,
+   "school_district": {
+    "leaid": "4703480",
+    "name": "Putnam County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 51375,
     "median_home_value": 305400,
@@ -16909,6 +18204,11 @@
    "lat": 29.7604,
    "lon": -95.3698,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "4823640",
+    "name": "Houston Independent School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 64813,
     "median_home_value": 277800,
@@ -16975,6 +18275,11 @@
    "lat": 29.4241,
    "lon": -98.4936,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "4838730",
+    "name": "San Antonio Independent School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 65056,
     "median_home_value": 235700,
@@ -17041,6 +18346,11 @@
    "lat": 32.7767,
    "lon": -96.797,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "4816230",
+    "name": "Dallas Independent School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 70518,
     "median_home_value": 320700,
@@ -17107,6 +18417,11 @@
    "lat": 32.7555,
    "lon": -97.3308,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "4819700",
+    "name": "Fort Worth Independent School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 79507,
     "median_home_value": 303000,
@@ -17173,6 +18488,11 @@
    "lat": 30.2672,
    "lon": -97.7431,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "4808940",
+    "name": "Austin Independent School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 93658,
     "median_home_value": 555300,
@@ -17239,6 +18559,11 @@
    "lat": 31.7619,
    "lon": -106.485,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "4818300",
+    "name": "El Paso Independent School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 59745,
     "median_home_value": 184500,
@@ -17305,6 +18630,11 @@
    "lat": 27.8006,
    "lon": -97.3964,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "4815270",
+    "name": "Corpus Christi Independent School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 67394,
     "median_home_value": 210400,
@@ -17370,6 +18700,11 @@
    "county_name": "Collin County (part)",
    "lat": 33.050769,
    "lon": -96.747944,
+   "school_district": {
+    "leaid": "4835100",
+    "name": "Plano Independent School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 112253,
     "median_home_value": 465900,
@@ -17436,6 +18771,11 @@
    "lat": 33.5779,
    "lon": -101.8552,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "4828500",
+    "name": "Lubbock Independent School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 60895,
     "median_home_value": 212400,
@@ -17501,6 +18841,11 @@
    "county_name": "Collin County (part)",
    "lat": 33.155427,
    "lon": -96.822596,
+   "school_district": {
+    "leaid": "4820010",
+    "name": "Frisco Independent School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 150212,
     "median_home_value": 642100,
@@ -17566,6 +18911,11 @@
    "county_name": "Collin County (part)",
    "lat": 33.201125,
    "lon": -96.664161,
+   "school_district": {
+    "leaid": "4829850",
+    "name": "McKinney Independent School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 124215,
     "median_home_value": 471800,
@@ -17631,6 +18981,11 @@
    "county_name": "Randall County (part)",
    "lat": 35.198064,
    "lon": -101.833107,
+   "school_district": {
+    "leaid": "4808130",
+    "name": "Amarillo Independent School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 65912,
     "median_home_value": 196900,
@@ -17696,6 +19051,11 @@
    "county_name": "McLennan County (part)",
    "lat": 31.557994,
    "lon": -97.18975,
+   "school_district": {
+    "leaid": "4844280",
+    "name": "Waco Independent School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 54365,
     "median_home_value": 221700,
@@ -17761,6 +19121,11 @@
    "county_name": "Williamson County (part)",
    "lat": 30.526146,
    "lon": -97.663532,
+   "school_district": {
+    "leaid": "4838080",
+    "name": "Round Rock Independent School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 99287,
     "median_home_value": 418600,
@@ -17826,6 +19191,11 @@
    "county_name": "Brazos County (part)",
    "lat": 30.58516,
    "lon": -96.29636,
+   "school_district": {
+    "leaid": "4807350",
+    "name": "College Station Independent School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 50900,
     "median_home_value": 346700,
@@ -17891,6 +19261,11 @@
    "county_name": "Comal County (part)",
    "lat": 29.699306,
    "lon": -98.115127,
+   "school_district": {
+    "leaid": "4832370",
+    "name": "New Braunfels Independent School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 86021,
     "median_home_value": 339400,
@@ -17956,6 +19331,11 @@
    "county_name": "Fort Bend County (part)",
    "lat": 29.592764,
    "lon": -95.633801,
+   "school_district": {
+    "leaid": "4819650",
+    "name": "Fort Bend Independent School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 136217,
     "median_home_value": 430200,
@@ -18021,6 +19401,11 @@
    "county_name": "Williamson County (part)",
    "lat": 30.668136,
    "lon": -97.698744,
+   "school_district": {
+    "leaid": "4820600",
+    "name": "Georgetown Independent School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 95062,
     "median_home_value": 429100,
@@ -18086,6 +19471,11 @@
    "county_name": "Hays County (part)",
    "lat": 29.87361,
    "lon": -97.936725,
+   "school_district": {
+    "leaid": "4838970",
+    "name": "San Marcos Consolidated Independent School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 51281,
     "median_home_value": 310400,
@@ -18152,6 +19542,11 @@
    "lat": 29.3013,
    "lon": -94.7977,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "4820280",
+    "name": "Galveston Independent School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 55631,
     "median_home_value": 326000,
@@ -18217,6 +19612,11 @@
    "county_name": "Harris County (part)",
    "lat": 29.790915,
    "lon": -95.840711,
+   "school_district": {
+    "leaid": "4825170",
+    "name": "Katy Independent School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 114912,
     "median_home_value": 401700,
@@ -18282,6 +19682,11 @@
    "county_name": "Kerr County (part)",
    "lat": 30.038317,
    "lon": -99.131069,
+   "school_district": {
+    "leaid": "4825590",
+    "name": "Kerrville Independent School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 62102,
     "median_home_value": 303400,
@@ -18347,6 +19752,11 @@
    "county_name": "Gillespie County (part)",
    "lat": 30.26568,
    "lon": -98.875676,
+   "school_district": {
+    "leaid": "4819840",
+    "name": "Fredericksburg Independent School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 64534,
     "median_home_value": 460300,
@@ -18410,6 +19820,11 @@
    "county_name": "Montgomery County (part)",
    "lat": 30.172562,
    "lon": -95.509813,
+   "school_district": {
+    "leaid": "4815000",
+    "name": "Conroe Independent School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 140701,
     "median_home_value": 511700,
@@ -18475,6 +19890,11 @@
    "county_name": "Salt Lake County (part)",
    "lat": 40.776928,
    "lon": -111.930991,
+   "school_district": {
+    "leaid": "4900870",
+    "name": "Salt Lake City School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 75090,
     "median_home_value": 539500,
@@ -18540,6 +19960,11 @@
    "county_name": "Utah County (part)",
    "lat": 40.245312,
    "lon": -111.645057,
+   "school_district": {
+    "leaid": "4900810",
+    "name": "Provo School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 64171,
     "median_home_value": 467200,
@@ -18605,6 +20030,11 @@
    "county_name": "Washington County (part)",
    "lat": 37.077006,
    "lon": -113.576534,
+   "school_district": {
+    "leaid": "4901140",
+    "name": "Washington School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 76508,
     "median_home_value": 496100,
@@ -18670,6 +20100,11 @@
    "county_name": "Weber County (part)",
    "lat": 41.228391,
    "lon": -111.968147,
+   "school_district": {
+    "leaid": "4900720",
+    "name": "Ogden School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 72575,
     "median_home_value": 355600,
@@ -18735,6 +20170,11 @@
    "county_name": "Summit County (part)",
    "lat": 40.657328,
    "lon": -111.493756,
+   "school_district": {
+    "leaid": "4900750",
+    "name": "Park City School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 133558,
     "median_home_value": 1757800,
@@ -18800,6 +20240,11 @@
    "county_name": "Chittenden County (part)",
    "lat": 44.491927,
    "lon": -73.238882,
+   "school_district": {
+    "leaid": "5002820",
+    "name": "Burlington School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 71109,
     "median_home_value": 444800,
@@ -18864,6 +20309,11 @@
    "county_fips": "50025",
    "lat": 42.860187,
    "lon": -72.633078,
+   "school_district": {
+    "leaid": "5000431",
+    "name": "Windham Southeast Unified Union School District 96",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 58241,
     "median_home_value": 257300,
@@ -18929,6 +20379,11 @@
    "county_name": "Washington County (part)",
    "lat": 44.266448,
    "lon": -72.571524,
+   "school_district": {
+    "leaid": "5000410",
+    "name": "Montpelier Roxbury Unified Union School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 81030,
     "median_home_value": 375100,
@@ -18995,6 +20450,11 @@
    "lat": 36.8529,
    "lon": -75.978,
    "coords_note": "Downtown point used (this city covers a large area, so the Census center point is not where most people are)",
+   "school_district": {
+    "leaid": "5103840",
+    "name": "Virginia Beach City Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 92968,
     "median_home_value": 382500,
@@ -19060,6 +20520,11 @@
    "county_name": "Richmond city",
    "lat": 37.531399,
    "lon": -77.476009,
+   "school_district": {
+    "leaid": "5103240",
+    "name": "Richmond City Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 64587,
     "median_home_value": 353000,
@@ -19125,6 +20590,11 @@
    "county_name": "Alexandria city",
    "lat": 38.819251,
    "lon": -77.08367,
+   "school_district": {
+    "leaid": "5100120",
+    "name": "Alexandria City Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 119681,
     "median_home_value": 735100,
@@ -19190,6 +20660,11 @@
    "county_name": "Roanoke city",
    "lat": 37.278458,
    "lon": -79.958174,
+   "school_district": {
+    "leaid": "5103300",
+    "name": "Roanoke City Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 55378,
     "median_home_value": 190500,
@@ -19255,6 +20730,11 @@
    "county_name": "Charlottesville city",
    "lat": 38.037658,
    "lon": -78.485381,
+   "school_district": {
+    "leaid": "5100780",
+    "name": "Charlottesville City Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 74824,
     "median_home_value": 486700,
@@ -19320,6 +20800,11 @@
    "county_name": "King County (part)",
    "lat": 47.619335,
    "lon": -122.351538,
+   "school_district": {
+    "leaid": "5307710",
+    "name": "Seattle Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 123860,
     "median_home_value": 938600,
@@ -19385,6 +20870,11 @@
    "county_name": "Spokane County (part)",
    "lat": 47.666935,
    "lon": -117.433322,
+   "school_district": {
+    "leaid": "5308250",
+    "name": "Spokane Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 70064,
     "median_home_value": 363500,
@@ -19450,6 +20940,11 @@
    "county_name": "Pierce County (part)",
    "lat": 47.252199,
    "lon": -122.459832,
+   "school_district": {
+    "leaid": "5308700",
+    "name": "Tacoma Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 85884,
     "median_home_value": 479600,
@@ -19515,6 +21010,11 @@
    "county_name": "Clark County (part)",
    "lat": 45.637156,
    "lon": -122.596567,
+   "school_district": {
+    "leaid": "5309270",
+    "name": "Vancouver Public Schools",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 81338,
     "median_home_value": 462400,
@@ -19580,6 +21080,11 @@
    "county_name": "Whatcom County (part)",
    "lat": 48.753442,
    "lon": -122.470179,
+   "school_district": {
+    "leaid": "5300420",
+    "name": "Bellingham School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 66755,
     "median_home_value": 627500,
@@ -19645,6 +21150,11 @@
    "county_name": "Kanawha County (part)",
    "lat": 38.348692,
    "lon": -81.632324,
+   "school_district": {
+    "leaid": "5400600",
+    "name": "Kanawha County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 65812,
     "median_home_value": 203300,
@@ -19710,6 +21220,11 @@
    "county_name": "Cabell County (part)",
    "lat": 38.410651,
    "lon": -82.434689,
+   "school_district": {
+    "leaid": "5400180",
+    "name": "Cabell County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 45100,
     "median_home_value": 127200,
@@ -19775,6 +21290,11 @@
    "county_name": "Monongalia County (part)",
    "lat": 39.637487,
    "lon": -79.946856,
+   "school_district": {
+    "leaid": "5400930",
+    "name": "Monongalia School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 44727,
     "median_home_value": 259400,
@@ -19840,6 +21360,11 @@
    "county_name": "Greenbrier County (part)",
    "lat": 37.809397,
    "lon": -80.432601,
+   "school_district": {
+    "leaid": "5400390",
+    "name": "Greenbrier County School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 49560,
     "median_home_value": 334900,
@@ -19905,6 +21430,11 @@
    "county_name": "Milwaukee County (part)",
    "lat": 43.063348,
    "lon": -87.966695,
+   "school_district": {
+    "leaid": "5509600",
+    "name": "Milwaukee School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 54234,
     "median_home_value": 184000,
@@ -19970,6 +21500,11 @@
    "county_name": "Dane County (part)",
    "lat": 43.087815,
    "lon": -89.429856,
+   "school_district": {
+    "leaid": "5508520",
+    "name": "Madison Metropolitan School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 78050,
     "median_home_value": 372900,
@@ -20035,6 +21570,11 @@
    "county_name": "Brown County (part)",
    "lat": 44.521542,
    "lon": -87.986568,
+   "school_district": {
+    "leaid": "5505820",
+    "name": "Green Bay Area School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 66206,
     "median_home_value": 207200,
@@ -20100,6 +21640,11 @@
    "county_name": "La Crosse County (part)",
    "lat": 43.824685,
    "lon": -91.224616,
+   "school_district": {
+    "leaid": "5507530",
+    "name": "La Crosse School District",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 55866,
     "median_home_value": 210100,
@@ -20165,6 +21710,11 @@
    "county_name": "Laramie County (part)",
    "lat": 41.128702,
    "lon": -104.790778,
+   "school_district": {
+    "leaid": "5601980",
+    "name": "Laramie County School District 1",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 78839,
     "median_home_value": 333700,
@@ -20230,6 +21780,11 @@
    "county_name": "Albany County (part)",
    "lat": 41.305955,
    "lon": -105.608637,
+   "school_district": {
+    "leaid": "5600730",
+    "name": "Albany County School District 1",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 55613,
     "median_home_value": 319500,
@@ -20295,6 +21850,11 @@
    "county_name": "Teton County (part)",
    "lat": 43.471936,
    "lon": -110.775267,
+   "school_district": {
+    "leaid": "5605830",
+    "name": "Teton County School District 1",
+    "type": "unified"
+   },
    "acs_2020_24": {
     "median_household_income": 118991,
     "median_home_value": 1521900,

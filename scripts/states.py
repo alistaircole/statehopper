@@ -166,7 +166,10 @@ def taxes_card(s):
       <p>How much you'd pay depends on your income, where you buy and what you spend. Pensions and retirement-account withdrawals have their own rules in each state.</p>
       {src('tf_inc', 'tf_sales', 'aarp', 'acs')}
       <div class="alert warn">We explain; we don't advise. Talk to a tax adviser about your own situation before you move.</div>"""
-    verdict = f"{income_tax_text(s)}, and {s['name']} {ss}."
+    t = s["income_tax_type_2026"]
+    first = ("There's no state income tax" if t == "none" else ("There's no tax on wages" if t.startswith("none") else
+             (f"Income tax is a flat {s['income_tax_top_rate_2026']:g}%" if t == "flat" else f"Income tax rises with income, up to {s['income_tax_top_rate_2026']:g}%")))
+    verdict = f"{first}, and {s['name']} {ss}."
     return card("taxes", "🧾", "Taxes", verdict, inner)
 
 
@@ -259,7 +262,7 @@ def towns_card(s):
         f"<td data-v=\"{t['school_nat'] or 0}\">{t['school_nat']}/10 <span class=\"small\">{t['school_nat_label']}</span></td></tr>"
         for t in ts)
     inner = f"""<div class="table-scroll"><table class="data"><thead><tr><th scope="col">Town</th><th scope="col">People</th><th scope="col">Median rent</th><th scope="col">SchoolHop in state</th><th scope="col">SchoolHop nationally</th></tr></thead><tbody>{rows}</tbody></table></div>
-      <p class="small">Rent: Census ACS 2020-24. SchoolHop: our score for each town's public school district, from 1 to 10, ranked against every district in the state and in the US. It combines test results, graduation rates, chronic absence, students per teacher and spending; <a href="/about/#standards">how we check facts</a>. Town pages are coming soon.</p>"""
+      <p class="small">Rent: Census ACS 2020-24. SchoolHop: our score for each town's public school district, from 1 to 10, ranked against every district in the state and in the US. It combines test results, graduation rates, chronic absence, students per teacher and spending; <a href="/about/#standards">how we check facts</a>.</p>"""
     return card("towns", "📍", f"Towns on our list in {s['name']}", f"{len(ts)} towns so far. Town pages, with costs, schools, hospitals and the outdoors, are coming soon.", inner)
 
 
@@ -277,11 +280,7 @@ def state_page(s):
     <div class="eyebrow">{region}</div>
     <h1>Moving to {s['name']}</h1>
     <p class="lede">{lede}</p>
-  </div>
-</section>
-<section class="block">
-  <div class="wrap narrow">
-    {scorecard(s)}
+    <div style="margin-top:60px">{scorecard(s)}</div>
   </div>
 </section>
 <nav class="c-nav" aria-label="On this page"><div class="wrap narrow">
@@ -326,11 +325,13 @@ def index_page():
                 f"<td data-v=\"{s['unemployment_rate']}\">{s['unemployment_rate']:.1f}%</td></tr>")
     th = lambda label, kind, sort="none": f'<th scope="col" aria-sort="{sort}"><button type="button" class="sort" data-kind="{kind}">{label}<span class="arr" aria-hidden="true"></span></button></th>'
     rows = "".join(row(s) for s in STATES)
+    names = [x["name"] for x in STATES if x["abbr"] in BUILT]
+    built_names = ", ".join(names[:-1]) + " and " + names[-1] if len(names) > 1 else names[0]
     body = f"""
 <section class="block">
   <div class="wrap">
     <div class="section-head"><div class="eyebrow">States</div><h1>All 50 states and DC</h1>
-    <p>Click a column heading to sort, for example lowest prices first. State pages for {', '.join(s['name'] for s in STATES if s['abbr'] in BUILT)} are ready to try; the others are coming soon.</p></div>
+    <p>Click a column heading to sort, for example lowest prices first. State pages for {built_names} are ready to try; the others are coming soon.</p></div>
     <div class="table-scroll tall"><table class="data sortable">
       <thead><tr>{th("State", "text", "ascending")}{th("Prices (US = 100)", "num")}{th("Median rent", "num")}{th("Top income tax", "num")}{th("School tests vs US (points)", "num")}{th("Violent crime per 100,000", "num")}{th("Unemployment", "num")}</tr></thead>
       <tbody>{rows}</tbody>

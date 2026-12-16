@@ -1,5 +1,5 @@
 {
- "about": "StateHopper town list, approved by Alistair December 15, 2026 (311 towns). Population: Census Vintage 2024 city and town estimates (SUB-EST2024); four unincorporated places use the ACS 2020-24 5-year estimate; Martha's Vineyard uses Dukes County. Coordinates: Census 2024 Gazetteer.",
+ "about": "StateHopper town list, approved by Alistair December 15, 2026 (312 towns, with Ponte Vedra Beach added at 8:24 pm). Population: Census Vintage 2024 city and town estimates (SUB-EST2024); four unincorporated places use the ACS 2020-24 5-year estimate; Martha's Vineyard uses Dukes County. Coordinates: Census 2024 Gazetteer. Ponte Vedra Beach uses its ZIP code area (ZCTA 32082).",
  "checked": "2026-12-15",
  "towns": [
   {
@@ -911,6 +911,19 @@
    "sumlev": "162",
    "lat": 27.116973,
    "lon": -82.41519
+  },
+  {
+   "state": "Florida",
+   "town": "Ponte Vedra Beach",
+   "kind": "suburb",
+   "setting": "coast",
+   "pop2024": 29289,
+   "geoid": "32082",
+   "census_name": "ZIP area 32082 (ZCTA5 32082); not a Census place",
+   "sumlev": "860",
+   "lat": 30.111553,
+   "lon": -81.371747,
+   "added_by": "Alistair, Dec 15"
   },
   {
    "state": "Florida",

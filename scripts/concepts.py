@@ -10,7 +10,7 @@ import build  # noqa: E402
 PHOTO = "/" + build.PHOTOS["hero/charleston"]["file"]
 INTRO = """<div class="am-intro"><h1>Ready, set, hop.</h1><p>You know what you want. We know where it is.</p></div>"""
 STEPS = [("Pick your state", "Taxes, costs, schools and safety for all 50 states and DC, side by side."),
-         ("Find your town", "Dreamhop sends back postcards of towns that fit your budget and your must-haves."),
+         ("Find your town", "Tell Dreamhop, our town finder, what matters to you. It shows you the towns that fit, with real costs."),
          ("Plan the move", "The Hop Planner lists what to do and when: driver's license, car, voter registration and taxes.")]
 
 

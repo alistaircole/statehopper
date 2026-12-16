@@ -139,24 +139,28 @@ def rank_badge(s, key):
 # ---------- page pieces ----------
 
 def scorecard(s):
-    pl = s["price_level_2025_us100"]
+    """Six tiles; each shows the state's national rank, and its color follows the rank
+    (top third green, middle blue, bottom third yellow), as on the section badges."""
+    pl, hp = s["price_level_2025_us100"], s["housing_price_level_2025_us100"]
+    sign = lambda v: ("+" if v >= 0 else "−") + f"{abs(round(v)):g}"
     tiles = [
-        ("💵", "Prices", f"{'+' if pl >= 100 else '−'}{abs(round(pl - 100))}% vs US", f"Housing {'+' if s['housing_price_level_2025_us100'] >= 100 else '−'}{abs(round(s['housing_price_level_2025_us100'] - 100))}%",
-         "ok" if pl < 98 else ("warn" if pl > 102 else "muted")),
-        ("🧾", "Income tax", "None" if s["income_tax_type_2026"].startswith("none") else f"{s['income_tax_top_rate_2026']:g}% top rate",
-         "Taxes some Social Security" if s["taxes_social_security_2026"] else "No tax on Social Security",
-         "ok" if s["income_tax_type_2026"].startswith("none") else "muted"),
-        ("🏫", "School test scores", f"{'+' if s['naep2024_vs_us_avg_points'] >= 0 else '−'}{abs(s['naep2024_vs_us_avg_points']):.1f} points", "vs US average (NAEP)",
-         "ok" if s["naep2024_vs_us_avg_points"] >= 1 else ("warn" if s["naep2024_vs_us_avg_points"] <= -1 else "muted")),
-        ("🛡️", "Violent crime", f"{s['violent_crime_rate_2025']:,.0f}", f"per 100,000; {ordinal(nat_rank(s, 'safety')[0])} of {N}",
-         "ok" if rank(s, "violent_crime_rate_2025") <= 17 else ("warn" if rank(s, "violent_crime_rate_2025") >= 35 else "muted")),
-        ("🏥", "Hospitals", f"{s['hospital_avg_stars']:.1f} stars", f"Average; {s['hospitals_4_5_star_pct']:.0f}% rated 4-5",
-         "ok" if s["hospital_avg_stars"] >= 3.2 else ("warn" if s["hospital_avg_stars"] < 2.9 else "muted")),
-        ("💼", "Unemployment", f"{s['unemployment_rate']:.1f}%", f"US {US['unemployment_rate']:.1f}% (Oct 2026)",
-         "ok" if s["unemployment_rate"] < US["unemployment_rate"] - 0.2 else ("warn" if s["unemployment_rate"] > US["unemployment_rate"] + 0.2 else "muted")),
+        ("costs", "💵", "Prices", f"{sign(pl - 100)}% vs US", f"Housing {sign(hp - 100)}%"),
+        ("taxes", "🧾", "Income tax", "None" if s["income_tax_type_2026"].startswith("none") else f"{s['income_tax_top_rate_2026']:g}% top rate",
+         "Taxes some Social Security" if s["taxes_social_security_2026"] else "No tax on Social Security"),
+        ("schools", "🏫", "School test scores", f"{'+' if s['naep2024_vs_us_avg_points'] >= 0 else '−'}{abs(s['naep2024_vs_us_avg_points']):.1f} points", "vs US average (NAEP)"),
+        ("safety", "🛡️", "Violent crime", f"{s['violent_crime_rate_2025']:,.0f}", "per 100,000 people"),
+        ("health", "🏥", "Hospitals", f"{s['hospital_avg_stars']:.1f} stars", f"Average; {s['hospitals_4_5_star_pct']:.0f}% rated 4-5"),
+        ("jobs", "💼", "Unemployment", f"{s['unemployment_rate']:.1f}%", f"US {US['unemployment_rate']:.1f}% (Oct 2026)"),
     ]
-    cells = "".join(f'<div class="tile {t}"><div class="t-k"><span aria-hidden="true">{i}</span> {k}</div>'
-                    f'<div class="t-v">{v}</div><div class="t-s">{sub}</div></div>' for i, k, v, sub, t in tiles)
+    cells = ""
+    for key, i, k, v, sub in tiles:
+        r, tied = nat_rank(s, key)
+        tone = "ok" if r <= 17 else ("muted" if r <= 34 else "warn")
+        pill = "" if r <= 17 else ("gray" if r <= 34 else "sun")
+        badge = (f'<span class="pill {pill}" style="white-space:nowrap" '
+                 f'title="Rank among the 50 states and DC: 1st has the {RANKS[key][2]}">{"Tied " if tied else ""}{ordinal(r)} of {N}</span>')
+        cells += (f'<div class="tile {tone}"><div class="t-k"><span aria-hidden="true">{i}</span> {k}</div>'
+                  f'<div class="t-v">{v}</div><div class="t-s">{sub}</div><div style="margin-top:8px">{badge}</div></div>')
     return f'<div class="scorecard">{cells}</div>'
 
 

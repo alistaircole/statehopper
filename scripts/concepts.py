@@ -110,8 +110,8 @@ def main():
     page("plate-wall", "c-plate", "8, Plate wall", wall, wall_steps,
          "A wall of plates from different states, each carrying a StateHopper tool or idea, and each one a link. Our own plate design in Hopper colors; only the state names are real.")
 
-    # Exact current standard plates (December 15, 2026). Only the eight whose current standard plate is lettering, colors and
-    # simple shapes; Florida, Georgia, North Carolina and Wisconsin carry state artwork and are left out. Virginia's tourism
+    # Exact current standard plates (December 15, 2026). Eight are lettering, colors and simple shapes; Florida and Georgia are
+    # treated as public domain under their state laws (pending legal check). North Carolina and Wisconsin are left out. Virginia's tourism
     # slogan is left off its plate. Outlines: US Census boundaries via us-atlas (public domain).
     import json as _json
     OUT = _json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "state_outlines.json")))
@@ -119,15 +119,51 @@ def main():
         return f'<svg class="{cls}" viewBox="0 0 100 100" aria-hidden="true"><path d="{OUT[code]}"/></svg>'
     XP = [
         ("/find/", "xp-ca", "California", '<div class="xp-top">California</div>', "DREAMHOP", '<div class="xp-bot">dmv.ca.gov</div>'),
+        ("/", "xp-fl xp-svgp", "Florida", "SVG:FL", "HOP IT", ""),
         ("/grandkid-index/", "xp-de", "Delaware", '<div class="xp-top">THE FIRST STATE</div>', "GRNDKID", '<div class="xp-bot">DELAWARE</div>'),
         ("/shortlist/", "xp-ma", "Massachusetts", '<div class="xp-top">Massachusetts</div>', "SHORTLST", '<div class="xp-bot">The Spirit of America</div>'),
+        ("/states/", "xp-ga xp-svgp", "Georgia", "SVG:GA", "NEW ZIP", ""),
         ("/cost-compare/", "xp-ct", "Connecticut", shape("CT", "xp-shape") + '<div class="xp-top">Connecticut</div>', "COST CMP", '<div class="xp-bot">Constitution State</div>'),
         ("/hop-planner/", "xp-ky", "Kentucky", shape("KY", "xp-shape") + '<div class="xp-top">Kentucky</div>', "HOPPLAN", ""),
         ("/hop-planner/", "xp-nj", "New Jersey", '<div class="xp-top">New Jersey</div>', "MOVE|NJ|DAY", '<div class="xp-bot">Garden State</div>'),
         ("/", "xp-tx", "Texas", '<span class="xp-star" aria-hidden="true">★</span><div class="xp-top">TEXAS</div>', "RDY|TX|SET", '<div class="xp-bot">The Lone Star State</div>'),
         ("/", "xp-va", "Virginia", '<div class="xp-top">VIRGINIA</div>', "HOME SWT", ""),
     ]
+    def fl_svg():
+        # Florida standard plate: faint state outline, arched MYFLORIDA.COM, oranges with leaves and blossom, SUNSHINE STATE.
+        orange = ('<g transform="translate(150 78)">'
+                  '<path d="M-6 -22c-8-10-24-10-30-2 9 3 18 5 30 2z" fill="#2f7d32"/><path d="M4 -22c8-12 26-12 32-3-10 4-20 6-32 3z" fill="#3b8f3c"/>'
+                  '<circle cx="-14" cy="2" r="17" fill="#f57c00"/><circle cx="-14" cy="2" r="17" fill="url(#flo)"/>'
+                  '<circle cx="14" cy="4" r="17" fill="#f57c00"/><circle cx="14" cy="4" r="17" fill="url(#flo)"/>'
+                  '<g fill="#fff" stroke="#c9d6b8" stroke-width=".6">' + "".join(
+                      f'<ellipse cx="{x}" cy="{y}" rx="3.2" ry="2" transform="rotate({r} {x} {y})"/>'
+                      for x, y, r in [(0, 12, 0), (3, 15, 72), (1, 19, 144), (-3, 18, 216), (-4, 14, 288)]) +
+                  '</g><circle cx="-0.5" cy="15.5" r="1.4" fill="#e8b93a"/></g>')
+        return ('<svg viewBox="0 0 300 150" aria-hidden="true"><defs>'
+                '<radialGradient id="flo" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#ffb74d" stop-opacity=".9"/><stop offset="1" stop-color="#e65100" stop-opacity="0"/></radialGradient>'
+                '<path id="flarc" d="M62 40 Q150 2 238 40"/></defs>'
+                f'<g transform="translate(70 4) scale(1.6 1.3)" fill="#d9e6d6"><path d="{OUT["FL"]}"/></g>'
+                '<text font-family="Atkinson Hyperlegible, sans-serif" font-weight="700" font-size="21" fill="#17603a" letter-spacing="1"><textPath href="#flarc" startOffset="50%" text-anchor="middle">MYFLORIDA.COM</textPath></text>'
+                '<rect x="246" y="12" width="40" height="15" rx="2" fill="none" stroke="#17603a" stroke-width="1.5"/><text x="266" y="23.5" font-family="Atkinson Hyperlegible, sans-serif" font-size="9" font-weight="700" fill="#17603a" text-anchor="middle">DECAL</text>'
+                '<g font-family="Atkinson Hyperlegible, sans-serif" font-weight="700" font-size="72" fill="#17603a">'
+                '<text x="100" y="110" text-anchor="end" textLength="92" lengthAdjust="spacingAndGlyphs">HOP</text>'
+                '<text x="200" y="110" textLength="56" lengthAdjust="spacingAndGlyphs">IT</text></g>' + orange +
+                '<text x="150" y="138" font-family="Atkinson Hyperlegible, sans-serif" font-weight="700" font-size="22" fill="#17603a" text-anchor="middle" letter-spacing="1.5">SUNSHINE STATE</text></svg>')
+    def ga_svg():
+        # Georgia standard plate: GEORGIA at top, peach behind the plate number, county name at the bottom.
+        return ('<svg viewBox="0 0 300 150" aria-hidden="true"><defs>'
+                '<radialGradient id="gap" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#ffd3a8"/><stop offset=".55" stop-color="#f6a06e"/><stop offset="1" stop-color="#e2714a"/></radialGradient></defs>'
+                '<text x="150" y="34" font-family="DM Serif Display, Georgia, serif" font-size="30" fill="#111" text-anchor="middle" letter-spacing="3">GEORGIA</text>'
+                '<g transform="translate(160 82)"><path d="M-2 -27c10-12 26-10 30-2-11 5-21 6-30 2z" fill="#4a9a3f"/>'
+                '<path d="M0 -24c-22 0-30 18-28 32 2 15 14 22 28 22s26-7 28-22c2-14-6-32-28-32z" fill="url(#gap)"/>'
+                '<path d="M0 -22c-4 12-4 30 2 50" fill="none" stroke="#d2694a" stroke-width="1.5" opacity=".6"/></g>'
+                '<text x="150" y="116" font-family="Atkinson Hyperlegible, sans-serif" font-weight="700" font-size="82" fill="#111" text-anchor="middle" transform="translate(150 0) scale(.74 1) translate(-150 0)" letter-spacing="1">NEW ZIP</text>'
+                '<text x="150" y="139" font-family="Atkinson Hyperlegible, sans-serif" font-weight="700" font-size="17" fill="#111" text-anchor="middle" letter-spacing="1">HOPPER COUNTY</text></svg>')
+
     def xp_plate(u, cls, st, top, num, bot):
+        if top.startswith("SVG:"):
+            art = fl_svg() if top == "SVG:FL" else ga_svg()
+            return f'<a href="{u}" aria-label="{st} plate: {num}"><div class="xp-p {cls}">{art}</div></a>'
         if "|" in num:
             a, code, b = num.split("|")
             num = f'{a}{shape(code, "")}{b}'
@@ -135,7 +171,7 @@ def main():
                 f'<div class="xp-num">{num}</div>{bot}</div></a>')
     spwall = '<div class="xp">' + "".join(xp_plate(*x) for x in XP) + "</div>"
     page("state-plates", "c-plate", "9, State plates", spwall, wall_steps,
-         "Eight states' real current standard plates, each with a StateHopper tool name as a vanity plate, linking to the tool. Plates with state artwork (Florida, Georgia, North Carolina, Wisconsin) are left out. Virginia's tourism slogan is left off.")
+         "Ten states' real current standard plates, each with a StateHopper tool name as a vanity plate, linking to the tool. Florida and Georgia are included as public domain under their state laws, pending a legal check. North Carolina and Wisconsin are left out. Virginia's tourism slogan is left off.")
 
     links = "".join(f'<li><a href="/concepts/{s}/">{n}</a></li>' for s, n in
                     [("road-trip", "1. Road trip"), ("moving-day", "2. Moving day"), ("road-atlas", "3. Road atlas"), ("license-plates", "4. License plates"), ("train-ticket", "5. Train ticket"), ("travel-journal", "6. Travel journal"), ("street-signs", "7. Street signs"), ("plate-wall", "8. Plate wall"), ("state-plates", "9. State plates")])

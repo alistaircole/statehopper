@@ -1,0 +1,52 @@
+{
+ "36005": {
+  "median_household_income": 48676,
+  "median_home_value": 529500,
+  "median_rent": 1458,
+  "poverty_rate": 27.8,
+  "median_age": 36.0,
+  "bachelors_or_higher_25plus": 22.4,
+  "owner_occupied_pct": 20.1,
+  "avg_commute_min": 43.3
+ },
+ "36047": {
+  "median_household_income": 80263,
+  "median_home_value": 905000,
+  "median_rent": 1833,
+  "poverty_rate": 19.1,
+  "median_age": 36.5,
+  "bachelors_or_higher_25plus": 42.1,
+  "owner_occupied_pct": 29.5,
+  "avg_commute_min": 41.7
+ },
+ "36061": {
+  "median_household_income": 103931,
+  "median_home_value": 1090500,
+  "median_rent": 2197,
+  "poverty_rate": 16.5,
+  "median_age": 38.9,
+  "bachelors_or_higher_25plus": 64.2,
+  "owner_occupied_pct": 25.1,
+  "avg_commute_min": 31.2
+ },
+ "36081": {
+  "median_household_income": 86136,
+  "median_home_value": 723800,
+  "median_rent": 1956,
+  "poverty_rate": 12.9,
+  "median_age": 40.7,
+  "bachelors_or_higher_25plus": 36.1,
+  "owner_occupied_pct": 44.9,
+  "avg_commute_min": 42.9
+ },
+ "36085": {
+  "median_household_income": 98333,
+  "median_home_value": 675500,
+  "median_rent": 1733,
+  "poverty_rate": 11.5,
+  "median_age": 40.6,
+  "bachelors_or_higher_25plus": 35.7,
+  "owner_occupied_pct": 67.7,
+  "avg_commute_min": 43.1
+ }
+}

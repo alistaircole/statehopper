@@ -25,11 +25,7 @@ for fn in [f for f in glob.glob('raw/edc/all/*.json') if not f.endswith('VT.json
         rate=p/n if n else (sum(ps)/len(ps) if ps else None)
         if rate is None: continue
         D[lea]=dict(state=st,name=name,charter=ch,tested=n,prof=rate)
-# NYC: combine geographic districts under 3620580
-nyc=[l for l,v in D.items() if v['state']=='NY' and v['name'].startswith('NYC GEOG DIST')]
-n=sum(D[l]['tested'] for l in nyc); p=sum(D[l]['tested']*D[l]['prof'] for l in nyc)
-for l in nyc: D.pop(l)
-D['3620580']=dict(state='NY',name='New York City Department of Education',charter='No',tested=n,prof=p/n)
+# NYC: its 32 geographic (community school) districts are ranked as districts in their own right (decision Dec 16, 9:31 am)
 # 2. state test proficiency (tested-weighted over districts) and NAEP 2024 % proficient
 SP={st:sum(v['tested']*v['prof'] for v in D.values() if v['state']==st)/max(1,sum(v['tested'] for v in D.values() if v['state']==st)) for st in {v['state'] for v in D.values()}}
 NA=collections.defaultdict(list)
@@ -77,14 +73,8 @@ for r in csv.DictReader(open('raw/ed/grad/grad_all_years.csv',encoding='utf-8-si
 for r in csv.DictReader(open('raw/ed/abs2223/x/SY2223_DG814PCT_LEA_082724.csv',encoding='utf-8-sig')):
     x=num(r['NUMERIC_VALUE'])
     if x is not None and r['SUBGROUP']=='ALLLEA': A[r['LEAID']]=x
-# NYC: ED reports NYC as 32 geographic districts; combine graduation by cohort and absence by enrollment
 AR={r['LEAID']:r for r in csv.DictReader(open('raw/ed/abs2223/x/SY2223_DG814PCT_LEA_082724.csv',encoding='utf-8-sig'))}
 GR={r['NCES LEA ID']:r for r in csv.DictReader(open('raw/ed/grad/grad_all_years.csv',encoding='utf-8-sig')) if r['School Year']=='2022-2023'}
-geo=[l for l,r in GR.items() if r['State']=='NEW YORK' and r['LEA'].upper().startswith('NEW YORK CITY GEOGRAPHIC')]
-c=sum(num(GR[l]['Denominator']) for l in geo); g=sum(num(GR[l]['Denominator'])*G[l]['rate'] for l in geo)
-G['3620580']=dict(rate=g/c,text=f"{round(g/c)}%",cohort=c)
-ga=[l for l,r in AR.items() if r['STATE_NAME']=='NEW YORK' and r['LEA_NAME'].upper().startswith('NEW YORK CITY GEOGRAPHIC')]
-A['3620580']=round(100*sum(num(AR[l]['NUMERATOR']) for l in ga)/sum(num(AR[l]['DENOMINATOR']) for l in ga),1)
 # Graduation for towns whose district stops before high school: use the high school district the town's teens attend.
 # Vermont reports graduation by supervisory union/district.
 FEEDER={'0635590':'0635600',  # Santa Cruz City Elementary -> Santa Cruz City High
@@ -140,20 +130,54 @@ def topbottom(p):
     q=round((1-p)*100)
     return f"Top {max(1,q)}%" if p>=0.5 else f"Bottom {max(1,round(p*100))}%"
 t=json.load(open('towns.json')); miss=[]
-for r in t:
-    sd=r['school_district']; l=sd['leaid']; v=U.get(l)
-    if not v: miss.append((r['town'],sd['name'])); continue
-    ps,pn=v.get('pct_state'),v.get('pct_nat')
-    sd['schoolhop']=dict(version='v1 (tests 50, graduation 20, absence 10, students per teacher 10, spending 10)',
-        grad_rate_2022_23=v.get('grad_text'),grad_rate_from=v.get('grad_from'),chronic_absence_pct_2022_23=v.get('absent'),
-        in_state=dict(score=score(ps),percentile=round(ps*100,1),label=topbottom(ps),districts_ranked=len(by_state[v['state']])),
+VER='v1 (tests 50, graduation 20, absence 10, students per teacher 10, spending 10)'
+def block(v,ps,pn,st):
+    return dict(version=VER,grad_rate_2022_23=v.get('grad_text'),grad_rate_from=v.get('grad_from'),chronic_absence_pct_2022_23=v.get('absent'),
+        in_state=dict(score=score(ps),percentile=round(ps*100,1),label=topbottom(ps),districts_ranked=len(by_state[st])),
         national=dict(score=score(pn),percentile=round(pn*100,1) if pn is not None else None,label=topbottom(pn),districts_ranked=len(natvals)),
-        test_pass_rate=round(v['prof']*100,1),state_test_pass_rate=round(SP[v['state']]*100,1),naep_equivalent_pass_rate=round(v['naep_equiv']*100,1) if 'naep_equiv' in v else None,
+        test_pass_rate=round(v['prof']*100,1),state_test_pass_rate=round(SP[st]*100,1),naep_equivalent_pass_rate=round(v['naep_equiv']*100,1) if 'naep_equiv' in v else None,
         parts_in_state={k:round(x*100) for k,x in v['parts_state'].items()},parts_national={k:round(x*100) for k,x in v['parts_nat'].items()})
+# NYC community school districts: number -> LEA id
+CSD={}
+for l,v in U.items():
+    if v['state']=='NY' and v['name'].upper().startswith('NYC GEOG DIST'):
+        CSD[int(re.search(r'(\d+)',v['name']).group(1))]=l
+assert len(CSD)==32,len(CSD)
+NY=by_state['NY']; ny_comp=[U[l]['comp_state'] for l in NY]
+loc_ny={'ratio':[U[l]['ratio'] for l in NY if 'ratio' in U[l]],'tests':[U[l]['prof'] for l in NY],'grad':[U[l]['grad'] for l in NY if 'grad' in U[l]],'absent':[U[l]['absent'] for l in NY if 'absent' in U[l]]}
+def borough(nums):
+    ls=[CSD[n] for n in nums]; tt=sum(U[l]['tested'] for l in ls)
+    v=dict(prof=sum(U[l]['tested']*U[l]['prof'] for l in ls)/tt,tested=tt)
+    v['naep_equiv']=N.cdf(N.inv_cdf(clip(NAEP['NY']))+N.inv_cdf(clip(v['prof']))-N.inv_cdf(clip(SP['NY'])))
+    co=sum(num(GR[l]['Denominator']) for l in ls); v['grad']=sum(num(GR[l]['Denominator'])*G[l]['rate'] for l in ls)/co; v['grad_text']=f"{round(v['grad'])}%"
+    v['absent']=round(100*sum(num(AR[l]['NUMERATOR']) for l in ls)/sum(num(AR[l]['DENOMINATOR']) for l in ls),1)
+    v['ratio']=sum(E[l] for l in ls)/sum(T[l] for l in ls)
+    cs=dict(tests=pct_rank(loc_ny['tests'],v['prof']),grad=pct_rank(loc_ny['grad'],v['grad']),absent=pct_rank(loc_ny['absent'],v['absent'],False),ratio=pct_rank(loc_ny['ratio'],v['ratio'],False))
+    cn=dict(tests=pct_rank(nat['tests'],v['naep_equiv']),grad=pct_rank(nat['grad'],v['grad']),absent=pct_rank(nat['absent'],v['absent'],False),ratio=pct_rank(nat['ratio'],v['ratio'],False))
+    v['parts_state']=cs; v['parts_nat']=cn
+    v['comp_state']=sum(W[k]*x for k,x in cs.items())/sum(W[k] for k in cs); v['comp_nat']=sum(W[k]*x for k,x in cn.items())/sum(W[k] for k in cn)
+    return v,pct_rank(ny_comp,v['comp_state']),pct_rank(natvals,v['comp_nat'])
+for r in t:
+    sd=r['school_district']
+    if r.get('borough_of'):
+        v,ps,pn=borough(r['community_school_districts'])
+        sd['tests_grades3_8']=dict(pct_proficient=round(v['prof']*100,1),tested=round(v['tested']),state_pct_proficient=round(SP['NY']*100,1),school_year=['2024-25'],
+            source='Education Data Center (Brown University), State Assessment Data Repository v4.0, ODC-By 1.0',note=f"The borough's community school districts combined")
+        sd['ccd_2024_25']=dict(students=round(sum(E[CSD[n]] for n in r['community_school_districts'])),teachers_fte=round(sum(T[CSD[n]] for n in r['community_school_districts']),1),students_per_teacher=round(v['ratio'],1),source='NCES Common Core of Data, 2024-25 (community school districts combined)')
+        sd['schoolhop']=block(v,ps,pn,'NY'); sd['schoolhop']['note']="Borough score: its community school districts' test results, graduation, absence and students per teacher combined, then ranked against every district. Spending isn't published for each NYC district, so NYC scores leave spending out."
+        sd['community_school_districts']=[]
+        for n in r['community_school_districts']:
+            u=U[CSD[n]]; b=block(u,u['pct_state'],u.get('pct_nat'),'NY')
+            sd['community_school_districts'].append(dict(district=n,leaid=CSD[n],in_state=b['in_state'],national=b['national'],test_pass_rate=b['test_pass_rate'],students_per_teacher=round(u['ratio'],1) if 'ratio' in u else None,
+                grad_rate_2022_23=b['grad_rate_2022_23'],chronic_absence_pct_2022_23=b['chronic_absence_pct_2022_23']))
+        continue
+    l=sd['leaid']; v=U.get(l)
+    if not v: miss.append((r['town'],sd['name'])); continue
+    sd['schoolhop']=block(v,v.get('pct_state'),v.get('pct_nat'),v['state'])
 json.dump(t,open('towns.json','w'),indent=0)
 json.dump({'state_test_pass_rate':SP,'naep_2024_avg_pct_proficient':NAEP},open('raw/edc/linking.json','w'),indent=1)
 print('universe',len(U),'national ranked',len(natvals),'missing',miss)
-for k in ['Cambridge','Park City','Chapel Hill','Decatur','Asheville','Boise','Austin','Memphis','Hartford','Dover','Manchester','Charleston','Morgantown','Huntington','Bozeman','Boston']:
+for k in ['Cambridge','Park City','Chapel Hill','Decatur','Asheville','Boise','Austin','Memphis','Hartford','Dover','Manchester','Charleston','Morgantown','Huntington','Bozeman','Boston','Manhattan','Brooklyn','Queens','Bronx','Staten Island','Buffalo','Rochester']:
     for r in t:
         if r['town']==k and 'in_state' in r['school_district']['schoolhop']:
             h=r['school_district']['schoolhop']; print(k,r['state'][:2],'| state',h['in_state']['score'],h['in_state']['label'],'| nat',h['national']['score'],h['national']['label'],'| pass',h['test_pass_rate'],'naepEq',h['naep_equivalent_pass_rate'])
